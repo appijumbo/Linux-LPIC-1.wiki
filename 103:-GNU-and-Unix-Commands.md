@@ -190,3 +190,9 @@ Terms and Utilities:
 [Opensource.com: Using vi-mode in your shell](https://opensource.com/article/17/3/fun-vi-mode-your-shell)
 
 [Opensource.com: 7 reasons to love Vim](https://opensource.com/business/16/8/7-reasons-love-vim)
+
+[Introduction to Vi/Vim editor](https://youtu.be/dyXK3d9Nxsw)
+
+[Editing with Vi/Vim editor](https://youtu.be/KFxnHL5Th7c)
+
+[More Editing with Vi/Vim editor](https://youtu.be/UlLnSa6UJ_Y)
