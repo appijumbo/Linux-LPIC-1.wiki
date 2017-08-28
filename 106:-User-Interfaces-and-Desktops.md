@@ -69,3 +69,18 @@ Terms and Utilities:
     GOK
     emacspeak
 
+[Accessibility in Linux is good - but could be much better](https://opensource.com/life/15/5/accessibility-linux)
+
+[Opensource.com: Emacspeak, an audible interface for Linux](https://opensource.com/life/16/6/emacspeak-brings-linux-blind)
+
+[6 reasons people with disabilities should use Linux](https://opensource.com/life/15/4/6-reasons-people-disabilities-should-use-linux)
+
+[Vinux is a Ubuntu derived distribution optimised for the needs of blind and partially sighted users](http://vinuxproject.org/)
+
+[ADRIANE - Audio Desktop Reference Implementation and Networking Environment](http://www.knopper.net/knoppix-adriane/index-en.html)
+
+[Accessibility Leaders in Linux](https://www.linux.com/learn/accessibility-leaders-linux)
+
+[Orca is a free, open source, flexible, and extensible screen reader](https://wiki.gnome.org/Projects/Orca)
+
+[]()
