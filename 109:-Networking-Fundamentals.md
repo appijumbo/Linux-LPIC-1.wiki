@@ -73,6 +73,9 @@ Terms and Utilities:
 
 [Linux Command Review: ifconfig, ethtool, arp, netstat](https://youtu.be/511onkvdmUg)
 
+[Steven Gordon: Capturing Ping in a Virtual Linux Network](https://youtu.be/x_h_sFQqk5U)
+
+[Steven Gordon: Netcat and TCP in a Virtual Linux Network](https://youtu.be/yDBk39ZGPdw)
 
 [Steven Gordon: ifconfig, ethtool, netstat](https://youtu.be/WRqujFsR3Js)
 
@@ -83,6 +86,12 @@ Terms and Utilities:
 [Steven Gordon: netcat, nc](https://youtu.be/MLlzs6X2Pxw)
 
 [Steven Gordon: Routing table, netstat -r, route](https://youtu.be/uHcGRF8M87M)
+
+[Packet Capture: tcpdump](https://youtu.be/AfKSq2jZoDw)
+
+[Packet Capture: Wireshark (2 of 3)](https://youtu.be/_HJkTpk8PpA)
+
+[Packet Capture: Packet and Message Sequence](https://youtu.be/iBOT_aVjc9k)
  
 # 109.4 Configure client side DNS
 
