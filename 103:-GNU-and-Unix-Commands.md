@@ -63,6 +63,8 @@ Terms and Utilities:
 
 [Finding Files: locate, find, which](https://youtu.be/_ZVCbIpHWmE)
 
+[Unix Commands Tutorial for Beginners: Find, Regular Expression, grep, aw and, sed](https://youtu.be/dp_-LEJ9eh8)
+
 [UrbanPenguin: Understanding the Linux Paste Command](https://youtu.be/gZ5fUdR2I8I)
 
 [UrbanPenguin: Learning SED Introduction to SED and cleaning config files](https://youtu.be/jN-zb5EM0cc)
@@ -110,6 +112,8 @@ Terms and Utilities:
 
 [Steven Gordon - Directory Operations: pwd, cd, ls, mkdir, rmdir, TAB autocomplete](https://youtu.be/sHGoJsAEpsM)
 
+[Unix Commands Tutorial for Beginners: System, File Systems, File Content, Handling, Archiving and File Transfer](https://youtu.be/hbzRWQjA6kI)
+
 [Linux Leech: pwd](https://youtu.be/sqYUYHn-HKg)
 
 [Linux Leech: cd](https://youtu.be/L8fD7KS9fGA)
@@ -138,6 +142,10 @@ Terms and Utilities:
 
 [UrbanPenguin: CentOS 7 Using gedit](https://youtu.be/z_v-0NqoRuc)
 
+[Command Line Basics: Moving Around](https://youtu.be/bE9DyH43C2I)
+
+[Command Line Basics: Copy, Move, Delete](https://youtu.be/0OJXXjD0qcg)
+
 # 103.4 Use streams, pipes and redirects
 
 Description: Candidates should be able to redirect streams and connect them in order to efficiently process textual data. Tasks include redirecting standard input, standard output and standard error, piping the output of one command to the input of another command, using the output of one command as arguments to another command and sending output to both stdout and a file.
@@ -154,9 +162,11 @@ Terms and Utilities:
 
 [IBM: Streams, pipes, and redirects](https://www.ibm.com/developerworks/library/l-lpic1-103-4/index.html)
 
-[Steven Gordon - Redirection and Pipes: grep, whoami, |, cut](https://youtu.be/Z7afaRSVJ6I)
+[Steven Gordon: Redirection and Pipes: grep, whoami, |, cut](https://youtu.be/Z7afaRSVJ6I)
 
 [UrbanPenguin: Using xargs in Linux](https://youtu.be/zcHGcIu_65k)
+
+[Unix Commands Tutorial for Beginners: Pipes & Redirects, Process Commands and File Attributes](https://youtu.be/fu_f0yiljj0)
 
 
  
@@ -248,6 +258,8 @@ Terms and Utilities:
 [Linux Leech: redirection](https://youtu.be/dXxBJ94D_0g)
 
 [Linux Leech: sort](https://youtu.be/zxa94LLhLJI)
+
+[Command Line Basics: Using the grep command](https://youtu.be/v7ZidbhkccU)
 
 # 103.8 Perform basic file editing operations using vi
 
