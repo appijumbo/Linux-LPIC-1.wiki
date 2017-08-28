@@ -1,0 +1,22 @@
+This may be found in other certificates, but I've found it useful so it's included ad hoc here
+
+### tmux
+
+[Opensource.com: GNU screen vs tmux](https://opensource.com/article/17/3/introduction-gnu-screen?utm_campaign=intrel)
+
+[urbanPenguin: LPIC-1 103.5 screen](https://youtu.be/xf0ZuobQeCc)
+
+[tmux - The Desktop Environment for your Terminal](https://youtu.be/5iXzqN8-34E)
+
+[tmux - Linux Terminal Multiplexing](https://youtu.be/hgOvJu_6MQY)
+
+
+### Curl
+
+[Basic cURL tutorial](https://youtu.be/7XUibDYw4mc)
+
+
+
+### Wget
+
+[WGET Tips and Tricks for Curious Minds](https://youtu.be/4SBkwNx1WkA)
