@@ -55,6 +55,15 @@ Terms and Utilities:
 
 [IBM: Text streams and filters](https://www.ibm.com/developerworks/library/l-lpic1-103-2/)
 
+[UrbanPenguin: Understanding the Linux Paste Command](https://youtu.be/gZ5fUdR2I8I)
+
+[UrbanPenguin: Learning SED Introduction to SED and cleaning config files](https://youtu.be/jN-zb5EM0cc)
+
+[UrbanPenguin: Using fmt and pr](https://youtu.be/acmJrMXEB1Y)
+
+[UrbanPenguin: Using cat and od to fault find scripts](https://youtu.be/mSW_35AxHOA)
+
+[UrbanPenguin: Cat Head & Tail](https://youtu.be/N9ksurobfMU)
 
 # 103.3 Perform basic file management
 Description: Candidates should be able to use the basic Linux commands to manage files and directories.
@@ -93,6 +102,13 @@ Terms and Utilities:
 
 [Using Zip and Tar](https://youtu.be/SxlHniGiu90)
 
+[UrbanPenguin: mkdir and rmdir](https://youtu.be/eDFhGyC0QUQ)
+
+[UrbanPenguin: Copy and Move Files in Linux](https://youtu.be/E3hBL8GvOSQ)
+
+[UrbanPenguin: Using the find command in Linux](https://youtu.be/cVT-a3v2WU4)
+
+[UrbanPenguin: CentOS 7 Using gedit](https://youtu.be/z_v-0NqoRuc)
 
 # 103.4 Use streams, pipes and redirects
 
@@ -112,6 +128,7 @@ Terms and Utilities:
 
 [Steven Gordon - Redirection and Pipes: grep, whoami, |, cut](https://youtu.be/Z7afaRSVJ6I)
 
+[UrbanPenguin: Using xargs in Linux](https://youtu.be/zcHGcIu_65k)
 
 
  
@@ -143,8 +160,16 @@ Terms and Utilities:
     screen
 
 [IBM: Create, monitor, and kill processes](https://www.ibm.com/developerworks/library/l-lpic1-103-5/index.html)
- 
 
+[UrbanPenguin: Managing Linux processes with PS and KILL](https://youtu.be/a3zvlU6VWh8)
+
+[UrbanPenguin: Managing foreground and background processes](https://youtu.be/93FljeF1He4)
+
+[UrbanPenguin: Using top in Linux](https://youtu.be/fa7vSAjuFm8)
+
+[rbanPenguin: Using nohup to allows jobs to continue on logout](https://youtu.be/fEeFKU_9_S8)
+
+[rbanPenguin: Using top in Linux](https://youtu.be/FDaG3e1opNg)
 
 # 103.6 Modify process execution priorities
 Description: Candidates should should be able to manage process execution priorities.
@@ -163,6 +188,8 @@ Terms and Utilities:
 
 [IBM: Process execution priorities](https://www.ibm.com/developerworks/library/l-lpic1-103-6/index.html) 
 
+[UrbanPenguin: Nice and Renice](https://youtu.be/QDijx6-eHyM)
+
 # 103.7 Search text files using regular expressions
 Description: Candidates should be able to manipulate files and text data using regular expressions. This objective includes creating simple regular expressions containing several notational elements. It also includes using regular expression tools to perform searches through a filesystem or file content.
 
@@ -179,7 +206,8 @@ Terms and Utilities:
     regex(7)
 
 [IBM: Search text files using regular expressions](https://www.ibm.com/developerworks/library/l-lpic1-103-7/index.html)
- 
+
+[UrbanPenguin: Search text files using regular expressions](https://youtu.be/RYuhAFLiHxE)
 
 # 103.8 Perform basic file editing operations using vi
 
