@@ -17,6 +17,7 @@ Terms and Utilities:
     mount points
     partitions
 
+[IBM: Hard disk layout](https://www.ibm.com/developerworks/library/l-lpic1-102-1/)
  
 # 102.2 Install a boot manager
 Description: Candidates should be able to select, install and configure a boot manager.
@@ -34,7 +35,8 @@ The following is a partial list of the used files, terms and utilities:
     grub-mkconfig
     MBR
 
- 
+[IBM: Install a boot manager](https://www.ibm.com/developerworks/library/l-lpic1-102-2/)
+
 # 102.3 Manage shared libraries
 Description: Candidates should be able to determine the shared libraries that executable programs depend on and install them when necessary.
 
@@ -50,7 +52,8 @@ Terms and Utilities:
     /etc/ld.so.conf
     LD_LIBRARY_PATH
 
- 
+[IBM: Manage shared libraries](https://www.ibm.com/developerworks/library/l-lpic1-102-3/)
+
 # 102.4 Use Debian package management
 Description: Candidates should be able to perform package management using the Debian package tools.
 
@@ -68,7 +71,8 @@ Terms and Utilities:
     apt-cache
     aptitude
 
- 
+[IBM: Debian package management](https://www.ibm.com/developerworks/library/l-lpic1-102-4/) 
+
 # 102.5 Use RPM and YUM package management
 Description: Candidates should be able to perform package management using RPM and YUM tools.
 
@@ -85,3 +89,5 @@ Terms and Utilities:
     /etc/yum.repos.d/
     yum
     yumdownloader
+
+[IBM: RPM and YUM package management](https://www.ibm.com/developerworks/library/l-lpic1-102-5/)
