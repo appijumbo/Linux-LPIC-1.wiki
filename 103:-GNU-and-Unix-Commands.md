@@ -22,7 +22,9 @@ Terms and Utilities:
     .bash_history
 
 [IBM: The Linux command line](https://www.ibm.com/developerworks/library/l-lpic1-103-1/)
- 
+
+[Opensource: 20 Linux commands every sysadmin should know](https://opensource.com/article/17/7/20-sysadmin-commands)
+
 # 103.2 Process text streams using filters
 Description: Candidates should should be able to apply filters to text streams.
 
@@ -89,6 +91,8 @@ Terms and Utilities:
 
 [Steven Gordon - Directory Operations: pwd, cd, ls, mkdir, rmdir, TAB autocomplete](https://youtu.be/sHGoJsAEpsM)
 
+[Using Zip and Tar](https://youtu.be/SxlHniGiu90)
+
 
 # 103.4 Use streams, pipes and redirects
 
@@ -140,6 +144,8 @@ Terms and Utilities:
 
 [IBM: Create, monitor, and kill processes](https://www.ibm.com/developerworks/library/l-lpic1-103-5/index.html)
  
+
+
 # 103.6 Modify process execution priorities
 Description: Candidates should should be able to manage process execution priorities.
 
@@ -174,6 +180,7 @@ Terms and Utilities:
 
 [IBM: Search text files using regular expressions](https://www.ibm.com/developerworks/library/l-lpic1-103-7/index.html)
  
+
 # 103.8 Perform basic file editing operations using vi
 
 Description: Candidates should be able to edit text files using vi. This objective includes vi navigation, basic vi modes, inserting, editing, deleting, copying and finding text.
@@ -205,5 +212,3 @@ Terms and Utilities:
 [Editing with Vi/Vim editor](https://youtu.be/KFxnHL5Th7c)
 
 [More Editing with Vi/Vim editor](https://youtu.be/UlLnSa6UJ_Y)
-
-[Opensource: 20 Linux commands every sysadmin should know](https://opensource.com/article/17/7/20-sysadmin-commands)
