@@ -53,8 +53,6 @@ Terms and Utilities:
 
 [IBM: Text streams and filters](https://www.ibm.com/developerworks/library/l-lpic1-103-2/)
 
-[Steven Gordon - Directory Operations: pwd, cd, ls, mkdir, rmdir, TAB autocomplete](https://youtu.be/sHGoJsAEpsM)
-
 
 # 103.3 Perform basic file management
 Description: Candidates should be able to use the basic Linux commands to manage files and directories.
@@ -88,7 +86,10 @@ Terms and Utilities:
     file globbing
 
 [IBM: File and directory management](https://www.ibm.com/developerworks/library/l-lpic1-103-3/)
- 
+
+[Steven Gordon - Directory Operations: pwd, cd, ls, mkdir, rmdir, TAB autocomplete](https://youtu.be/sHGoJsAEpsM)
+
+
 # 103.4 Use streams, pipes and redirects
 
 Description: Candidates should be able to redirect streams and connect them in order to efficiently process textual data. Tasks include redirecting standard input, standard output and standard error, piping the output of one command to the input of another command, using the output of one command as arguments to another command and sending output to both stdout and a file.
@@ -104,6 +105,11 @@ Terms and Utilities:
     xargs
 
 [IBM: Streams, pipes, and redirects](https://www.ibm.com/developerworks/library/l-lpic1-103-4/index.html)
+
+[Steven Gordon - Redirection and Pipes: grep, whoami, |, cut](https://youtu.be/Z7afaRSVJ6I)
+
+
+
  
 # 103.5 Create, monitor and kill processes
 Description: Candidates should be able to perform basic process management.
@@ -199,3 +205,5 @@ Terms and Utilities:
 [Editing with Vi/Vim editor](https://youtu.be/KFxnHL5Th7c)
 
 [More Editing with Vi/Vim editor](https://youtu.be/UlLnSa6UJ_Y)
+
+[Opensource: 20 Linux commands every sysadmin should know](https://opensource.com/article/17/7/20-sysadmin-commands)
