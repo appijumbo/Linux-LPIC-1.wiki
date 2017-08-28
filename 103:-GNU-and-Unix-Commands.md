@@ -67,7 +67,9 @@ Terms and Utilities:
 
 [Steven Gordon- File Operations 2: touch, nano, wc, man](https://youtu.be/_4wO_0m-UMs)
 
-[Finding Files: locate, find, which](https://youtu.be/_ZVCbIpHWmE)
+[Jason Wertz: Finding Files: locate, find, which](https://youtu.be/_ZVCbIpHWmE)
+
+[Jason Wertz: Basics of Viewing Files in Linux](https://youtu.be/hQvK5kComDg)
 
 [Unix Commands Tutorial for Beginners: Find, Regular Expression, grep, aw and, sed](https://youtu.be/dp_-LEJ9eh8)
 
@@ -120,6 +122,10 @@ Terms and Utilities:
 
 [Unix Commands Tutorial for Beginners: System, File Systems, File Content, Handling, Archiving and File Transfer](https://youtu.be/hbzRWQjA6kI)
 
+[Creating and Deleting Files and Folders in Linux](https://youtu.be/91FhiTyEaCU)
+
+[Moving and Copying Files and Directories in Linux](https://youtu.be/GKEGNdNIQrw)
+
 [Linux Leech: pwd](https://youtu.be/sqYUYHn-HKg)
 
 [Linux Leech: cd](https://youtu.be/L8fD7KS9fGA)
@@ -138,7 +144,7 @@ Terms and Utilities:
 
 [Linux Leech: file](https://youtu.be/E-SPhtL-jTM)
 
-[Using Zip and Tar](https://youtu.be/SxlHniGiu90)
+[Jason Wertz: Using Zip and Tar](https://youtu.be/SxlHniGiu90)
 
 [UrbanPenguin: mkdir and rmdir](https://youtu.be/eDFhGyC0QUQ)
 
