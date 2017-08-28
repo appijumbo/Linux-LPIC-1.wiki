@@ -193,11 +193,11 @@ Terms and Utilities:
 
 [UrbanPenguin: Managing foreground and background processes](https://youtu.be/93FljeF1He4)
 
-[UrbanPenguin: Using top in Linux](https://youtu.be/fa7vSAjuFm8)
+[UrbanPenguin: Using top 1](https://youtu.be/fa7vSAjuFm8)
+
+[UrbanPenguin: Using top 2](https://youtu.be/FDaG3e1opNg)
 
 [UrbanPenguin: Using nohup to allows jobs to continue on logout](https://youtu.be/fEeFKU_9_S8)
-
-[UrbanPenguin: Using top in Linux](https://youtu.be/FDaG3e1opNg)
 
 [Steven Gordon - Processes: Ctrl-C {kill}, yes, Ctrl-Z {suspend} , jobs, fg, bg, ps, kill, top](https://youtu.be/AZeFiRK8YnM)
 
