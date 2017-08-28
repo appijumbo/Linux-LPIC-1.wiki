@@ -102,6 +102,11 @@ Terms and Utilities:
 
 [Command Line Basics: Dealing with Permissions](https://youtu.be/7411tBzgbXo)
 
+[Linux Leech: Permissions explained- symbolic permissions and chmod - part 1](https://youtu.be/OOhrUcm0Chc)
+
+[Linux Leech: Permissions explained - part 2 directory permissions](https://youtu.be/481qUGt8pe4)
+
+[Linux Leech: Permissions explained part 3 - octal and numerical permissions](https://youtu.be/nd2OJEFMdho)
 
 
 # 104.6 Create and change hard and symbolic links
