@@ -18,6 +18,11 @@ The following is a partial list of the used files, terms and utilities:
 
 [IBM: Configure hardware settings](https://www.ibm.com/developerworks/library/l-lpic1-101-1/)
 
+[Understanding /proc/interrupts](https://youtu.be/ax0O-hdjhz4)
+
+[IOPORTS and DMA files on Linux](https://youtu.be/z750pFM-kP0)
+
+[Hardware and Drivers in Linux](https://youtu.be/YMEzt9SGqPU)
  
 # 101.2 Boot the system
 Description: Candidates should be able to guide the system through the booting process.
