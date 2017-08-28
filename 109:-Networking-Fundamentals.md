@@ -18,6 +18,8 @@ Terms and Utilities:
     Subnetting
     TCP, UDP, ICMP
 
+[Opensource.com: An introduction to Linux network routing](https://opensource.com/business/16/8/introduction-linux-network-routing)
+
 [Steven Gordon: Links vs networks; layering, OSI 7 layer model, TCP/IP 5 layer model](https://youtu.be/s3VOMCaU43A)
 
 [Steven Gordon: Internetworking, routers and hosts, the Internet Protocol](https://youtu.be/oKYNR0bKypg)
