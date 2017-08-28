@@ -27,7 +27,12 @@ Terms and Utilities:
     ulimit
     who, w, last
 
+[Steve Gordon - Users: whoami, /etc/passwd, /etc/shadow, su, sudo](https://youtu.be/788Q8ighwd8)
  
+
+[Steven Gordon - ifconfig, ethtool, arp, netstat](https://youtu.be/511onkvdmUg)
+
+
 # 110.2 Setup host security
 
 Description: Candidates should know how to set up a basic level of host security.
@@ -78,3 +83,6 @@ Terms and Utilities:
     ssh_known_hosts
     gpg
     ~/.gnupg/
+
+
+[Steven Gordon - wget, ssh, nc](https://youtu.be/vxFjGuBej9g)
