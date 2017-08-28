@@ -76,7 +76,7 @@ Table of Contents
 
 106.3 Accessibility
 
-##Topic 107: Administrative Tasks
+## Topic 107: Administrative Tasks
 
 107.1 Manage user and group accounts and related system files
 
