@@ -52,7 +52,10 @@ Terms and Utilities:
     wc
 
 [IBM: Text streams and filters](https://www.ibm.com/developerworks/library/l-lpic1-103-2/)
- 
+
+[Steven Gordon - Directory Operations: pwd, cd, ls, mkdir, rmdir, TAB autocomplete](https://youtu.be/sHGoJsAEpsM)
+
+
 # 103.3 Perform basic file management
 Description: Candidates should be able to use the basic Linux commands to manage files and directories.
 
