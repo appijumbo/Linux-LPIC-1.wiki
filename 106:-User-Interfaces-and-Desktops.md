@@ -34,7 +34,16 @@ Terms and Utilities:
     lightdm
     /etc/lightdm/
 
- 
+[Freedesktop.org: The Light Display Manager - LightDM](https://www.freedesktop.org/wiki/Software/LightDM/)
+
+[Arch Wiki: Lightdm](https://wiki.archlinux.org/index.php/LightDM) 
+
+[Arch Wiki: Display Manager basics](https://wiki.archlinux.org/index.php/Display_manager)
+
+[Ubuntu: Lightdm](https://wiki.ubuntu.com/LightDM)
+
+[Opensource.com: Best Couple of 2016: Display manager and window manager](https://opensource.com/article/16/12/yearbook-best-couple-2016-display-manager-and-window-manager)
+
 # 106.3 Accessibility
 
 Description: Demonstrate knowledge and awareness of accessibility technologies.
