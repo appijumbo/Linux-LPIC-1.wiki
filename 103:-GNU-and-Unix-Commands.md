@@ -21,6 +21,7 @@ Terms and Utilities:
     history
     .bash_history
 
+[IBM: The Linux command line](https://www.ibm.com/developerworks/library/l-lpic1-103-1/)
  
 # 103.2 Process text streams using filters
 Description: Candidates should should be able to apply filters to text streams.
@@ -50,6 +51,7 @@ Terms and Utilities:
     uniq
     wc
 
+[IBM: Text streams and filters](https://www.ibm.com/developerworks/library/l-lpic1-103-2/)
  
 # 103.3 Perform basic file management
 Description: Candidates should be able to use the basic Linux commands to manage files and directories.
@@ -82,6 +84,7 @@ Terms and Utilities:
     xz
     file globbing
 
+[IBM: File and directory management](https://www.ibm.com/developerworks/library/l-lpic1-103-3/)
  
 # 103.4 Use streams, pipes and redirects
 
@@ -97,6 +100,7 @@ Terms and Utilities:
     tee
     xargs
 
+[IBM: Streams, pipes, and redirects](https://www.ibm.com/developerworks/library/l-lpic1-103-4/index.html)
  
 # 103.5 Create, monitor and kill processes
 Description: Candidates should be able to perform basic process management.
@@ -125,6 +129,7 @@ Terms and Utilities:
     killall
     screen
 
+[IBM: Create, monitor, and kill processes](https://www.ibm.com/developerworks/library/l-lpic1-103-5/index.html)
  
 # 103.6 Modify process execution priorities
 Description: Candidates should should be able to manage process execution priorities.
@@ -141,7 +146,8 @@ Terms and Utilities:
     renice
     top
 
- 
+[IBM: Process execution priorities](https://www.ibm.com/developerworks/library/l-lpic1-103-6/index.html) 
+
 # 103.7 Search text files using regular expressions
 Description: Candidates should be able to manipulate files and text data using regular expressions. This objective includes creating simple regular expressions containing several notational elements. It also includes using regular expression tools to perform searches through a filesystem or file content.
 
@@ -157,6 +163,7 @@ Terms and Utilities:
     sed
     regex(7)
 
+[IBM: Search text files using regular expressions](https://www.ibm.com/developerworks/library/l-lpic1-103-7/index.html)
  
 # 103.8 Perform basic file editing operations using vi
 
@@ -175,3 +182,5 @@ Terms and Utilities:
     i, o, a
     c, d, p, y, dd, yy
     ZZ, :w!, :q!, :e!
+
+[IBM: File editing with vi](https://www.ibm.com/developerworks/library/l-lpic1-103-8/index.html)
