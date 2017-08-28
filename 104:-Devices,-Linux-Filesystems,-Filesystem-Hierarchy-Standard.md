@@ -19,7 +19,8 @@ Terms and Utilities:
     mkfs
     mkswap
 
- 
+[IBM: Create partitions and filesystems](https://www.ibm.com/developerworks/library/l-lpic1-104-1/index.html) 
+
 # 104.2 Maintain the integrity of filesystems
 
 Description: Candidates should be able to maintain a standard filesystem, as well as the extra data associated with a journaling filesystem.
@@ -42,6 +43,8 @@ Terms and Utilities:
     XFS tools (such as xfs_metadump and xfs_info)
 
  
+[IBM: Maintain the integrity of filesystems](https://www.ibm.com/developerworks/library/l-lpic1-104-2/index.html)
+
 # 104.3 Control mounting and unmounting of filesystems
 
 Description: Candidates should be able to configure the mounting of a filesystem.
@@ -58,6 +61,7 @@ Terms and Utilities:
     mount
     umount
 
+[IBM: Control mounting and unmounting of filesystems](https://www.ibm.com/developerworks/library/l-lpic1-104-3/index.html)
  
 # 104.4 Manage disk quotas
 
@@ -74,7 +78,8 @@ Terms and Utilities:
     repquota
     quotaon
 
- 
+[IBM: Manage disk quotas](https://www.ibm.com/developerworks/library/l-lpic1-104-4/index.html) 
+
 # 104.5 Manage file permissions and ownership
 
 Description: Candidates should be able to control file access through the proper use of permissions and ownerships.
@@ -91,7 +96,8 @@ Terms and Utilities:
     chown
     chgrp
 
- 
+[IBM: Manage file permissions and ownership](https://www.ibm.com/developerworks/library/l-lpic1-104-5/index.html) 
+
 # 104.6 Create and change hard and symbolic links
 
 Description: Candidates should be able to create and manage hard and symbolic links to a file.
@@ -107,6 +113,7 @@ Terms and Utilities:
     ln
     ls
 
+[IBM: Create and change hard and symbolic links](https://www.ibm.com/developerworks/library/l-lpic1-104-6/index.html)
  
 # 104.7 Find system files and place files in the correct location
 
@@ -126,3 +133,5 @@ Terms and Utilities:
     which
     type
     /etc/updatedb.conf
+
+[IBM: Find and place system files](https://www.ibm.com/developerworks/library/l-lpic1-104-7/index.html)
