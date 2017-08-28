@@ -27,7 +27,12 @@ The following is a partial list of the used files, terms and utilities:
     lists
 
 [IBM: Customize and use the shell environment](https://www.ibm.com/developerworks/library/l-lpic1-105-1/index.html)
- 
+
+[Opensource.com: Bash prompt tips and tricks](https://opensource.com/article/17/7/bash-prompt-tips-and-tricks)
+
+[Opensource.com: Which Linux command shell do you prefer?](https://opensource.com/poll/17/3/which-shell-do-you-prefer)
+
+
 #  105.2 Customize or write simple scripts
 
 Description: Candidates should be able to customize existing scripts, or write simple new Bash scripts.
