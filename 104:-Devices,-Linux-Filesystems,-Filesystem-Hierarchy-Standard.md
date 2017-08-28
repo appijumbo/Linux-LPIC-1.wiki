@@ -98,6 +98,8 @@ Terms and Utilities:
 
 [IBM: Manage file permissions and ownership](https://www.ibm.com/developerworks/library/l-lpic1-104-5/index.html) 
 
+[Steven Gordon -File Permissions: groups, chown, chgrp, chmod](https://youtu.be/7qppegxHG7k)
+
 # 104.6 Create and change hard and symbolic links
 
 Description: Candidates should be able to create and manage hard and symbolic links to a file.
