@@ -25,6 +25,8 @@ Terms and Utilities:
 
 [Opensource: 20 Linux commands every sysadmin should know](https://opensource.com/article/17/7/20-sysadmin-commands)
 
+[Steven Gordon- Directory Operations: pwd, cd, ls, mkdir, rmdir, TAB autocomplete](https://youtu.be/sHGoJsAEpsM)
+
 # 103.2 Process text streams using filters
 Description: Candidates should should be able to apply filters to text streams.
 
@@ -54,6 +56,12 @@ Terms and Utilities:
     wc
 
 [IBM: Text streams and filters](https://www.ibm.com/developerworks/library/l-lpic1-103-2/)
+
+[Steven Gordon- File Operations 1: touch, nano, wc, man](https://youtu.be/Xe72WbxaT8k)
+
+[Steven Gordon- File Operations 2: touch, nano, wc, man](https://youtu.be/_4wO_0m-UMs)
+
+[Finding Files: locate, find, which](https://youtu.be/_ZVCbIpHWmE)
 
 [UrbanPenguin: Understanding the Linux Paste Command](https://youtu.be/gZ5fUdR2I8I)
 
@@ -99,6 +107,8 @@ Terms and Utilities:
 [IBM: File and directory management](https://www.ibm.com/developerworks/library/l-lpic1-103-3/)
 
 [Steven Gordon - Directory Operations: pwd, cd, ls, mkdir, rmdir, TAB autocomplete](https://youtu.be/sHGoJsAEpsM)
+
+
 
 [Using Zip and Tar](https://youtu.be/SxlHniGiu90)
 
@@ -167,9 +177,11 @@ Terms and Utilities:
 
 [UrbanPenguin: Using top in Linux](https://youtu.be/fa7vSAjuFm8)
 
-[rbanPenguin: Using nohup to allows jobs to continue on logout](https://youtu.be/fEeFKU_9_S8)
+[UrbanPenguin: Using nohup to allows jobs to continue on logout](https://youtu.be/fEeFKU_9_S8)
 
-[rbanPenguin: Using top in Linux](https://youtu.be/FDaG3e1opNg)
+[UrbanPenguin: Using top in Linux](https://youtu.be/FDaG3e1opNg)
+
+[Steven Gordon - Processes: Ctrl-C {kill}, yes, Ctrl-Z {suspend} , jobs, fg, bg, ps, kill, top](https://youtu.be/AZeFiRK8YnM)
 
 # 103.6 Modify process execution priorities
 Description: Candidates should should be able to manage process execution priorities.
@@ -208,6 +220,8 @@ Terms and Utilities:
 [IBM: Search text files using regular expressions](https://www.ibm.com/developerworks/library/l-lpic1-103-7/index.html)
 
 [UrbanPenguin: Search text files using regular expressions](https://youtu.be/RYuhAFLiHxE)
+
+[Steven Gordon - Redirection and Pipes: grep, whoami, |, cut](https://youtu.be/Z7afaRSVJ6I)
 
 # 103.8 Perform basic file editing operations using vi
 
