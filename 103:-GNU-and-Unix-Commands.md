@@ -23,6 +23,12 @@ Terms and Utilities:
 
 [IBM: The Linux command line](https://www.ibm.com/developerworks/library/l-lpic1-103-1/)
 
+[Jason Wertz :Path & Command Basics](https://youtu.be/irYWpAZKurA)
+
+[Jason Wertz: Getting Around in Unix - Basics](https://youtu.be/ZcBQ7I3YnOs)
+
+[Jason Wertz: Basics of Getting Help in Linux](https://youtu.be/QSPPGmS-UPA)
+
 [Opensource: 20 Linux commands every sysadmin should know](https://opensource.com/article/17/7/20-sysadmin-commands)
 
 [Steven Gordon- Directory Operations: pwd, cd, ls, mkdir, rmdir, TAB autocomplete](https://youtu.be/sHGoJsAEpsM)
