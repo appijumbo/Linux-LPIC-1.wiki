@@ -1,0 +1,81 @@
+# 107.1 Manage user and group accounts and related system files
+
+Description: Candidates should be able to add, remove, suspend and change user accounts.
+
+Key Knowledge Areas:
+
+Add, modify and remove users and groups
+Manage user/group info in password/group databases
+Create and manage special purpose and limited accounts
+
+Terms and Utilities:
+
+    /etc/passwd
+    /etc/shadow
+    /etc/group
+    /etc/skel/
+    chage
+    getent
+    groupadd
+    groupdel
+    groupmod
+    passwd
+    useradd
+    userdel
+    usermod
+
+ 
+# 107.2 Automate system administration tasks by scheduling jobs
+
+Description: Candidates should be able to use cron or anacron to run jobs at regular intervals and to use at to run jobs at a specific time.
+
+Key Knowledge Areas:
+
+Manage cron and at jobs
+Configure user access to cron and at services
+Configure anacron
+
+Terms and Utilities:
+
+    /etc/cron.{d,daily,hourly,monthly,weekly}/
+    /etc/at.deny
+    /etc/at.allow
+    /etc/crontab
+    /etc/cron.allow
+    /etc/cron.deny
+    /var/spool/cron/
+    crontab
+    at
+    atq
+    atrm
+    anacron
+    /etc/anacrontab
+
+ 
+# 107.3 Localisation and internationalisation
+
+Description: Candidates should be able to localize a system in a different language than English. As well, an understanding of why LANG=C is useful when scripting.
+
+Key Knowledge Areas:
+
+Configure locale settings and environment variables
+Configure timezone settings and environment variables
+
+Terms and Utilities:
+
+    /etc/timezone
+    /etc/localtime
+    /usr/share/zoneinfo/
+    LC_*
+    LC_ALL
+    LANG
+    TZ
+    /usr/bin/locale
+    tzselect
+    timedatectl
+    date
+    iconv
+    UTF-8
+    ISO-8859
+    ASCII
+    Unicode
