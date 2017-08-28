@@ -184,3 +184,5 @@ Terms and Utilities:
     ZZ, :w!, :q!, :e!
 
 [IBM: File editing with vi](https://www.ibm.com/developerworks/library/l-lpic1-103-8/index.html)
+
+[Free Code Camp: Vim isn’t that scary. Here are 5 free resources you can use to learn it](https://medium.freecodecamp.org/vim-isnt-that-scary-here-are-5-free-resources-you-can-use-to-learn-it-ab78f5726f8d)
