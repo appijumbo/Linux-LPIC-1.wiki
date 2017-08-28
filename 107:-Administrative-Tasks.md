@@ -24,7 +24,9 @@ Terms and Utilities:
     userdel
     usermod
 
- 
+
+[IBM: Manage user and group accounts and related system files](https://www.ibm.com/developerworks/library/l-lpic1-107-1/index.html) 
+
 # 107.2 Automate system administration tasks by scheduling jobs
 
 Description: Candidates should be able to use cron or anacron to run jobs at regular intervals and to use at to run jobs at a specific time.
@@ -51,6 +53,7 @@ Terms and Utilities:
     anacron
     /etc/anacrontab
 
+[IBM: Automate system administration tasks by scheduling jobs](https://www.ibm.com/developerworks/library/l-lpic1-107-2/index.html)
  
 # 107.3 Localisation and internationalisation
 
@@ -79,3 +82,5 @@ Terms and Utilities:
     ISO-8859
     ASCII
     Unicode
+
+[IBM: Localisation and internationalisation](https://www.ibm.com/developerworks/library/l-lpic1-107-3/index.html)
