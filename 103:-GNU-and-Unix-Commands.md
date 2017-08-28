@@ -186,3 +186,7 @@ Terms and Utilities:
 [IBM: File editing with vi](https://www.ibm.com/developerworks/library/l-lpic1-103-8/index.html)
 
 [Free Code Camp: Vim isn’t that scary. Here are 5 free resources you can use to learn it](https://medium.freecodecamp.org/vim-isnt-that-scary-here-are-5-free-resources-you-can-use-to-learn-it-ab78f5726f8d)
+
+[Opensource.com: Using vi-mode in your shell](https://opensource.com/article/17/3/fun-vi-mode-your-shell)
+
+[Opensource.com: 7 reasons to love Vim](https://opensource.com/business/16/8/7-reasons-love-vim)
