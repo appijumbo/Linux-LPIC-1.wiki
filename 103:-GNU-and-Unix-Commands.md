@@ -73,6 +73,8 @@ Terms and Utilities:
 
 [UrbanPenguin: Cat Head & Tail](https://youtu.be/N9ksurobfMU)
 
+[cat](https://youtu.be/SDuNvlmTQS8)
+
 # 103.3 Perform basic file management
 Description: Candidates should be able to use the basic Linux commands to manage files and directories.
 
@@ -108,7 +110,23 @@ Terms and Utilities:
 
 [Steven Gordon - Directory Operations: pwd, cd, ls, mkdir, rmdir, TAB autocomplete](https://youtu.be/sHGoJsAEpsM)
 
+[pwd](https://youtu.be/sqYUYHn-HKg)
 
+[cd](https://youtu.be/L8fD7KS9fGA)
+
+[ls](https://youtu.be/rWJrWWOpTkE)
+
+[mkdir](https://youtu.be/1v6bAz3Spg4)
+
+[rm and rmdir](https://youtu.be/BRkhwBexCuM)
+
+[cp](https://youtu.be/5YgIflLST4Q)
+
+[mv](https://youtu.be/Uox5X8O2Pdk)
+
+[less](https://youtu.be/ZQTt0LEoj3k)
+
+[file](https://youtu.be/E-SPhtL-jTM)
 
 [Using Zip and Tar](https://youtu.be/SxlHniGiu90)
 
@@ -223,6 +241,14 @@ Terms and Utilities:
 
 [Steven Gordon - Redirection and Pipes: grep, whoami, |, cut](https://youtu.be/Z7afaRSVJ6I)
 
+[head](https://youtu.be/AB8FaKP-KnA)
+
+[pipes](https://youtu.be/9gSPo-9mLOs)
+
+[redirection](https://youtu.be/dXxBJ94D_0g)
+
+[sort](https://youtu.be/zxa94LLhLJI)
+
 # 103.8 Perform basic file editing operations using vi
 
 Description: Candidates should be able to edit text files using vi. This objective includes vi navigation, basic vi modes, inserting, editing, deleting, copying and finding text.
@@ -254,3 +280,39 @@ Terms and Utilities:
 [Editing with Vi/Vim editor](https://youtu.be/KFxnHL5Th7c)
 
 [More Editing with Vi/Vim editor](https://youtu.be/UlLnSa6UJ_Y)
+
+
+
+------
+
+
+
+
+
+
+
+[dealing with spaces commands](https://youtu.be/lV3npHBt1xA)
+
+[wildcards](https://youtu.be/FqrYjWN0TZ0)
+
+[wildcard character classes](https://youtu.be/QrkH-xwh1fI)
+
+[Uniq utility](https://youtu.be/VRrd9ErU13w)
+
+[Permissions explained- symbolic permissions and chmod - part 1](https://youtu.be/OOhrUcm0Chc)
+
+[Permissions explained - part 2 directory permissions](https://youtu.be/481qUGt8pe4)
+
+[Permissions explained part 3 - octal and numerical permissions](https://youtu.be/nd2OJEFMdho)
+
+[Command substitution in Linux using backticks](https://youtu.be/VOOeXV4HYSA)
+
+[Nesting backticks Linux command substitution](https://youtu.be/T6C8sPB3pek)
+
+[Linux command substitution and nested substitution](https://youtu.be/hMGHqDz6fPc)
+
+[aliases in BASH](https://youtu.be/J8nGqkUJMxU)
+
+[save your BASH aliases](https://youtu.be/UBzFWyUF77s)
+
+[Redirect terminal output to another terminal](https://youtu.be/YU4pP3cKl7w)
