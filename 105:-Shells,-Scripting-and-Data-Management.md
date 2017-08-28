@@ -26,6 +26,7 @@ The following is a partial list of the used files, terms and utilities:
     alias
     lists
 
+[IBM: Customize and use the shell environment](https://www.ibm.com/developerworks/library/l-lpic1-105-1/index.html)
  
 #  105.2 Customize or write simple scripts
 
@@ -50,7 +51,10 @@ Terms and Utilities:
     seq
     exec
 
+
+[IBM: Customize or write simple scripts](https://www.ibm.com/developerworks/library/l-lpic1-105-2/index.html)
  
+
 #  105.3 SQL data management
 
 Description: Candidates should be able to query databases and manipulate data using basic SQL commands. This objective includes performing queries involving joining of 2 tables and/or subselects.
@@ -71,3 +75,6 @@ Terms and Utilities:
     group by
     order by
     join
+
+
+[IBM: Use basic SQL commands](https://www.ibm.com/developerworks/library/l-lpic1-105-3/index.html)
