@@ -262,6 +262,8 @@ Terms and Utilities:
 
 [IBM: Search text files using regular expressions](https://www.ibm.com/developerworks/library/l-lpic1-103-7/index.html)
 
+[UNIX Shell Regular Expressions and the sed and grep commands](https://youtu.be/WX5Zfflvdt0)
+
 [UrbanPenguin: Search text files using regular expressions](https://youtu.be/RYuhAFLiHxE)
 
 [Steven Gordon - Redirection and Pipes: grep, whoami, |, cut](https://youtu.be/Z7afaRSVJ6I)
