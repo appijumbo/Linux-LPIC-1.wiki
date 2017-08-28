@@ -110,23 +110,23 @@ Terms and Utilities:
 
 [Steven Gordon - Directory Operations: pwd, cd, ls, mkdir, rmdir, TAB autocomplete](https://youtu.be/sHGoJsAEpsM)
 
-[pwd](https://youtu.be/sqYUYHn-HKg)
+[Linux Leech: pwd](https://youtu.be/sqYUYHn-HKg)
 
-[cd](https://youtu.be/L8fD7KS9fGA)
+[Linux Leech: cd](https://youtu.be/L8fD7KS9fGA)
 
-[ls](https://youtu.be/rWJrWWOpTkE)
+[Linux Leech: ls](https://youtu.be/rWJrWWOpTkE)
 
-[mkdir](https://youtu.be/1v6bAz3Spg4)
+[Linux Leech: mkdir](https://youtu.be/1v6bAz3Spg4)
 
-[rm and rmdir](https://youtu.be/BRkhwBexCuM)
+[Linux Leech: rm and rmdir](https://youtu.be/BRkhwBexCuM)
 
-[cp](https://youtu.be/5YgIflLST4Q)
+[Linux Leech: cp](https://youtu.be/5YgIflLST4Q)
 
-[mv](https://youtu.be/Uox5X8O2Pdk)
+[Linux Leech: mv](https://youtu.be/Uox5X8O2Pdk)
 
-[less](https://youtu.be/ZQTt0LEoj3k)
+[Linux Leech: less](https://youtu.be/ZQTt0LEoj3k)
 
-[file](https://youtu.be/E-SPhtL-jTM)
+[Linux Leech: file](https://youtu.be/E-SPhtL-jTM)
 
 [Using Zip and Tar](https://youtu.be/SxlHniGiu90)
 
@@ -241,13 +241,13 @@ Terms and Utilities:
 
 [Steven Gordon - Redirection and Pipes: grep, whoami, |, cut](https://youtu.be/Z7afaRSVJ6I)
 
-[head](https://youtu.be/AB8FaKP-KnA)
+[Linux Leech: head](https://youtu.be/AB8FaKP-KnA)
 
-[pipes](https://youtu.be/9gSPo-9mLOs)
+[Linux Leech: pipes](https://youtu.be/9gSPo-9mLOs)
 
-[redirection](https://youtu.be/dXxBJ94D_0g)
+[Linux Leech: redirection](https://youtu.be/dXxBJ94D_0g)
 
-[sort](https://youtu.be/zxa94LLhLJI)
+[Linux Leech: sort](https://youtu.be/zxa94LLhLJI)
 
 # 103.8 Perform basic file editing operations using vi
 
@@ -291,28 +291,28 @@ Terms and Utilities:
 
 
 
-[dealing with spaces commands](https://youtu.be/lV3npHBt1xA)
+[Linux Leech: dealing with spaces commands](https://youtu.be/lV3npHBt1xA)
 
-[wildcards](https://youtu.be/FqrYjWN0TZ0)
+[Linux Leech: wildcards](https://youtu.be/FqrYjWN0TZ0)
 
-[wildcard character classes](https://youtu.be/QrkH-xwh1fI)
+[Linux Leech: wildcard character classes](https://youtu.be/QrkH-xwh1fI)
 
-[Uniq utility](https://youtu.be/VRrd9ErU13w)
+[Linux Leech: Uniq utility](https://youtu.be/VRrd9ErU13w)
 
-[Permissions explained- symbolic permissions and chmod - part 1](https://youtu.be/OOhrUcm0Chc)
+[Linux Leech: Permissions explained- symbolic permissions and chmod - part 1](https://youtu.be/OOhrUcm0Chc)
 
-[Permissions explained - part 2 directory permissions](https://youtu.be/481qUGt8pe4)
+[Linux Leech: Permissions explained - part 2 directory permissions](https://youtu.be/481qUGt8pe4)
 
-[Permissions explained part 3 - octal and numerical permissions](https://youtu.be/nd2OJEFMdho)
+[Linux Leech: Permissions explained part 3 - octal and numerical permissions](https://youtu.be/nd2OJEFMdho)
 
-[Command substitution in Linux using backticks](https://youtu.be/VOOeXV4HYSA)
+[Linux Leech: Command substitution in Linux using backticks](https://youtu.be/VOOeXV4HYSA)
 
-[Nesting backticks Linux command substitution](https://youtu.be/T6C8sPB3pek)
+[Linux Leech: Nesting backticks Linux command substitution](https://youtu.be/T6C8sPB3pek)
 
-[Linux command substitution and nested substitution](https://youtu.be/hMGHqDz6fPc)
+[Linux Leech: Linux command substitution and nested substitution](https://youtu.be/hMGHqDz6fPc)
 
-[aliases in BASH](https://youtu.be/J8nGqkUJMxU)
+[Linux Leech: aliases in BASH](https://youtu.be/J8nGqkUJMxU)
 
-[save your BASH aliases](https://youtu.be/UBzFWyUF77s)
+[Linux Leech: save your BASH aliases](https://youtu.be/UBzFWyUF77s)
 
-[Redirect terminal output to another terminal](https://youtu.be/YU4pP3cKl7w)
+[Linux Leech: Redirect terminal output to another terminal](https://youtu.be/YU4pP3cKl7w)
