@@ -128,6 +128,8 @@ Terms and Utilities:
  
 [Command Line Basics: Creating Symbolic Links](https://youtu.be/Yr5VccRQoq0)
 
+[Opensource.com :A user's guide to links in the Linux filesystem](https://opensource.com/article/17/6/linking-linux-filesystem)
+
 # 104.7 Find system files and place files in the correct location
 
 Description: Candidates should be thoroughly familiar with the Filesystem Hierarchy Standard (FHS), including typical file locations and directory classifications.
