@@ -90,3 +90,5 @@ Terms and Utilities:
 [Opensource.com: MySQL and database programming for beginners](https://opensource.com/life/16/10/all-things-open-interview-dave-stokes)
 
 [Opensource.com: MySQL8 is coming](https://opensource.com/article/17/2/mysql-8-coming)
+
+[Using MySQL from Command Line](https://youtu.be/JoVLldJXzzs)
