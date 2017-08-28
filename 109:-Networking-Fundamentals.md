@@ -18,6 +18,13 @@ Terms and Utilities:
     Subnetting
     TCP, UDP, ICMP
 
+[Steven Gordon: Links vs networks; layering, OSI 7 layer model, TCP/IP 5 layer model](https://youtu.be/s3VOMCaU43A)
+
+[Steven Gordon: Internetworking, routers and hosts, the Internet Protocol](https://youtu.be/oKYNR0bKypg)
+
+[Steven Gordon: IP Addressing](https://youtu.be/OSbspmsKWs0)
+
+[Steven Gordon: Special IP addresses](https://youtu.be/lA0XC0NY0NI)
  
 # 109.2 Basic network configuration
 
