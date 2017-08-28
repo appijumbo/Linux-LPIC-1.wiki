@@ -164,11 +164,9 @@ Terms and Utilities:
 
 [IBM: Streams, pipes, and redirects](https://www.ibm.com/developerworks/library/l-lpic1-103-4/index.html)
 
-[Steven Gordon: Redirection and Pipes: grep, whoami, |, cut](https://youtu.be/Z7afaRSVJ6I)
+[Jason Wertz: Intro to xargs](https://youtu.be/8kAB_VgokMY)
 
 [UrbanPenguin: Using xargs in Linux](https://youtu.be/zcHGcIu_65k)
-
-[Unix Commands Tutorial for Beginners: Pipes & Redirects, Process Commands and File Attributes](https://youtu.be/fu_f0yiljj0)
 
 
  
