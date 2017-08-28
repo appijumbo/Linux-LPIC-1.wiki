@@ -41,6 +41,10 @@ The following is a partial list of the used files, terms and utilities:
 
 [IBM: Install a boot manager](https://www.ibm.com/developerworks/library/l-lpic1-102-2/)
 
+[Opensource.com: An introduction to the Linux boot and startup processes](https://opensource.com/article/17/2/linux-boot-and-startup)
+
+[Opensource.com: An introduction to GRUB2 configuration for your Linux machine](https://opensource.com/article/17/3/introduction-grub2-configuration-linux)
+
 [Geek Blog: Fix Your MBR After Deleting Linux](https://youtu.be/p2vrtOLBhJ4)
 
 # 102.3 Manage shared libraries
