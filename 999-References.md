@@ -10,11 +10,7 @@
 
 * [Using vi The basics](https://youtu.be/HMpB28l1sLc)
 
-* [Understanding /proc/interrupts](https://youtu.be/ax0O-hdjhz4)
 
-* [IOPORTS and DMA files on Linux](https://youtu.be/z750pFM-kP0)
-
-* [Hardware and Drivers in Linux](https://youtu.be/YMEzt9SGqPU)
 
 * [Changing Linux Shells](https://youtu.be/ZAnI2DB4D08)
 
@@ -34,15 +30,12 @@
 
 * [Understanding Linux processes within slash proc](https://youtu.be/Njg2BBss7tQ)
 
-* [Managing Linux processes with PS and KILL](https://youtu.be/a3zvlU6VWh8)
+* 
 
-* [Managing foreground and background processes](https://youtu.be/93FljeF1He4)
 
-* [Using nohup to allows jobs to continue on logout](https://youtu.be/fEeFKU_9_S8)
 
-* [Using top in Linux](https://youtu.be/FDaG3e1opNg)
 
-* [Using xargs in Linux](https://youtu.be/zcHGcIu_65k)
+
 
 * [Redirecting and Piping in Linux](https://youtu.be/LF3RB7ln0os)
 
@@ -56,7 +49,7 @@
 
 * [Expand and Unexpand](https://youtu.be/GeJbfP-D2BM)
 
-* [Cat Head & Tail](https://youtu.be/N9ksurobfMU)
+* 
 
 * [Using split in Linux](https://youtu.be/Dx1ABCLgF7c)
 
@@ -106,23 +99,16 @@
 
 * [Linux Understanding Shared Libraries](https://youtu.be/RmdvkUWQ78g)
 
-* [Using top in Linux](https://youtu.be/fa7vSAjuFm8)
 
-* [Nice and Renice](https://youtu.be/QDijx6-eHyM)
 
-* [mkdir and rmdir](https://youtu.be/eDFhGyC0QUQ)
 
-* [Copy and Move Files in Linux](https://youtu.be/E3hBL8GvOSQ)
 
-* [Using the find command in Linux](https://youtu.be/cVT-a3v2WU4)
 
-* [CentOS 7 Using gedit](https://youtu.be/z_v-0NqoRuc)
 
-* [Learning SED Introduction to SED and cleaning config files](https://youtu.be/jN-zb5EM0cc)
 
 * [Using rpm2cpio](https://youtu.be/ebmcjnGKC_U)
 
-* [Search text files using regular expressions](https://youtu.be/RYuhAFLiHxE)
+
 
 * [Linux Bash Shortcuts](https://youtu.be/IA_OjGJFEpQ)
 
@@ -130,15 +116,23 @@
 
 * [screen](https://youtu.be/xf0ZuobQeCc)
 
-* [Using fmt and pr](https://youtu.be/acmJrMXEB1Y)
 
-* [Using cat and od to fault find scripts](https://youtu.be/mSW_35AxHOA)
 
 * [Using the type command](https://youtu.be/pchkAsKaWvs)
 
 * [Audit logins using last](https://youtu.be/oWgmUToTYjc)
 
-* [Understanding the Linux Paste Command](https://youtu.be/gZ5fUdR2I8I)
+
+
+-----
+
+
+
+
+
+
+
+
 
 
 
