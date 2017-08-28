@@ -91,3 +91,5 @@ Terms and Utilities:
     yumdownloader
 
 [IBM: RPM and YUM package management](https://www.ibm.com/developerworks/library/l-lpic1-102-5/)
+
+[YUM Package Manager](https://youtu.be/OIQipGY6SKQ)
