@@ -20,3 +20,5 @@ This may be found in other certificates, but I've found it useful so it's includ
 ### Wget
 
 [WGET Tips and Tricks for Curious Minds](https://youtu.be/4SBkwNx1WkA)
+
+[Steven Gordon: wget, ssh, nc](https://youtu.be/vxFjGuBej9g)
