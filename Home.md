@@ -1,6 +1,6 @@
 Table of Contents
 
-# EXAM 101
+# Exam 101 objectives
 
 [101: System Architecture]()
 
@@ -10,7 +10,7 @@ Table of Contents
 
 [104: Devices, Linux Filesystems, Filesystem Hierarchy Standard]()
 
-# EXAM 102
+# Exam 102 Objectives
 
 [105: Shells, Scripting and Data Management]()
 
