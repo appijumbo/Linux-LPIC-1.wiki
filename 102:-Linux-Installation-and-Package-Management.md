@@ -18,6 +18,10 @@ Terms and Utilities:
     partitions
 
 [IBM: Hard disk layout](https://www.ibm.com/developerworks/library/l-lpic1-102-1/)
+
+[Opensource: An introduction to Linux filesystems](https://opensource.com/life/16/10/introduction-linux-filesystems)
+
+[Opensource.com: Everything is a file](https://opensource.com/life/15/9/everything-is-a-file)
  
 # 102.2 Install a boot manager
 Description: Candidates should be able to select, install and configure a boot manager.
