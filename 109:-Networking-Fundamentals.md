@@ -71,6 +71,18 @@ Terms and Utilities:
     tracepath6
     netcat
 
+[Linux Command Review: ifconfig, ethtool, arp, netstat](https://youtu.be/511onkvdmUg)
+
+
+[Steven Gordon: ifconfig, ethtool, netstat](https://youtu.be/WRqujFsR3Js)
+
+[Steven Gordon: Address Resolution Protocol -arp](https://youtu.be/pxHWSczwHgE)
+
+[Steven Gordon: netstat, /etc/services, /etc/protocols](https://youtu.be/9ird7Zcw1ZY) 
+
+[Steven Gordon: netcat, nc](https://youtu.be/MLlzs6X2Pxw)
+
+[Steven Gordon: Routing table, netstat -r, route](https://youtu.be/uHcGRF8M87M)
  
 # 109.4 Configure client side DNS
 
