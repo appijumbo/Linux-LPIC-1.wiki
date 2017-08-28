@@ -53,7 +53,10 @@ Terms and Utilities:
 
 
 [IBM: Customize or write simple scripts](https://www.ibm.com/developerworks/library/l-lpic1-105-2/index.html)
- 
+
+[Opensource.com: Getting started with shell scripting](https://opensource.com/article/17/1/getting-started-shell-scripting)
+
+[Opnesource.com: How I got started with bash scripting](https://opensource.com/article/17/5/how-i-learned-bash-scripting)
 
 #  105.3 SQL data management
 
@@ -78,3 +81,7 @@ Terms and Utilities:
 
 
 [IBM: Use basic SQL commands](https://www.ibm.com/developerworks/library/l-lpic1-105-3/index.html)
+
+[Opensource.com: MySQL and database programming for beginners](https://opensource.com/life/16/10/all-things-open-interview-dave-stokes)
+
+[Opensource.com: MySQL8 is coming](https://opensource.com/article/17/2/mysql-8-coming)
