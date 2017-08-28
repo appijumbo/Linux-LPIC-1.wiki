@@ -37,6 +37,8 @@ The following is a partial list of the used files, terms and utilities:
 
 [IBM: Install a boot manager](https://www.ibm.com/developerworks/library/l-lpic1-102-2/)
 
+[Geek Blog: Fix Your MBR After Deleting Linux](https://youtu.be/p2vrtOLBhJ4)
+
 # 102.3 Manage shared libraries
 Description: Candidates should be able to determine the shared libraries that executable programs depend on and install them when necessary.
 
@@ -72,6 +74,8 @@ Terms and Utilities:
     aptitude
 
 [IBM: Debian package management](https://www.ibm.com/developerworks/library/l-lpic1-102-4/) 
+
+[Geek Blog: Apt-Get Package Manager](https://youtu.be/p0k6Ok-Xuqw)
 
 # 102.5 Use RPM and YUM package management
 Description: Candidates should be able to perform package management using RPM and YUM tools.
