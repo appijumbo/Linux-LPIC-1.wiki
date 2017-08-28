@@ -146,6 +146,8 @@ Terms and Utilities:
 
 [Command Line Basics: Copy, Move, Delete](https://youtu.be/0OJXXjD0qcg)
 
+[Command Line Basics: Using Zip and Tar](https://youtu.be/SxlHniGiu90)
+
 # 103.4 Use streams, pipes and redirects
 
 Description: Candidates should be able to redirect streams and connect them in order to efficiently process textual data. Tasks include redirecting standard input, standard output and standard error, piping the output of one command to the input of another command, using the output of one command as arguments to another command and sending output to both stdout and a file.
