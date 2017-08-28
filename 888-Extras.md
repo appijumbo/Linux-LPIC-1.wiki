@@ -15,6 +15,8 @@ This may be found in other certificates, but I've found it useful so it's includ
 
 [Basic cURL tutorial](https://youtu.be/7XUibDYw4mc)
 
+[Corey Schafer: How To Use The cURL Command](https://youtu.be/WxUVU0b95Oc)
+
 
 
 ### Wget
