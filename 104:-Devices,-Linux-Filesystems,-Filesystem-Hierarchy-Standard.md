@@ -100,6 +100,10 @@ Terms and Utilities:
 
 [Steven Gordon -File Permissions: groups, chown, chgrp, chmod](https://youtu.be/7qppegxHG7k)
 
+[Command Line Basics: Dealing with Permissions](https://youtu.be/7411tBzgbXo)
+
+
+
 # 104.6 Create and change hard and symbolic links
 
 Description: Candidates should be able to create and manage hard and symbolic links to a file.
@@ -117,6 +121,8 @@ Terms and Utilities:
 
 [IBM: Create and change hard and symbolic links](https://www.ibm.com/developerworks/library/l-lpic1-104-6/index.html)
  
+[Command Line Basics: Creating Symbolic Links](https://youtu.be/Yr5VccRQoq0)
+
 # 104.7 Find system files and place files in the correct location
 
 Description: Candidates should be thoroughly familiar with the Filesystem Hierarchy Standard (FHS), including typical file locations and directory classifications.
@@ -137,3 +143,5 @@ Terms and Utilities:
     /etc/updatedb.conf
 
 [IBM: Find and place system files](https://www.ibm.com/developerworks/library/l-lpic1-104-7/index.html)
+
+[Command Line Basics: Finding Files](https://youtu.be/v7ZidbhkccU)
