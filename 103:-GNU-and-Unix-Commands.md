@@ -23,6 +23,8 @@ Terms and Utilities:
 
 [IBM: The Linux command line](https://www.ibm.com/developerworks/library/l-lpic1-103-1/)
 
+[UrbanPenguin: Linux BASH builtin commands](https://youtu.be/Kv42Beohmyo?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
+
 [Joe Collins: Beginner's Guide to the Bash Terminal,1hr 15min](https://youtu.be/oxuRxtrO2Ag)
 
 [Command Line Basics 12: Handy Command Line Shortcuts](https://youtu.be/529xcJxH84E?list=PLVqGqrTs4ZWOhcApSWYIX_rnPMZDAClJa)
