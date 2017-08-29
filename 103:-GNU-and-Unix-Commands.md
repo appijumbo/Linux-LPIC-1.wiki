@@ -373,3 +373,18 @@ Terms and Utilities:
 [System Administration Tools](https://youtu.be/4_21KZ3qKEI?list=PLTXMX1FE5Hj5ZJDt_WMbioFpdWO5SGy8r)
 
 [Bash Scripting](https://youtu.be/57sp8Y0GL40)
+
+
+----
+
+### Brian Will: Unix terminals and shells 
+
+  * [Part1](https://youtu.be/07Q9oqNLXB4?list=PLFAC320731F539902)
+
+  * [Part2](https://youtu.be/hgFBRZmwpSM)
+
+  * [Part3](https://youtu.be/GA2mIUQq48s)
+
+  * [Part4](https://youtu.be/M82FUtqXdE8?list=PLFAC320731F539902)
+
+  * [Part5](https://youtu.be/N8kT2XRNEAg?list=PLFAC320731F539902)
