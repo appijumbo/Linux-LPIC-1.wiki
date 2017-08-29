@@ -71,4 +71,6 @@ excellent command line Linux tutorials
 
 [Linux For Beginners](https://www.youtube.com/playlist?list=PL9n5xWGy9hoAL_U2sqt6ryaJVyYoRU3sh) a collection of Linux based videos. A little rough round the edges at time but they have plenty of heart from an enthusiastic Linux geek.
 
+## Jason Wertz
 
+A fantastically well produced series of tutorials on [Linux](https://www.youtube.com/playlist?list=PLHE8wkAai4cpXWVhQw4vU0GOQ98NUzrnC)
