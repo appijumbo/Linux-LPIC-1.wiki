@@ -22,7 +22,10 @@ Terms and Utilities:
 [Opensource: An introduction to Linux filesystems](https://opensource.com/life/16/10/introduction-linux-filesystems)
 
 [Opensource.com: Everything is a file](https://opensource.com/life/15/9/everything-is-a-file)
- 
+
+[Joe Collins: Learning the Linux File System](https://youtu.be/HIXzJ3Rz9po?list=PLTXMX1FE5Hj4q0078_U4iP7JnEC8LPQaP)
+
+
 # 102.2 Install a boot manager
 Description: Candidates should be able to select, install and configure a boot manager.
 
