@@ -27,6 +27,8 @@ Terms and Utilities:
     ulimit
     who, w, last
 
+[UrbanPenguin: Security Administration](https://youtu.be/M3RTTi0eyhA)
+
 [Steve Gordon - Users: whoami, /etc/passwd, /etc/shadow, su, sudo](https://youtu.be/788Q8ighwd8)
  
 
