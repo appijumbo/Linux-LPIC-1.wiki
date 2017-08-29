@@ -85,6 +85,13 @@ Terms and Utilities:
     route
     ping
 
+
+[Haktip: Networking Commands You Should Know Pt 1- ping, traceroute, and netstat](https://youtu.be/F1geJWP4Yvs?list=PLW5y1tjAOzI2ZYTlMdGzCV8AJuoqW5lKB)
+
+[[Haktip: Networking Commands You Should Know Pt2](https://youtu.be/RrmWU_Hg9e4)
+
+[Haktip: ifconfig vs ip](https://youtu.be/XiERevpBTAk?list=PLW5y1tjAOzI2ZYTlMdGzCV8AJuoqW5lKB)
+
  
 # 109.3 Basic network troubleshooting
 
