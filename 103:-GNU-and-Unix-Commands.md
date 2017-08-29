@@ -98,6 +98,8 @@ Terms and Utilities:
 
 [IBM: Text streams and filters](https://www.ibm.com/developerworks/library/l-lpic1-103-2/)
 
+[UrbanPenguin: Expand and Unexpand](https://youtu.be/GeJbfP-D2BM)
+
 [Steven Gordon- File Operations 1: touch, nano, wc, man](https://youtu.be/Xe72WbxaT8k)
 
 [Steven Gordon- File Operations 2: touch, nano, wc, man](https://youtu.be/_4wO_0m-UMs)
@@ -107,6 +109,12 @@ Terms and Utilities:
 [Jason Wertz: Basics of Viewing Files in Linux](https://youtu.be/hQvK5kComDg)
 
 [Unix Commands Tutorial for Beginners: Find, Regular Expression, grep, aw and, sed](https://youtu.be/dp_-LEJ9eh8)
+
+[UrbanPenguin: Cat, Head, Tail](https://youtu.be/N9ksurobfMU?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
+
+[UrbanPenguin: Using split](https://youtu.be/Dx1ABCLgF7c?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
+
+[UrbanPenguin: Using Join](https://youtu.be/b3Ybtr6xti4?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
 
 [UrbanPenguin: Understanding the Linux Paste Command](https://youtu.be/gZ5fUdR2I8I)
 
