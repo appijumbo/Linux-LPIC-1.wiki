@@ -82,3 +82,8 @@ A fantastically well produced series of tutorials on [Linux](https://www.youtube
 Well produced tips for [getting started on Linux Terminal](https://www.youtube.com/playlist?list=PLW5y1tjAOzI2ZYTlMdGzCV8AJuoqW5lKB). 
 
 Also Hak5 have an entire series on the [Secure Shell Cryptographic Network](https://www.youtube.com/playlist?list=PLW5y1tjAOzI3IjZWkI4Qh0GP2bPTTF83a) as well as a series on [Wireshark](https://www.youtube.com/playlist?list=PLW5y1tjAOzI30OkWG_rhUstdJTk1FgU2W) for packet capturing and analysis.
+
+
+## [Computer Hope](https://www.computerhope.com/unix.htm#commands)
+
+Probably every single command you'll ever use, this is an excellent wealth of information on [Linux Commands](https://www.computerhope.com/unix.htm#commands)
