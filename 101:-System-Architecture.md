@@ -54,8 +54,6 @@ Terms and Utilities:
 
 [UrbanPenguin: Booting a Linux system](https://youtu.be/KwhsBCZqKUM?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
 
-[UrbanPenguin: Changing Run Levels](https://youtu.be/qnKWA0vs27Q)
-
 [Joe Collins: Mr. Desktop & Mr. Server Episode 6 | Using systemd](https://youtu.be/2jyIUwfTWq8)
  
 # 101.3 Change runlevels / boot targets and shutdown or reboot system
@@ -82,3 +80,7 @@ Terms and Utilities:
     wall
 
 [IBM: Runlevels, boot targets, shutdown, and reboot](https://www.ibm.com/developerworks/linux/library/l-lpic1-101-3/index.html)
+
+[UrbanPenguin: Changing Run Levels](https://youtu.be/qnKWA0vs27Q)
+
+[UrbanPenguin: Using the shutdown command](https://youtu.be/_ix0lLByIuk?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
