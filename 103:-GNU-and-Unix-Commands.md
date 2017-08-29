@@ -250,6 +250,14 @@ Terms and Utilities:
 
 [IBM: Create, monitor, and kill processes](https://www.ibm.com/developerworks/library/l-lpic1-103-5/index.html)
 
+[tutorialLinux: Processes Overview](https://youtu.be/ls5cGi12kGw)
+
+[tutorialLinux: Process Signals](https://youtu.be/lP7xoqkqDZQ?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
+
+[tutorialLinux: State, Niceness, and How to Monitor Processes](https://youtu.be/vsEJz9aKGKU)
+
+[tutorialLinux: The /proc Filesystem](https://youtu.be/0XdjODvsRN8)
+
 [Joe Collins: Linux Tip | How to use Htop](https://youtu.be/Qw2ZUf0hTF8?list=PLTXMX1FE5Hj5VXTRzXZlfpLSGuxgpn-OB)
 
 [UrbanPenguin: Managing Linux processes with PS and KILL](https://youtu.be/a3zvlU6VWh8)
