@@ -81,9 +81,17 @@ Terms and Utilities:
     apt-cache
     aptitude
 
-[IBM: Debian package management](https://www.ibm.com/developerworks/library/l-lpic1-102-4/) 
+[IBM: Debian package management](https://www.ibm.com/developerworks/library/l-lpic1-102-4/)
+
+
 
 [Geek Blog: Apt-Get Package Manager](https://youtu.be/p0k6Ok-Xuqw)
+
+[TuxDigital: Simplify Your Command-Line with APT instead of apt-get](https://youtu.be/aJZgiy2x5nc?list=PLbFVcOQ-YH_I4-fDcPU4f2L0l7sHBky-8)
+
+[Hak5: Apt vs Apt-Get - HakTip 151 ](https://youtu.be/9jNcjdQxEV8)
+
+
 
 # 102.5 Use RPM and YUM package management
 Description: Candidates should be able to perform package management using RPM and YUM tools.
@@ -105,3 +113,10 @@ Terms and Utilities:
 [IBM: RPM and YUM package management](https://www.ibm.com/developerworks/library/l-lpic1-102-5/)
 
 [YUM Package Manager](https://youtu.be/OIQipGY6SKQ)
+
+
+### Snap Packages
+
+[TuxDigital: Ubuntu Snappy and Snap Packages](https://youtu.be/0ApRUndiXKU?list=PLbFVcOQ-YH_I4-fDcPU4f2L0l7sHBky-8)
+
+[Joe Collins: An Introduction To Snap Packages for Linux](https://youtu.be/j40tNL3t4gw)
