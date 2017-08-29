@@ -68,6 +68,8 @@ Terms and Utilities:
     umount
 
 [IBM: Control mounting and unmounting of filesystems](https://www.ibm.com/developerworks/library/l-lpic1-104-3/index.html)
+
+[Jason Wertz: Mounting Drives](https://youtu.be/AH9LEr3k5T4)
  
 # 104.4 Manage disk quotas
 
