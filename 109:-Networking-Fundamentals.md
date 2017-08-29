@@ -28,11 +28,6 @@ Terms and Utilities:
 
 [Steven Gordon: Special IP addresses](https://youtu.be/lA0XC0NY0NI)
 
-
------
-
-### Protocols
-
 * ARP
 
   [Wireshark 101: Address Resolution Protocol, HakTip 124](https://youtu.be/OZi3tVrpI6U?list=PLW5y1tjAOzI30OkWG_rhUstdJTk1FgU2W)
@@ -42,6 +37,7 @@ Terms and Utilities:
   [Wireshark 101: Internet Protocol, HakTip 125](https://youtu.be/UTUVm95FHEM?list=PLW5y1tjAOzI30OkWG_rhUstdJTk1FgU2W)
 
 * TCP
+
   [Wireshark 101: Transmission Control Protocol, HakTip 126](https://youtu.be/iX44XIZafiw?list=PLW5y1tjAOzI30OkWG_rhUstdJTk1FgU2W)
 
 * UDP and ICMP
