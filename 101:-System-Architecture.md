@@ -76,16 +76,3 @@ Terms and Utilities:
     wall
 
 [IBM: Runlevels, boot targets, shutdown, and reboot](https://www.ibm.com/developerworks/linux/library/l-lpic1-101-3/index.html)
-
-
---------
-
-## Filesystem: aka the directory structure
-
-tutorial Linux: Filesystem - aka the directory structure
-
-[Purpose and Absolute/Relative Pathnames](https://youtu.be/ar37viZGQwk?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
-
-[Filesystem Layout Overview: details /bin, /etc, /var, /tmp, etc](https://youtu.be/svh8sSuz5BI?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
-
-[Filesystem Layout: what's traditionally kept in all the directories hanging on root](https://youtu.be/TG5YJe9camA?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
