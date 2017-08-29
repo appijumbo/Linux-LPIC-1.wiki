@@ -6,7 +6,20 @@
 [tutorialLinmux: Sysadmin Book Review: Networking For Systems Administrators](https://youtu.be/3cE5jIcYwfY)
 
 
+#  Top 10 Linux Job Interview Questions
 
+[tutorialLinux Interview questions](https://youtu.be/l0QGLMwR-lY)
+
+How to check the kernel version of a Linux system?
+How to see the current IP address on Linux?
+How to check for free disk space in Linux?
+How to see if a Linux service is running?
+How to check the size of a directory in Linux?
+How to check for open ports in Linux?
+How to check Linux process information (CPU usage, memory, user information, etc.)?
+How to deal with mounts in Linux
+Man pages
+Other resources
 
 
 
