@@ -137,3 +137,8 @@ Terms and Utilities:
 [TuxDigital: Ubuntu Snappy and Snap Packages](https://youtu.be/0ApRUndiXKU?list=PLbFVcOQ-YH_I4-fDcPU4f2L0l7sHBky-8)
 
 [Joe Collins: An Introduction To Snap Packages for Linux](https://youtu.be/j40tNL3t4gw)
+
+
+------
+
+[Jason Wertz: The Basics of Installing Software from Source in Linux](https://youtu.be/8PPsRowfJKA?list=PLHE8wkAai4cpXWVhQw4vU0GOQ98NUzrnC)
