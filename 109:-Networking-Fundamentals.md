@@ -149,6 +149,9 @@ Terms and Utilities:
     tracepath6
     netcat
 
+
+[tutorialLinux: What's happening on this machine?](https://youtu.be/EbOEqycEFeM?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
+
 [Linux Command Review: ifconfig, ethtool, arp, netstat](https://youtu.be/511onkvdmUg)
 
 [Steven Gordon: Capturing Ping in a Virtual Linux Network](https://youtu.be/x_h_sFQqk5U)
