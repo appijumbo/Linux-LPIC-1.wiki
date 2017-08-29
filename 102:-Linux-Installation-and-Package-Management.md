@@ -125,6 +125,8 @@ Terms and Utilities:
 
 [IBM: RPM and YUM package management](https://www.ibm.com/developerworks/library/l-lpic1-102-5/)
 
+[UrbanPenguin: Using rpm2cpio](https://youtu.be/ebmcjnGKC_U?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
+
 [UrbanPenguin: Package Management with RPM and YUM](https://youtu.be/pPRLLcF7KRU?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
 
 [GeekBlogTV: YUM Package Manager](https://youtu.be/OIQipGY6SKQ)
