@@ -27,6 +27,45 @@ Terms and Utilities:
 [Steven Gordon: IP Addressing](https://youtu.be/OSbspmsKWs0)
 
 [Steven Gordon: Special IP addresses](https://youtu.be/lA0XC0NY0NI)
+
+
+-----
+
+### Protocols
+
+* ARP
+
+  [Wireshark 101: Address Resolution Protocol, HakTip 124](https://youtu.be/OZi3tVrpI6U?list=PLW5y1tjAOzI30OkWG_rhUstdJTk1FgU2W)
+
+* IP
+
+  [Wireshark 101: Internet Protocol, HakTip 125](https://youtu.be/UTUVm95FHEM?list=PLW5y1tjAOzI30OkWG_rhUstdJTk1FgU2W)
+
+* TCP
+  [Wireshark 101: Transmission Control Protocol, HakTip 126](https://youtu.be/iX44XIZafiw?list=PLW5y1tjAOzI30OkWG_rhUstdJTk1FgU2W)
+
+* UDP and ICMP
+
+  [Wireshark 101: User Datagram Protocol and Internet Control Message Protocol, Haktip 127](https://youtu.be/q2OdjjXqBpk)
+
+* DHCP
+
+  [Wireshark 101: The Dynamic Host Configuration Protocol, HakTip 128](https://youtu.be/a-JR5qL3zw8?list=PLW5y1tjAOzI30OkWG_rhUstdJTk1FgU2W)
+
+* DNS
+
+  [Wireshark 101: The Domain Name System, HakTip 129](https://youtu.be/3w4zGR6vjvo?list=PLW5y1tjAOzI30OkWG_rhUstdJTk1FgU2W)
+
+* HTTP
+
+  [Wireshark 101: Hypertext Transfer Protocol, HakTip 130](https://youtu.be/RYCH7-PfJpY?list=PLW5y1tjAOzI30OkWG_rhUstdJTk1FgU2W)
+
+* The OSI Model
+
+  [Wireshark 101: The OSI Model, Hak5 116](https://youtu.be/dN8PcdOdcHs?list=PLW5y1tjAOzI30OkWG_rhUstdJTk1FgU2W)
+
+
+
  
 # 109.2 Basic network configuration
 
@@ -133,40 +172,3 @@ A popular network analysis and packet capture tool
 [HakTip: Wireshark - Packet Capturing and Analysis a 30+ series](https://www.youtube.com/playlist?list=PLW5y1tjAOzI30OkWG_rhUstdJTk1FgU2W)
 
  [Wireshark 101: How to Wireshark, Haktip 115](https://youtu.be/f4zqMDzXt6k?list=PLW5y1tjAOzI30OkWG_rhUstdJTk1FgU2W)
-
------
-
-### Protocols
-
-* ARP
-
-  [Wireshark 101: Address Resolution Protocol, HakTip 124](https://youtu.be/OZi3tVrpI6U?list=PLW5y1tjAOzI30OkWG_rhUstdJTk1FgU2W)
-
-* IP
-
-  [Wireshark 101: Internet Protocol, HakTip 125](https://youtu.be/UTUVm95FHEM?list=PLW5y1tjAOzI30OkWG_rhUstdJTk1FgU2W)
-
-* TCP
-  [Wireshark 101: Transmission Control Protocol, HakTip 126](https://youtu.be/iX44XIZafiw?list=PLW5y1tjAOzI30OkWG_rhUstdJTk1FgU2W)
-
-* UDP and ICMP
-
-  [Wireshark 101: User Datagram Protocol and Internet Control Message Protocol, Haktip 127](https://youtu.be/q2OdjjXqBpk)
-
-* DHCP
-
-  [Wireshark 101: The Dynamic Host Configuration Protocol, HakTip 128](https://youtu.be/a-JR5qL3zw8?list=PLW5y1tjAOzI30OkWG_rhUstdJTk1FgU2W)
-
-* DNS
-
-  [Wireshark 101: The Domain Name System, HakTip 129](https://youtu.be/3w4zGR6vjvo?list=PLW5y1tjAOzI30OkWG_rhUstdJTk1FgU2W)
-
-* HTTP
-
-  [Wireshark 101: Hypertext Transfer Protocol, HakTip 130](https://youtu.be/RYCH7-PfJpY?list=PLW5y1tjAOzI30OkWG_rhUstdJTk1FgU2W)
-
-* The OSI Model
-
-  [Wireshark 101: The OSI Model, Hak5 116](https://youtu.be/dN8PcdOdcHs?list=PLW5y1tjAOzI30OkWG_rhUstdJTk1FgU2W)
-
-
