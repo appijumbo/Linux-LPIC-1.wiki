@@ -351,6 +351,8 @@ Terms and Utilities:
 
 [IBM: File editing with vi](https://www.ibm.com/developerworks/library/l-lpic1-103-8/index.html)
 
+[UrbanPenguin: Using vi The basics](https://youtu.be/HMpB28l1sLc)
+
 [Command Line Basics 9: Introduction to Vi/Vim editor](https://youtu.be/dyXK3d9Nxsw)
 
 [Command Line Basics 10: Editing with Vi/Vim editor](https://youtu.be/KFxnHL5Th7c?list=PLVqGqrTs4ZWOhcApSWYIX_rnPMZDAClJa)
