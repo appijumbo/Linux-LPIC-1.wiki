@@ -21,6 +21,8 @@ Terms and Utilities:
 
 [IBM: Create partitions and filesystems](https://www.ibm.com/developerworks/library/l-lpic1-104-1/index.html) 
 
+[Joe Collins: Working with Drives and Filesystems](https://youtu.be/JBRFEvsvQPQ?list=PLTXMX1FE5Hj4q0078_U4iP7JnEC8LPQaP)
+
 # 104.2 Maintain the integrity of filesystems
 
 Description: Candidates should be able to maintain a standard filesystem, as well as the extra data associated with a journaling filesystem.
