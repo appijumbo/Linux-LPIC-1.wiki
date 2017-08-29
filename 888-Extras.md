@@ -1,10 +1,10 @@
-
 # Where to get help
 
 [tutorialLinux: Sysadmin Training: Where to find Answers to Technical Questions](https://youtu.be/kXWZz8RcW4o)
 
 [tutorialLinmux: Sysadmin Book Review: Networking For Systems Administrators](https://youtu.be/3cE5jIcYwfY)
 
+-------
 
 #  Top 10 Linux Job Interview Questions
 
@@ -21,7 +21,21 @@ How to deal with mounts in Linux
 Man pages
 Other resources
 
+-----
 
+## Introducing Unix
+
+Ever wondered why Linux is lin *ux* ? It's because Linux is based on UNIX which was created in the late 1960's by Bell Laboratories and thanks to Linux is still the worlds most dominant operating system paradigm. 
+
+[AT&T Archives: The UNIX Operating System](https://youtu.be/tc4ROCJYbm0)
+
+Made in 1982 this video is a really interesting way to learn about why Unix, (and now Linux) works the way it works. Pay special attention to the discussion on the [kernel, shell and pipes](https://youtu.be/tc4ROCJYbm0?t=4m56s). Enjoy the 1980's beards too! And should you want to see a modern discussion on the same pipes topic from the same man some 33 years later, then have a look at this interview with [Professor Brian Kernighan](https://youtu.be/vT_J6xc-Az0?t=6m24s)
+
+[Introduction to UNIX](https://youtu.be/2peBJVvfv_E)
+
+Nick Gonella introduces UNIX beginning with the history of UNIX, what distinguishes the UNIX system structure, and discussing the philosophy of UNIX.
+
+-----
 
 This may be found in other certificates, but I've found it useful so it's included ad hoc here
 
