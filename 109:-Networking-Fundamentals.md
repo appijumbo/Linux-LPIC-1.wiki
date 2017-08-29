@@ -149,6 +149,7 @@ Terms and Utilities:
     tracepath6
     netcat
 
+[UrbanPenguin: Network troubleshooting](https://youtu.be/FshFlHVLIH8)
 
 [tutorialLinux: What's happening on this machine?](https://youtu.be/EbOEqycEFeM?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
 
