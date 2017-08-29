@@ -28,6 +28,15 @@ The following is a partial list of the used files, terms and utilities:
 
 [IBM: Customize and use the shell environment](https://www.ibm.com/developerworks/library/l-lpic1-105-1/index.html)
 
+[tutorialLinux: Everything You Need to Know About $PATH in Bash](https://youtu.be/rJMFxIbDe-g?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
+
+[tutorialLinux: The Linux 'script' Command - Record Your Shell Sessions](https://youtu.be/tweyWNr6X18?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
+
+[tutorialLinux: Shell Aliases: how to create, remove, and persist and why](https://youtu.be/vz2DGSBBpXg?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
+
+[Opensource.com: How to set your $PATH variable in Linux](https://opensource.com/article/17/6/set-path-linux)
+
+
 [Opensource.com: Bash prompt tips and tricks](https://opensource.com/article/17/7/bash-prompt-tips-and-tricks)
 
 [Opensource.com: Which Linux command shell do you prefer?](https://opensource.com/poll/17/3/which-shell-do-you-prefer)
