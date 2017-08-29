@@ -4,6 +4,14 @@
 
 Many of the objectives for LPIC-1 excellently covered though as of August 2017 unfortunately 106, 108, 109 and 110 haven't been written yet
 
+## Red Hat
+
+Note: you will need to register an account at Red Hat to get downloads; worth doing because Red Hat is one of the leading Linux vendors.
+
+[Linux Commands Cheat Sheet](https://developers.redhat.com/promotions/linux-cheatsheet/?intcmp=70160000000h1jYAAQ&utm_source=intcallout&utm_campaign=linuxcontent)
+
+
+
 ## Tutorial Linux
 
 An excellent series covering Linux administration from a working professional Linux administrator
