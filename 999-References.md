@@ -1,11 +1,23 @@
-[IBM A roadmap for LPIC-1](https://www.ibm.com/developerworks/linux/library/l-lpic1-map/index.html)
+IBM
+[A roadmap for LPIC-1](https://www.ibm.com/developerworks/linux/library/l-lpic1-map/index.html)
 
 Many of the objectives for LPIC-1 excellently covered though as of August 2017 unfortunately 106, 108, 109 and 110 haven't been written yet
 
+Tutorial Linux
 
-[tutorialLinux The Linux Basics Course - 47 videos](https://www.youtube.com/playlist?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
+An excellent series covering Linux admistration from a working professioanl; Linux adminstrator
 
+[The Linux Basics Course - 47 videos](https://www.youtube.com/playlist?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
 
+Joe Collins - Ezee Linux
+
+Joe specialises in desktop Linux for newbies. However he also produces introductory guides for deeper topics eg bash.
+
+Some of these videos are dated but its well worth looking at the list
+
+[Linux Tips](https://www.youtube.com/playlist?list=PLTXMX1FE5Hj5VXTRzXZlfpLSGuxgpn-OB)
+
+[Bash Basics](https://www.youtube.com/playlist?list=PLTXMX1FE5Hj5ZJDt_WMbioFpdWO5SGy8r)
 
 
 * [The Urban Penguin: LPCI-1](https://www.youtube.com/playlist?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
