@@ -125,7 +125,32 @@ Terms and Utilities:
 [Quidsup: Uncomplicated Firewall UFW / GUFW Setup Guide for Ubuntu](https://youtu.be/zp0tg6popQ0)
 
 
+------
 
+# Linux Desktop Security
+
+[Joe Collins: Mr. Desktop & Mr. Server Episode 3 | Linux Security Tips](https://youtu.be/bYSB-oCbNLc)
+Discussion on
+
+ Vulnerably vs a virus/trojan/root like - an unwanted program
+
+* Linux hardening - Flash / Java & Updating the kernel and other libraries ,Ghostery and adblock
+
+* Firewalls - software and hardware
+
+* Installing an additional router and connecting your devices to that NOT the provided ISP one that they can log into
+
+* Hardening router by using programs like OpenWRT and DD-WRT mention PFSense and MikroTik
+
+* Password security using LastPass and/or KeePass + SeaHorse
+
+* Keys should have passwords assigned for added protection
+
+* IoT of many insecure devices
+
+* VPN technology using client programs or setting up at the router
+
+* Encryption like gpg and openpgp 
 
 
 
