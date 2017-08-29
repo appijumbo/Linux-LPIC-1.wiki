@@ -75,6 +75,8 @@ Terms and Utilities:
 
 [IBM: Manage shared libraries](https://www.ibm.com/developerworks/library/l-lpic1-102-3/)
 
+[UrbanPenguin: .SO Shared Object Files in Linux -library modules](https://youtu.be/CqUuNCZMGJU)
+
 # 102.4 Use Debian package management
 Description: Candidates should be able to perform package management using the Debian package tools.
 
