@@ -30,6 +30,8 @@ The following is a partial list of the used files, terms and utilities:
 
 [UrbanPenguin: Changing Linux Shells](https://youtu.be/ZAnI2DB4D08)
 
+[UrbanPenguin:  Linux shell variables](https://youtu.be/3BZzFRPYU_I?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
+
 [Command Line Basics 14: Setting up Bash Aliases](https://youtu.be/syk4WelddVk?list=PLVqGqrTs4ZWOhcApSWYIX_rnPMZDAClJa)
 
 [tutorialLinux: Everything You Need to Know About $PATH in Bash](https://youtu.be/rJMFxIbDe-g?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
