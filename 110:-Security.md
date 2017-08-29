@@ -87,6 +87,12 @@ Terms and Utilities:
 
 [Steven Gordon - wget, ssh, nc](https://youtu.be/vxFjGuBej9g)
 
+[Joe Collins:  Use SSH and SCP to Manage Lots of Linux Machines](https://youtu.be/KzSYG0Tah7E?list=PLTXMX1FE5Hj4q0078_U4iP7JnEC8LPQaP)
+
+[Joe Collins: How To Use SSH Remote Login](https://youtu.be/lLyjnuWVqMk)
+
+[Quidsup:  How to use SSH in Ubuntu](https://youtu.be/LWr6VCgLxBs)
+
 [Hak5: SSH - from symmetric and asymmetric to block and stream ciphers](https://youtu.be/_e6wBBZAjJM?list=PLW5y1tjAOzI3IjZWkI4Qh0GP2bPTTF83a)
 
 [Passwords in Unix, One-Time-Passwords and 2 Factor Authentication, Hak5 1114 part1](https://youtu.be/hbTKYNGnDjo)
@@ -106,6 +112,12 @@ Terms and Utilities:
 [Hak5 - SSH Tunneling with Proxychains, Hak5 1119 part2](https://youtu.be/TEuus9-nXNY?list=PLW5y1tjAOzI3IjZWkI4Qh0GP2bPTTF83a)
 
 [Hak5 - SSH Tunneling with Proxychains, Hak5 1119 part3](https://youtu.be/zQn0kxR073I)
+
+
+-----
+
+## Firewall
+
 
 
 
