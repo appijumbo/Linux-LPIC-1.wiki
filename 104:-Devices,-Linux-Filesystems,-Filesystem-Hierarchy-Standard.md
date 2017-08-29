@@ -49,6 +49,8 @@ Terms and Utilities:
  
 [IBM: Maintain the integrity of filesystems](https://www.ibm.com/developerworks/library/l-lpic1-104-2/index.html)
 
+[Jason Wertz:  Basics of Working With Storage Devices in Linux](https://youtu.be/TQ5m6TgzWx0)
+
 # 104.3 Control mounting and unmounting of filesystems
 
 Description: Candidates should be able to configure the mounting of a filesystem.
