@@ -40,7 +40,20 @@ Terms and Utilities:
 
   * [Part4](https://youtu.be/yz3lkSqioyU?list=PL18AF3812A53E11C5)
 
+
 ----
+
+### Brian Will: the internet
+
+  * [Part 1](https://youtu.be/xABhlr_1nSc)
+
+  * [Part 2](https://youtu.be/7IC9BqDqyxU?list=PLA81AF45BBA0C1736)
+
+  * [Part 3](https://youtu.be/Q_X4gC4R0d8?list=PLA81AF45BBA0C1736)
+
+  * [Part 4](https://youtu.be/mVKcCaRTqco?list=PLA81AF45BBA0C1736)
+
+-----
 
 * ARP
 
