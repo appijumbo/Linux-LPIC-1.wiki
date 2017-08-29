@@ -67,5 +67,8 @@ excellent command line Linux tutorials
 [Command Line Basics](https://www.youtube.com/playlist?list=PLVqGqrTs4ZWOhcApSWYIX_rnPMZDAClJa) 
 
 
+## GeekBlogTV
+
+[Linux For Beginners](https://www.youtube.com/playlist?list=PL9n5xWGy9hoAL_U2sqt6ryaJVyYoRU3sh) a collection of Linux based videos. A little rough round the edges at time but they have plenty of heart from an enthusiastic Linux geek.
 
 
