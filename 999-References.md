@@ -55,6 +55,12 @@ Produces superb quality engineering tutorials on computer science related subjec
 [Computer Literacy - data and files](https://www.youtube.com/playlist?list=PL922CA988BD2E7C1E)
 
 
+## Corey Schafer
+
+A collection of 11 [Linux/Mac related tutorials](https://www.youtube.com/playlist?list=PL-osiE80TeTvGhHkpvfmKWOiIPF8UVy6c)
+
+
+
 
 
 
