@@ -83,6 +83,8 @@ Terms and Utilities:
 
 [IBM: Customize or write simple scripts](https://www.ibm.com/developerworks/library/l-lpic1-105-2/index.html)
 
+[UrbanPenguin: Customize and Write Simple Scripts](https://youtu.be/kNXcG_qd2ag)
+
 [Joe Collins: Beginner's Guide to the Bash Terminal](https://youtu.be/oxuRxtrO2Ag?list=PLTXMX1FE5Hj4q0078_U4iP7JnEC8LPQaP)
 
 [Joe Collins: Ubuntu 16.04 3rd Party Install Script](https://youtu.be/17CFUNxzNtc)
