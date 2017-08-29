@@ -210,6 +210,8 @@ Terms and Utilities:
 
 [IBM: Streams, pipes, and redirects](https://www.ibm.com/developerworks/library/l-lpic1-103-4/index.html)
 
+[tutorialLinux: Shell Features - Pipes and Redirection](https://youtu.be/-Z5tCri-QlI)
+
 [Jason Wertz: Intro to xargs](https://youtu.be/8kAB_VgokMY)
 
 [UrbanPenguin: Using xargs in Linux](https://youtu.be/zcHGcIu_65k)
@@ -297,6 +299,8 @@ Terms and Utilities:
     regex(7)
 
 [IBM: Search text files using regular expressions](https://www.ibm.com/developerworks/library/l-lpic1-103-7/index.html)
+
+[tutorialLinux: Filtering Output and Finding Things && , cut, sort, uniq, wc, grep](https://youtu.be/nLa6jAbULe8?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
 
 [UNIX Shell Regular Expressions and the sed and grep commands](https://youtu.be/WX5Zfflvdt0)
 
