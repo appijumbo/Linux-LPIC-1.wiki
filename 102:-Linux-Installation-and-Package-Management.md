@@ -48,6 +48,10 @@ The following is a partial list of the used files, terms and utilities:
 
 [IBM: Install a boot manager](https://www.ibm.com/developerworks/library/l-lpic1-102-2/)
 
+[UrbanPenguin: Installing GRUB](https://youtu.be/WRgvglN6a_o?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
+
+[UrbanPenguin: Basic configuration of GRUB2 on Red Hat Enterprise Linux 7](https://youtu.be/FjnT6utpeq4?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
+
 [Opensource.com: An introduction to the Linux boot and startup processes](https://opensource.com/article/17/2/linux-boot-and-startup)
 
 [Opensource.com: An introduction to GRUB2 configuration for your Linux machine](https://opensource.com/article/17/3/introduction-grub2-configuration-linux)
