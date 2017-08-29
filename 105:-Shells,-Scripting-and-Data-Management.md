@@ -136,6 +136,8 @@ Terms and Utilities:
 
 [IBM: Use basic SQL commands](https://www.ibm.com/developerworks/library/l-lpic1-105-3/index.html)
 
+[UrbanPenguin: SQL data management](https://youtu.be/8xIDCZOXW7w)
+
 [Command Line Basics 13: Using MySQL from Command Line](https://youtu.be/JoVLldJXzzs)
 
 [Opensource.com: MySQL and database programming for beginners](https://opensource.com/life/16/10/all-things-open-interview-dave-stokes)
