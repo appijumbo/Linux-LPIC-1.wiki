@@ -127,9 +127,10 @@ Terms and Utilities:
 
 ------
 
-# Linux Desktop Security
+## Linux Desktop Security
 
 [Joe Collins: Mr. Desktop & Mr. Server Episode 3 | Linux Security Tips](https://youtu.be/bYSB-oCbNLc)
+
 Discussion on
 
  Vulnerably vs a virus/trojan/root like - an unwanted program
