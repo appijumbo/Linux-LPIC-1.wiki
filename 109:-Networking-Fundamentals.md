@@ -194,6 +194,8 @@ Terms and Utilities:
     dig
     getent
 
+[UrbanPenguin: Client Side DNS](https://youtu.be/0Cbt5ugMmc4?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
+
 [Quidsip: How to setup DDClient - Dynamic DNS IP Updater for Ubuntu](https://youtu.be/iuDCuUEmKF4)
 
 
