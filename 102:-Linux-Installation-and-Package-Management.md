@@ -25,6 +25,8 @@ Terms and Utilities:
 
 [Joe Collins: Learning the Linux File System](https://youtu.be/HIXzJ3Rz9po?list=PLTXMX1FE5Hj4q0078_U4iP7JnEC8LPQaP)
 
+[Joe Collins: Partition Schemes, Swap Space and File Fragmentation](https://youtu.be/1OEidskpcC0)
+
 
 # 102.2 Install a boot manager
 Description: Candidates should be able to select, install and configure a boot manager.
