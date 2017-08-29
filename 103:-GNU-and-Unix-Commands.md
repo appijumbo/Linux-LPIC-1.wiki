@@ -199,6 +199,8 @@ Terms and Utilities:
 
 [Jason Wertz: Using Zip and Tar](https://youtu.be/SxlHniGiu90)
 
+[Jason Wertz: Archiving Files in Linux](https://youtu.be/_CItUGbd3dw)
+
 [UrbanPenguin: mkdir and rmdir](https://youtu.be/eDFhGyC0QUQ)
 
 [UrbanPenguin: Copy and Move Files in Linux](https://youtu.be/E3hBL8GvOSQ)
