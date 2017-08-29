@@ -118,6 +118,14 @@ Terms and Utilities:
 
 ## Firewall
 
+[Joe Collins: Anti-Virus and Firewall Software for Linux](https://youtu.be/4Ofj2hBlo3Q)
+
+[Joe Collins: Linux Tip | Setup a Simple Firewall](https://youtu.be/0fsFZnNlV2E?list=PLTXMX1FE5Hj5VXTRzXZlfpLSGuxgpn-OB)
+
+[Quidsup: Uncomplicated Firewall UFW / GUFW Setup Guide for Ubuntu](https://youtu.be/zp0tg6popQ0)
+
+
+
 
 
 
