@@ -74,3 +74,9 @@ excellent command line Linux tutorials
 ## Jason Wertz
 
 A fantastically well produced series of tutorials on [Linux](https://www.youtube.com/playlist?list=PLHE8wkAai4cpXWVhQw4vU0GOQ98NUzrnC)
+
+## Hak5
+
+Well produced tips for [getting started on Linux Terminal](https://www.youtube.com/playlist?list=PLW5y1tjAOzI2ZYTlMdGzCV8AJuoqW5lKB). 
+
+Also Hak5 have an entire series on the [Secure Shell Cryptographic Network](https://www.youtube.com/playlist?list=PLW5y1tjAOzI3IjZWkI4Qh0GP2bPTTF83a) as well asa series on [ Wireshark for packet capturing and analysis](https://www.youtube.com/playlist?list=PLW5y1tjAOzI30OkWG_rhUstdJTk1FgU2W) 
