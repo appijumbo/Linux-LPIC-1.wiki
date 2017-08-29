@@ -52,6 +52,9 @@ Terms and Utilities:
 [What's happening on this machine?](https://youtu.be/EbOEqycEFeM?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
 * who's logged in, process resources in use, network exposure -netstat
 
+[Everything You Need to Know About $PATH in Bash](https://youtu.be/rJMFxIbDe-g?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
+
+
 -----
 
 [Jason Wertz :Path & Command Basics](https://youtu.be/irYWpAZKurA)
