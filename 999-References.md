@@ -60,6 +60,11 @@ Produces superb quality engineering tutorials on computer science related subjec
 A collection of 11 [Linux/Mac related tutorials](https://www.youtube.com/playlist?list=PL-osiE80TeTvGhHkpvfmKWOiIPF8UVy6c)
 
 
+## Drupalize.Me
+
+excellent command line Linux tutorials
+
+[Command Line Basics](https://www.youtube.com/playlist?list=PLVqGqrTs4ZWOhcApSWYIX_rnPMZDAClJa) 
 
 
 
