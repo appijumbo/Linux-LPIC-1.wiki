@@ -209,6 +209,8 @@ Terms and Utilities:
 
 [IBM: Streams, pipes, and redirects](https://www.ibm.com/developerworks/library/l-lpic1-103-4/index.html)
 
+[tutorialLinux: 'tee' - Watch & Log Command Output](https://youtu.be/09v8vDOpdYo?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
+
 [tutorialLinux: Shell Features - Pipes and Redirection](https://youtu.be/-Z5tCri-QlI)
 
 [Jason Wertz: Intro to xargs](https://youtu.be/8kAB_VgokMY)
