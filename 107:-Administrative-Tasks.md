@@ -106,6 +106,7 @@ Terms and Utilities:
 
 [IBM: Localisation and internationalisation](https://www.ibm.com/developerworks/library/l-lpic1-107-3/index.html)
 
+[UrbanPenguin:  Localisation and internationalisation](https://youtu.be/2DuIF--UEF0?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
 
 -------
 
