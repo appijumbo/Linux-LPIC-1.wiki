@@ -87,6 +87,14 @@ Terms and Utilities:
 
 [Steven Gordon - wget, ssh, nc](https://youtu.be/vxFjGuBej9g)
 
+[Command Line Basics 6: Using SSH and SCP](https://youtu.be/rm6pewTcSro)
+
+[tutorialLinux: SSH: The Absolute Basics](https://youtu.be/rfYZR6opTVg)
+
+[tutorialLinux: SSH: Setting up](https://youtu.be/n9QBoXKot40)
+
+[tutorialLinux: SSH: Browse the Web Safely](https://youtu.be/__VASPeU82Q)
+
 [Joe Collins:  Use SSH and SCP to Manage Lots of Linux Machines](https://youtu.be/KzSYG0Tah7E?list=PLTXMX1FE5Hj4q0078_U4iP7JnEC8LPQaP)
 
 [Joe Collins: How To Use SSH Remote Login](https://youtu.be/lLyjnuWVqMk)
