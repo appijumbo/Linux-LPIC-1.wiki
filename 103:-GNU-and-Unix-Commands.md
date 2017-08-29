@@ -23,6 +23,8 @@ Terms and Utilities:
 
 [IBM: The Linux command line](https://www.ibm.com/developerworks/library/l-lpic1-103-1/)
 
+[Joe Collins: Beginner's Guide to the Bash Terminal,1hr 15min](https://youtu.be/oxuRxtrO2Ag)
+
 [Jason Wertz :Path & Command Basics](https://youtu.be/irYWpAZKurA)
 
 [Jason Wertz: Getting Around in Unix - Basics](https://youtu.be/ZcBQ7I3YnOs)
