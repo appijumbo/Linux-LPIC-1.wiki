@@ -52,9 +52,6 @@ Terms and Utilities:
 [What's happening on this machine?](https://youtu.be/EbOEqycEFeM?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
 * who's logged in, process resources in use, network exposure -netstat
 
-[Everything You Need to Know About $PATH in Bash](https://youtu.be/rJMFxIbDe-g?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
-
-
 -----
 
 [Jason Wertz :Path & Command Basics](https://youtu.be/irYWpAZKurA)
@@ -62,8 +59,6 @@ Terms and Utilities:
 [Jason Wertz: Getting Around in Unix - Basics](https://youtu.be/ZcBQ7I3YnOs)
 
 [Jason Wertz: Basics of Getting Help in Linux](https://youtu.be/QSPPGmS-UPA)
-
-[Opensource.com: How to set your $PATH variable in Linux](https://opensource.com/article/17/6/set-path-linux)
 
 [Steven Gordon- Directory Operations: pwd, cd, ls, mkdir, rmdir, TAB autocomplete](https://youtu.be/sHGoJsAEpsM)
 
