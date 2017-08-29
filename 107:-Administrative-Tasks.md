@@ -27,6 +27,8 @@ Terms and Utilities:
 
 [IBM: Manage user and group accounts and related system files](https://www.ibm.com/developerworks/library/l-lpic1-107-1/index.html) 
 
+[UrbanPenguin: Managing Users and Groups](https://youtu.be/BvScm5rffIc?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
+
 [tutorialLinux: Basic Linux Access Control](https://youtu.be/WhCIuGjhH-0?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
 
 [tutorialLinux: useradd, userdel, and usermod](https://youtu.be/UN1QB5BIvps)
