@@ -87,6 +87,8 @@ Terms and Utilities:
 
 [UrbanPenguin: Customize and Write Simple Scripts](https://youtu.be/kNXcG_qd2ag)
 
+[UrbanPenguin: Linux Bash For Loops for Everyday](https://youtu.be/nof6wgkZJnI?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
+
 [Joe Collins: Beginner's Guide to the Bash Terminal](https://youtu.be/oxuRxtrO2Ag?list=PLTXMX1FE5Hj4q0078_U4iP7JnEC8LPQaP)
 
 [Joe Collins: Ubuntu 16.04 3rd Party Install Script](https://youtu.be/17CFUNxzNtc)
