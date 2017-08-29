@@ -27,15 +27,15 @@ Terms and Utilities:
 
 [tutorialLinux: Your First 5 Minutes](https://youtu.be/id3DGvljhT4)
 
-> How to see the current directory in the Linux filesystem
+*    How to see the current directory in the Linux filesystem
 
-> How to change directories in Linux -with shortcuts
+*    How to change directories in Linux -with shortcuts
 
-> How to see what's inside a directory
+*    How to see what's inside a directory
 
-> Bonus: where e-mail addresses came from
+*    Bonus: where e-mail addresses came from
 
-> Where 'root' is on the filesystem
+*    Where 'root' is on the filesystem
 
 
 [Jason Wertz :Path & Command Basics](https://youtu.be/irYWpAZKurA)
