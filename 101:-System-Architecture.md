@@ -50,6 +50,8 @@ Terms and Utilities:
 
 [IBM: Boot the system](https://www.ibm.com/developerworks/linux/library/l-lpic1-101-2/index.html)
 
+[UrbanPenguin: Booting a Linux system](https://youtu.be/KwhsBCZqKUM?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
+
 [Joe Collins: Mr. Desktop & Mr. Server Episode 6 | Using systemd](https://youtu.be/2jyIUwfTWq8)
  
 # 101.3 Change runlevels / boot targets and shutdown or reboot system
