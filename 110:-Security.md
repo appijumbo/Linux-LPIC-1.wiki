@@ -59,7 +59,8 @@ Terms and Utilities:
     /etc/hosts.allow
     /etc/hosts.deny
 
- 
+[UrbanPenguin: Setup host security](https://youtu.be/VU3-utWYOXM)
+
 # 110.3 Securing data with encryption
 
 Description: The candidate should be able to use public key techniques to secure data and communication.
@@ -86,6 +87,7 @@ Terms and Utilities:
     gpg
     ~/.gnupg/
 
+[UrbanPenguin: Securing data with encryption](https://youtu.be/Ltfz9fs_ZOc?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
 
 [Steven Gordon - wget, ssh, nc](https://youtu.be/vxFjGuBej9g)
 
