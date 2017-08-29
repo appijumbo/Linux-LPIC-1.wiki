@@ -75,5 +75,7 @@ This may be found in other certificates, but I've found it useful so it's includ
 
 [The kernel and where its located](https://youtu.be/rTcnTOXf_jM)
 
+[Jason Wertz: Introduction to Kernel Modules](https://youtu.be/ID3gjDflqyA)
+
 
 
