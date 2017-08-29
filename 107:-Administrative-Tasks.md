@@ -84,3 +84,14 @@ Terms and Utilities:
     Unicode
 
 [IBM: Localisation and internationalisation](https://www.ibm.com/developerworks/library/l-lpic1-107-3/index.html)
+
+
+-------
+
+## Memory Management
+
+[The Linux Foundation: Introduction to Memory Management in Linux](https://youtu.be/7aONIVSXiJ8)
+
+[THe Linux Foundation: Introduction to Memory Management in Linux by Alan Ott](https://youtu.be/EWwfMM2AW9g)
+
+[Joe Collins: Linux Talk | Linux Memory Management](https://youtu.be/WeujdYCRrYM)
