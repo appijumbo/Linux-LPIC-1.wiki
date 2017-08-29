@@ -119,13 +119,3 @@ Terms and Utilities:
 
 [Using MySQL from Command Line](https://youtu.be/JoVLldJXzzs)
 
-
--------
-## CRON jobs
-
-[Joe Collins: How To Automate Tasks using Cron](https://youtu.be/bizxL_CA6J8)
-
-[Linux Leech: CRON - task scheduling in linux](https://youtu.be/ljgvo2jM234)
-
-[tutorialLinux:  Linux Basics -- Scheduling Tasks with Cron](https://youtu.be/8j0SWYNglcw)
-
