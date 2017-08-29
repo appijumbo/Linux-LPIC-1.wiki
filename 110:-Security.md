@@ -86,3 +86,29 @@ Terms and Utilities:
 
 
 [Steven Gordon - wget, ssh, nc](https://youtu.be/vxFjGuBej9g)
+
+[Hak5: SSH - from symmetric and asymmetric to block and stream ciphers](https://youtu.be/_e6wBBZAjJM?list=PLW5y1tjAOzI3IjZWkI4Qh0GP2bPTTF83a)
+
+[Passwords in Unix, One-Time-Passwords and 2 Factor Authentication, Hak5 1114 part1](https://youtu.be/hbTKYNGnDjo)
+
+[SSH Server Configuration for Yubikey One-Time-Passwords, Hak5 1114 part2](https://youtu.be/Zzoby_Qc_XI?list=PLW5y1tjAOzI3IjZWkI4Qh0GP2bPTTF83a)
+
+[Hak5 - Emails: GatewayPorts, Known_Hosts and Win-SSH, Hak5 1114 part3](https://youtu.be/pl4EvDSiFPs?list=PLW5y1tjAOzI3IjZWkI4Qh0GP2bPTTF83a)
+
+[Hak5 - Setup SSH Key Pairs in Linux, Hak5 1110 part3](https://youtu.be/ougAC38QCTY?list=PLW5y1tjAOzI3IjZWkI4Qh0GP2bPTTF83a)
+
+[Hak5 - Configuring an OpenSSH Server in Linux, Hak5 1109.3](https://youtu.be/yP0asZEIwN8)
+
+[Hak5 - SSH Protocol Layers and Public Key Authentication, Hak5 1109.1](https://youtu.be/S-G9yaxw0rc?list=PLW5y1tjAOzI3IjZWkI4Qh0GP2bPTTF83a)
+
+[Hak5 - SSH Tunneling with Proxychains, Hak5 1119 part1](https://youtu.be/Wuu_n0Pvbsk)
+
+[Hak5 - SSH Tunneling with Proxychains, Hak5 1119 part2](https://youtu.be/TEuus9-nXNY?list=PLW5y1tjAOzI3IjZWkI4Qh0GP2bPTTF83a)
+
+[Hak5 - SSH Tunneling with Proxychains, Hak5 1119 part3](https://youtu.be/zQn0kxR073I)
+
+
+
+
+
+
