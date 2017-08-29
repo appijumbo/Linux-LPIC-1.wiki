@@ -52,9 +52,6 @@ Terms and Utilities:
 [What's happening on this machine?](https://youtu.be/EbOEqycEFeM?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
 * who's logged in, process resources in use, network exposure -netstat
 
-
-
-
 -----
 
 [Jason Wertz :Path & Command Basics](https://youtu.be/irYWpAZKurA)
@@ -63,9 +60,11 @@ Terms and Utilities:
 
 [Jason Wertz: Basics of Getting Help in Linux](https://youtu.be/QSPPGmS-UPA)
 
-[Opensource: 20 Linux commands every sysadmin should know](https://opensource.com/article/17/7/20-sysadmin-commands)
+[Opensource.com: How to set your $PATH variable in Linux](https://opensource.com/article/17/6/set-path-linux)
 
 [Steven Gordon- Directory Operations: pwd, cd, ls, mkdir, rmdir, TAB autocomplete](https://youtu.be/sHGoJsAEpsM)
+
+[Digital Ocean: How To Read and Set Environmental and Shell Variables](https://www.digitalocean.com/community/tutorials/how-to-read-and-set-environmental-and-shell-variables-on-a-linux-vps)
 
 # 103.2 Process text streams using filters
 Description: Candidates should should be able to apply filters to text streams.
@@ -362,15 +361,7 @@ Terms and Utilities:
 
 [More Editing with Vi/Vim editor](https://youtu.be/UlLnSa6UJ_Y)
 
-
-
 ------
-
-
-
-
-
-
 
 [Linux Leech: dealing with spaces commands](https://youtu.be/lV3npHBt1xA)
 
@@ -422,7 +413,6 @@ Terms and Utilities:
 
 [Bash Scripting](https://youtu.be/57sp8Y0GL40)
 
-
 ----
 
 ### Brian Will: Unix terminals and shells 
@@ -436,3 +426,9 @@ Terms and Utilities:
   * [Part4](https://youtu.be/M82FUtqXdE8?list=PLFAC320731F539902)
 
   * [Part5](https://youtu.be/N8kT2XRNEAg?list=PLFAC320731F539902)
+
+---
+
+# 20 Linux commands every sysadmin should know
+
+[Opensource](https://opensource.com/article/17/7/20-sysadmin-commands)
