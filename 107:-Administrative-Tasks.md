@@ -55,6 +55,18 @@ Terms and Utilities:
 
 [IBM: Automate system administration tasks by scheduling jobs](https://www.ibm.com/developerworks/library/l-lpic1-107-2/index.html)
  
+[Joe Collins:  Mr. Desktop & Mr. Server Episode 7 | Set a Scheduled systemd Job](https://youtu.be/jXDeIJTSnHo)
+
+[Joe Collins: Linux Tip | How To Automate Tasks using Cron](https://youtu.be/bizxL_CA6J8)
+
+[Joe Collins:  Linux Tip | How to Schedule Tasks with Anacron](https://youtu.be/41Lay6ZPtRQ)
+
+[Linux Leech: CRON - task scheduling in linux](https://youtu.be/ljgvo2jM234)
+
+
+
+
+
 # 107.3 Localisation and internationalisation
 
 Description: Candidates should be able to localize a system in a different language than English. As well, an understanding of why LANG=C is useful when scripting.
