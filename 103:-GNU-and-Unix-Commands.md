@@ -25,6 +25,8 @@ Terms and Utilities:
 
 [Joe Collins: Beginner's Guide to the Bash Terminal,1hr 15min](https://youtu.be/oxuRxtrO2Ag)
 
+-----
+
 [tutorialLinux: Your First 5 Minutes](https://youtu.be/id3DGvljhT4)
 
 *    How to see the current directory in the Linux filesystem
@@ -37,6 +39,23 @@ Terms and Utilities:
 
 *    Where 'root' is on the filesystem
 
+[Linux Sysadmin Basics 02 - Basic Commands](https://youtu.be/Lbh8Bh_SEzU?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
+
+*    pwd, ls, cd, mv, rm, rmdir, touch, mkdir, man
+
+[Linux Sysadmin Basics 02.1 - More Basic](https://youtu.be/ZeZVkA1zjWg?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
+
+* Files: head, tail, tail -f, ln -s
+
+* Shell (bash): ctrl-a beginning of line, ctrl-e end of line, ctrl-r backwards history search, ctrl-c to interrupt, clear, ctrl-d closing connections/terminals, poweroff / init 0 / shutdown -h now
+
+[What's happening on this machine?](https://youtu.be/EbOEqycEFeM?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
+* who's logged in, process resources in use, network exposure -netstat
+
+[Text Editors - nano and vi - and commands](https://youtu.be/fEGSA68uAR4?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
+
+
+-----
 
 [Jason Wertz :Path & Command Basics](https://youtu.be/irYWpAZKurA)
 
