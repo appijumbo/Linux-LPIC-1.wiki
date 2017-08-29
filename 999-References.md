@@ -6,7 +6,7 @@ Many of the objectives for LPIC-1 excellently covered though as of August 2017 u
 
 ## Tutorial Linux
 
-An excellent series covering Linux admistration from a working professioanl; Linux adminstrator
+An excellent series covering Linux administration from a working professional Linux administrator
 
 [The Linux Basics Course - 47 videos](https://www.youtube.com/playlist?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
 
