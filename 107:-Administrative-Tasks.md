@@ -75,6 +75,8 @@ Terms and Utilities:
 
 [tutorialLinux:  Linux Basics -- Scheduling Tasks with Cron](https://youtu.be/8j0SWYNglcw)
 
+[Jason Wertz:  Scheduling Jobs in Linux](https://youtu.be/z3EDu_IP8v8?list=PLHE8wkAai4cpXWVhQw4vU0GOQ98NUzrnC)
+
 
 # 107.3 Localisation and internationalisation
 
