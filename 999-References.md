@@ -12,7 +12,9 @@ Note: you will need to register an account at Red Hat to get downloads; worth do
 
 [Linux Commands Cheat Sheet](https://developers.redhat.com/promotions/linux-cheatsheet/?intcmp=70160000000h1jYAAQ&utm_source=intcallout&utm_campaign=linuxcontent)
 
+## Opensource.com
 
+The publishes stories about creating, adopting, and sharing [open source solutions](https://opensource.com/tags/linux). It's owned by Red Hat so has some bias towards there products, however it s well worth searching their archives.
 
 ## Tutorial Linux
 
