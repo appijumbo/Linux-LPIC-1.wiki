@@ -36,7 +36,6 @@ The following is a partial list of the used files, terms and utilities:
 
 [Opensource.com: How to set your $PATH variable in Linux](https://opensource.com/article/17/6/set-path-linux)
 
-
 [Opensource.com: Bash prompt tips and tricks](https://opensource.com/article/17/7/bash-prompt-tips-and-tricks)
 
 [Opensource.com: Which Linux command shell do you prefer?](https://opensource.com/poll/17/3/which-shell-do-you-prefer)
@@ -45,7 +44,7 @@ The following is a partial list of the used files, terms and utilities:
 
 [Joe Collins:  Linux Tip | Make Bash Pretty](https://youtu.be/5z_P_QModzs)
 
-
+[Corey Schafer: Customising terminal with .bash_profile and .bashrc files](https://youtu.be/vDOVEDl2z84)
 
 
 #  105.2 Customize or write simple scripts
