@@ -14,7 +14,7 @@ Note: you will need to register an account at Red Hat to get downloads; worth do
 
 ## Opensource.com
 
-The publishes stories about creating, adopting, and sharing [open source solutions](https://opensource.com/tags/linux). It's owned by Red Hat so has some bias towards there products, however it s well worth searching their archives.
+The publishes stories about creating, adopting, and sharing [open source solutions](https://opensource.com/tags/linux). It's owned by Red Hat so has some bias towards their products, however it s well worth searching its archives.
 
 ## Tutorial Linux
 
