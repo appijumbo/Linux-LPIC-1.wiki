@@ -72,6 +72,8 @@ Terms and Utilities:
     GOK
     emacspeak
 
+[UrbanPenguin: Accessibility](https://youtu.be/8RmH70lBqIg)
+
 [Accessibility in Linux is good - but could be much better](https://opensource.com/life/15/5/accessibility-linux)
 
 [Opensource.com: Emacspeak, an audible interface for Linux](https://opensource.com/life/16/6/emacspeak-brings-linux-blind)
