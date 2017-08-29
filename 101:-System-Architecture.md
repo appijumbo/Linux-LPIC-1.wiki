@@ -82,9 +82,7 @@ Terms and Utilities:
 
 ## Filesystem: aka the directory structure
 
-### tutorial Linux
-
-Filesystem: aka the directory structure
+tutorial Linux: Filesystem - aka the directory structure
 
 [Purpose and Absolute/Relative Pathnames](https://youtu.be/ar37viZGQwk?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
 
