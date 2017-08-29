@@ -25,6 +25,19 @@ Terms and Utilities:
 
 [Joe Collins: Beginner's Guide to the Bash Terminal,1hr 15min](https://youtu.be/oxuRxtrO2Ag)
 
+[tutorialLinux: Your First 5 Minutes](https://youtu.be/id3DGvljhT4)
+
+> How to see the current directory in the Linux filesystem
+
+> How to change directories in Linux -with shortcuts
+
+> How to see what's inside a directory
+
+> Bonus: where e-mail addresses came from
+
+> Where 'root' is on the filesystem
+
+
 [Jason Wertz :Path & Command Basics](https://youtu.be/irYWpAZKurA)
 
 [Jason Wertz: Getting Around in Unix - Basics](https://youtu.be/ZcBQ7I3YnOs)
