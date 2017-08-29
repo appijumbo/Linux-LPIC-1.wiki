@@ -156,3 +156,10 @@ Terms and Utilities:
 [IBM: Find and place system files](https://www.ibm.com/developerworks/library/l-lpic1-104-7/index.html)
 
 [Command Line Basics: Finding Files](https://youtu.be/v7ZidbhkccU)
+
+
+-------
+
+## RAID
+
+[Joe Collins: An Introduction to RAID](https://youtu.be/6uhet7sT5FQ)
