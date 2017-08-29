@@ -221,6 +221,8 @@ Terms and Utilities:
 
 [UrbanPenguin: Using xargs in Linux](https://youtu.be/zcHGcIu_65k)
 
+[UrbanPenguin: Redirecting and Piping in Linux](https://youtu.be/LF3RB7ln0os)
+
 [Steven Gordon: Redirection and Pipes: grep, whoami, |, cut](https://youtu.be/Z7afaRSVJ6I)
 
 [Unix Commands Tutorial for Beginners: Pipes & Redirects, Process Commands and File Attributes](https://youtu.be/fu_f0yiljj0)
