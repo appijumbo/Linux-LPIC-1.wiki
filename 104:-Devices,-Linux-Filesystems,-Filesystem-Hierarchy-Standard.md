@@ -100,6 +100,8 @@ Terms and Utilities:
 
 [IBM: Manage file permissions and ownership](https://www.ibm.com/developerworks/library/l-lpic1-104-5/index.html) 
 
+[Joe Collins: Linux File Types and File Permissions](https://youtu.be/SdgiYoOi0CY)
+
 [Steven Gordon -File Permissions: groups, chown, chgrp, chmod](https://youtu.be/7qppegxHG7k)
 
 [Command Line Basics: Dealing with Permissions](https://youtu.be/7411tBzgbXo)
