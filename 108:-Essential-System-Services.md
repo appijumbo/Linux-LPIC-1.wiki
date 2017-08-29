@@ -23,6 +23,8 @@ Terms and Utilities:
     ntpdate
     pool.ntp.org
 
+
+[UrbanPenguin: Maintain system time](https://youtu.be/yE8swdU34IU?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
  
 # 108.2 System logging
 
@@ -49,6 +51,7 @@ Terms and Utilities:
     /etc/systemd/journald.conf
     /var/log/journal/
 
+[UrbanPenguin: System logging](https://youtu.be/-o7MiUCDBk4?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
  
 # 108.3 Mail Transfer Agent (MTA) basics
 
@@ -72,7 +75,8 @@ Terms and Utilities:
     exim
     qmail
 
- 
+[UrbanPenguin: Mail transfer agents MTA basics](https://youtu.be/2lhCs50Mdic)
+
 # 108.4 Manage printers and printing
 
 Description: Candidates should be able to manage print queues and user print jobs using CUPS and the LPD compatibility interface.
@@ -89,3 +93,5 @@ Terms and Utilities:
     CUPS configuration files, tools and utilities
     /etc/cups/
     lpd legacy interface (lpr, lprm, lpq)
+
+[UrbanPenguin: Printing](https://youtu.be/6M4oGNn9cVc?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
