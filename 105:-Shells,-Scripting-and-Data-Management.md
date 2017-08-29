@@ -32,6 +32,12 @@ The following is a partial list of the used files, terms and utilities:
 
 [Opensource.com: Which Linux command shell do you prefer?](https://opensource.com/poll/17/3/which-shell-do-you-prefer)
 
+[Joe Collins: Linux Tip | How to Customize Your BASH Environment](https://youtu.be/y_vAFd7Uk5U)
+
+[Joe Collins:  Linux Tip | Make Bash Pretty](https://youtu.be/5z_P_QModzs)
+
+
+
 
 #  105.2 Customize or write simple scripts
 
