@@ -130,3 +130,9 @@ Terms and Utilities:
 
 [Using MySQL from Command Line](https://youtu.be/JoVLldJXzzs)
 
+-----
+
+[tutorialLinux: the configuration of basic Linux server and service monitoring - http/nginx, db/MySQL](https://youtu.be/wiRt3mY7Rrw)
+
+[tutorialLinux: view monit's web dashboard through an SSH tunnel to your server](https://youtu.be/ThcaW4MVGLY?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
+
