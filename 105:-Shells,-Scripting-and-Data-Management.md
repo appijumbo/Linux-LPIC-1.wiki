@@ -124,6 +124,8 @@ Terms and Utilities:
 
 [IBM: Use basic SQL commands](https://www.ibm.com/developerworks/library/l-lpic1-105-3/index.html)
 
+[Command Line Basics 13: Using MySQL from Command Line](https://youtu.be/JoVLldJXzzs)
+
 [Opensource.com: MySQL and database programming for beginners](https://opensource.com/life/16/10/all-things-open-interview-dave-stokes)
 
 [Opensource.com: MySQL8 is coming](https://opensource.com/article/17/2/mysql-8-coming)
