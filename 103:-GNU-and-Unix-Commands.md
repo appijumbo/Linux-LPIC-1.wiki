@@ -216,6 +216,8 @@ Terms and Utilities:
 
 [IBM: Create, monitor, and kill processes](https://www.ibm.com/developerworks/library/l-lpic1-103-5/index.html)
 
+[Joe Collins: Linux Tip | How to use Htop](https://youtu.be/Qw2ZUf0hTF8?list=PLTXMX1FE5Hj5VXTRzXZlfpLSGuxgpn-OB)
+
 [UrbanPenguin: Managing Linux processes with PS and KILL](https://youtu.be/a3zvlU6VWh8)
 
 [UrbanPenguin: Managing foreground and background processes](https://youtu.be/93FljeF1He4)
