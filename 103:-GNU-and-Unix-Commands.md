@@ -306,6 +306,8 @@ Terms and Utilities:
 
 [UrbanPenguin: Nice and Renice](https://youtu.be/QDijx6-eHyM)
 
+[UrbanPenguin:  Using top in Linux](https://youtu.be/fa7vSAjuFm8)
+
 # 103.7 Search text files using regular expressions
 Description: Candidates should be able to manipulate files and text data using regular expressions. This objective includes creating simple regular expressions containing several notational elements. It also includes using regular expression tools to perform searches through a filesystem or file content.
 
@@ -322,6 +324,8 @@ Terms and Utilities:
     regex(7)
 
 [IBM: Search text files using regular expressions](https://www.ibm.com/developerworks/library/l-lpic1-103-7/index.html)
+
+[UrbanPenguin: Learning SED Introduction to SED and cleaning config files](https://youtu.be/jN-zb5EM0cc)
 
 [tutorialLinux: Filtering Output and Finding Things && , cut, sort, uniq, wc, grep](https://youtu.be/nLa6jAbULe8?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
 
