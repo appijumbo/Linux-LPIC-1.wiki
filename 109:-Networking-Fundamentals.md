@@ -183,6 +183,8 @@ Terms and Utilities:
 
 -------
 
+##  Refreshing network connections for intermittent wifi
+
 [Joe Collins: Refresh Network Connections with a Command on Ubuntu](https://youtu.be/2dpUPqMMDLE)
 
 Refresh Network Connections Script and create a script to run this command with one click:
