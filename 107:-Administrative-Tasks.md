@@ -63,6 +63,14 @@ Terms and Utilities:
 
 [Linux Leech: CRON - task scheduling in linux](https://youtu.be/ljgvo2jM234)
 
+[UrbanPenguin: Scheduling tasks with cron](https://youtu.be/yBkJQKinZKY)
+
+[UrbanPenguin: LPIC-1 102 Scheduling tasks with `at`](https://youtu.be/cf-oUCobxiM)
+
+
+
+
+
 
 
 
