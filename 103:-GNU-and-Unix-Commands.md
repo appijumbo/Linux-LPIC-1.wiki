@@ -345,3 +345,27 @@ Terms and Utilities:
 [Linux Leech: save your BASH aliases](https://youtu.be/UBzFWyUF77s)
 
 [Linux Leech: Redirect terminal output to another terminal](https://youtu.be/YU4pP3cKl7w)
+
+-------
+
+# Bash Basics
+
+### The Basics of using Bash in Linux with a focus on Ubuntu
+
+[Joe Collins: 8 part series](https://www.youtube.com/playlist?list=PLTXMX1FE5Hj5ZJDt_WMbioFpdWO5SGy8r)
+
+[Access and Navigation](https://youtu.be/eH8Z9zeywq0?list=PLTXMX1FE5Hj5ZJDt_WMbioFpdWO5SGy8r)
+
+[Creating & Editing Text Files](https://youtu.be/CaJYuRgRQxg?list=PLTXMX1FE5Hj5ZJDt_WMbioFpdWO5SGy8r)
+
+[Privileges and Permissions](https://youtu.be/s23NqWKxOXk?list=PLTXMX1FE5Hj5ZJDt_WMbioFpdWO5SGy8r)
+
+[Finding Documentation and Files](https://youtu.be/4r7V2-EBnR0)
+
+[User Accounts and Passwords](https://youtu.be/XVCf0cou6EU?list=PLTXMX1FE5Hj5ZJDt_WMbioFpdWO5SGy8r)
+
+[Managing Software](https://youtu.be/lNyJllHk2SA?list=PLTXMX1FE5Hj5ZJDt_WMbioFpdWO5SGy8r)
+
+[System Administration Tools](https://youtu.be/4_21KZ3qKEI?list=PLTXMX1FE5Hj5ZJDt_WMbioFpdWO5SGy8r)
+
+[Bash Scripting](https://youtu.be/57sp8Y0GL40)
