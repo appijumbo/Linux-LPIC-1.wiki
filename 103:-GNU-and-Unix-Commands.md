@@ -100,6 +100,10 @@ Terms and Utilities:
 
 [UrbanPenguin: Expand and Unexpand](https://youtu.be/GeJbfP-D2BM)
 
+[UrbanPenguin: Translations with tr](https://youtu.be/RycaWjRB5gw)
+
+[UrbanPenguin: Using cat and od to fault find scripts](https://youtu.be/mSW_35AxHOA?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
+
 [Steven Gordon- File Operations 1: touch, nano, wc, man](https://youtu.be/Xe72WbxaT8k)
 
 [Steven Gordon- File Operations 2: touch, nano, wc, man](https://youtu.be/_4wO_0m-UMs)
@@ -109,6 +113,8 @@ Terms and Utilities:
 [Jason Wertz: Basics of Viewing Files in Linux](https://youtu.be/hQvK5kComDg)
 
 [Unix Commands Tutorial for Beginners: Find, Regular Expression, grep, aw and, sed](https://youtu.be/dp_-LEJ9eh8)
+
+[UrbanPenguin: Using fmt and pr](https://youtu.be/acmJrMXEB1Y?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
 
 [UrbanPenguin: Cat, Head, Tail](https://youtu.be/N9ksurobfMU?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
 
@@ -160,6 +166,8 @@ Terms and Utilities:
     file globbing
 
 [IBM: File and directory management](https://www.ibm.com/developerworks/library/l-lpic1-103-3/)
+
+[UrbanPenguin:  Creating archives with cpio](https://youtu.be/rNWhXBSncsI?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
 
 [tutorialLinux: Basic tar Commands](https://youtu.be/tSRlNwaUgPQ?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
 
@@ -265,6 +273,8 @@ Terms and Utilities:
 
 [IBM: Create, monitor, and kill processes](https://www.ibm.com/developerworks/library/l-lpic1-103-5/index.html)
 
+[UrbanPenguin: Screen](https://youtu.be/xf0ZuobQeCc?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
+
 [tutorialLinux: Processes Overview](https://youtu.be/ls5cGi12kGw)
 
 [tutorialLinux: Process Signals](https://youtu.be/lP7xoqkqDZQ?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
@@ -324,6 +334,8 @@ Terms and Utilities:
     regex(7)
 
 [IBM: Search text files using regular expressions](https://www.ibm.com/developerworks/library/l-lpic1-103-7/index.html)
+
+[UrbanPenguin: Search text files using regular expressions](https://youtu.be/RYuhAFLiHxE)
 
 [UrbanPenguin: Learning SED Introduction to SED and cleaning config files](https://youtu.be/jN-zb5EM0cc)
 
