@@ -166,6 +166,22 @@ Terms and Utilities:
 
 [Quidsip: How to setup DDClient - Dynamic DNS IP Updater for Ubuntu](https://youtu.be/iuDCuUEmKF4)
 
+
+
+------
+
+## lsof Command
+
+[IBM: Finding open files with lsof](https://www.ibm.com/developerworks/aix/library/au-lsof.html)
+
+[tutorialLinux:  8 Basic lsof Commands Every Sysadmin Needs to Know](https://youtu.be/rLgRkjM7amo)
+
+[10 lsof Command Examples in Linux](https://www.tecmint.com/10-lsof-command-examples-in-linux/)
+
+[crybit: 10 lsof command usages with example](https://www.crybit.com/lsof-command-usages/)
+
+
+
 -------
 
 ## Wireshark
