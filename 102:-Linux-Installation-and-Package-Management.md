@@ -27,6 +27,8 @@ Terms and Utilities:
 
 [Joe Collins: Partition Schemes, Swap Space and File Fragmentation](https://youtu.be/1OEidskpcC0)
 
+[Joe Collins: Advanced Drive Partitioning Schemes for Linux](https://youtu.be/DwqP_4vlOP4)
+
 
 # 102.2 Install a boot manager
 Description: Candidates should be able to select, install and configure a boot manager.
