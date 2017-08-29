@@ -25,6 +25,8 @@ Terms and Utilities:
 
 [Joe Collins: Beginner's Guide to the Bash Terminal,1hr 15min](https://youtu.be/oxuRxtrO2Ag)
 
+[Command Line Basics 12: Handy Command Line Shortcuts](https://youtu.be/529xcJxH84E?list=PLVqGqrTs4ZWOhcApSWYIX_rnPMZDAClJa)
+
 -----
 
 [tutorialLinux: Your First 5 Minutes](https://youtu.be/id3DGvljhT4)
@@ -311,6 +313,8 @@ Terms and Utilities:
 
 [tutorialLinux: Filtering Output and Finding Things && , cut, sort, uniq, wc, grep](https://youtu.be/nLa6jAbULe8?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
 
+[Command Line Basics 8: Using the grep command](https://youtu.be/3w7xrQWRYrU)
+
 [UNIX Shell Regular Expressions and the sed and grep commands](https://youtu.be/WX5Zfflvdt0)
 
 [UrbanPenguin: Search text files using regular expressions](https://youtu.be/RYuhAFLiHxE)
@@ -346,6 +350,12 @@ Terms and Utilities:
     ZZ, :w!, :q!, :e!
 
 [IBM: File editing with vi](https://www.ibm.com/developerworks/library/l-lpic1-103-8/index.html)
+
+[Command Line Basics 9: Introduction to Vi/Vim editor](https://youtu.be/dyXK3d9Nxsw)
+
+[Command Line Basics 10: Editing with Vi/Vim editor](https://youtu.be/KFxnHL5Th7c?list=PLVqGqrTs4ZWOhcApSWYIX_rnPMZDAClJa)
+
+[Command Line Basics 11: More Editing with Vi/Vim editor](https://youtu.be/UlLnSa6UJ_Y)
 
 [Free Code Camp: Vim isn’t that scary. Here are 5 free resources you can use to learn it](https://medium.freecodecamp.org/vim-isnt-that-scary-here-are-5-free-resources-you-can-use-to-learn-it-ab78f5726f8d)
 
