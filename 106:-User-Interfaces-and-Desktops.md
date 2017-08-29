@@ -17,7 +17,8 @@ Terms and Utilities:
     xdpyinfo
     X
 
- 
+ [UrbanPenguin: Install and Configure X11](https://youtu.be/vcc8S8-qxPE?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
+
 # 106.2 Setup a display manager
 
 Description: Candidates should be able to describe the basic features and configuration of the LightDM display manager. This objective covers awareness of the display managers XDM (X Display Manger), GDM (Gnome Display Manager) and KDM (KDE Display Manager).
@@ -33,6 +34,8 @@ Terms and Utilities:
 
     lightdm
     /etc/lightdm/
+
+[UrbanPenguin: Setup a display manager](https://youtu.be/lAIFTGYbyW0?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
 
 [Freedesktop.org: The Light Display Manager - LightDM](https://www.freedesktop.org/wiki/Software/LightDM/)
 
