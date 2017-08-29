@@ -28,6 +28,16 @@ Terms and Utilities:
 
 [Steven Gordon: Special IP addresses](https://youtu.be/lA0XC0NY0NI)
 
+Brian Will: An intro to IPv4, TCP, UDP, and HTTP
+
+  * [Part1](https://youtu.be/DTQV7_HwF58?list=PL18AF3812A53E11C5)
+
+  * [Part2](https://youtu.be/3fvUc2Dzr04?list=PL18AF3812A53E11C5)
+
+  * [Part3](https://youtu.be/_55PyDw0lGU?list=PL18AF3812A53E11C5)
+
+  * [Part4](https://youtu.be/yz3lkSqioyU?list=PL18AF3812A53E11C5)
+
 * ARP
 
   [Wireshark 101: Address Resolution Protocol, HakTip 124](https://youtu.be/OZi3tVrpI6U?list=PLW5y1tjAOzI30OkWG_rhUstdJTk1FgU2W)
