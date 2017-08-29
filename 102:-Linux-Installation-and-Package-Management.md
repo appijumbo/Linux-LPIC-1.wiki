@@ -90,9 +90,11 @@ Terms and Utilities:
 
 [IBM: Debian package management](https://www.ibm.com/developerworks/library/l-lpic1-102-4/)
 
+[UrbanPenguin: Package Management with DPKG and APT](https://youtu.be/f_nn70DWYRo)
+
 [tutorialLinux: Package Management with apt-get](https://youtu.be/8P-Vek7Vtgg?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
 
-[Geek Blog: Apt-Get Package Manager](https://youtu.be/p0k6Ok-Xuqw)
+[GeekBlogTV: Apt-Get Package Manager](https://youtu.be/p0k6Ok-Xuqw)
 
 [TuxDigital: Simplify Your Command-Line with APT instead of apt-get](https://youtu.be/aJZgiy2x5nc?list=PLbFVcOQ-YH_I4-fDcPU4f2L0l7sHBky-8)
 
@@ -119,7 +121,9 @@ Terms and Utilities:
 
 [IBM: RPM and YUM package management](https://www.ibm.com/developerworks/library/l-lpic1-102-5/)
 
-[YUM Package Manager](https://youtu.be/OIQipGY6SKQ)
+[UrbanPenguin: Package Management with RPM and YUM](https://youtu.be/pPRLLcF7KRU?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
+
+[GeekBlogTV: YUM Package Manager](https://youtu.be/OIQipGY6SKQ)
 
 
 ### Snap Packages
