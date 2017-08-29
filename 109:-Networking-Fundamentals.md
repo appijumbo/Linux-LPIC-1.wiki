@@ -112,6 +112,7 @@ Terms and Utilities:
     route
     ping
 
+[UrbanPenguin: Basic Network Configuration](https://youtu.be/NMrIssjLrlg?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
 
 [Haktip: Networking Commands You Should Know Pt 1- ping, traceroute, and netstat](https://youtu.be/F1geJWP4Yvs?list=PLW5y1tjAOzI2ZYTlMdGzCV8AJuoqW5lKB)
 
