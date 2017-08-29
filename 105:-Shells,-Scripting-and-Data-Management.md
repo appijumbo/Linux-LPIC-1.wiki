@@ -59,9 +59,29 @@ Terms and Utilities:
 
 [IBM: Customize or write simple scripts](https://www.ibm.com/developerworks/library/l-lpic1-105-2/index.html)
 
+[Joe Collins: Beginner's Guide to the Bash Terminal](https://youtu.be/oxuRxtrO2Ag?list=PLTXMX1FE5Hj4q0078_U4iP7JnEC8LPQaP)
+
+[Joe Collins: Ubuntu 16.04 3rd Party Install Script](https://youtu.be/17CFUNxzNtc)
+
 [Opensource.com: Getting started with shell scripting](https://opensource.com/article/17/1/getting-started-shell-scripting)
 
 [Opnesource.com: How I got started with bash scripting](https://opensource.com/article/17/5/how-i-learned-bash-scripting)
+
+[tutorialLinux: Bash Scripting 1 - Why Write Bash Scripts?](https://youtu.be/xtS2NiABf54)
+
+[tutorialLinux:  Bash Scripting 2 -- Bash Basics](https://youtu.be/4-hw6DPBlsw)
+
+[tutorialLinux: Bash Scripting 3 -- Variables and Quoting](https://youtu.be/MYWvVgIL_Ys)
+
+[tutorialLinux: Bash Scripting 4 -- How Bash Scripts Work](https://youtu.be/U2_MvxnqLRE)
+
+[tutorialLinux: Bash Scripting 5 -- Arguments](https://youtu.be/Vbu8rfVaABw)
+
+[tutorial Linux: Bash Scripting 6 -- 'If' and Testing](https://youtu.be/VMZBFjYgjR4)
+
+[tutorialLinux: Bash Scripting 7: Functions and Course Review](https://youtu.be/9EfN5clA710)
+
+
 
 #  105.3 SQL data management
 
