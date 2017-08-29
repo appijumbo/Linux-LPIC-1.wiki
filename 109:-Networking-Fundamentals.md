@@ -164,7 +164,7 @@ Terms and Utilities:
     dig
     getent
 
-
+[Quidsip: How to setup DDClient - Dynamic DNS IP Updater for Ubuntu](https://youtu.be/iuDCuUEmKF4)
 
 -------
 
