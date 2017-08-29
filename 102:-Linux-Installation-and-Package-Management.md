@@ -90,7 +90,7 @@ Terms and Utilities:
 
 [IBM: Debian package management](https://www.ibm.com/developerworks/library/l-lpic1-102-4/)
 
-
+[tutorialLinux: Package Management with apt-get](https://youtu.be/8P-Vek7Vtgg?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
 
 [Geek Blog: Apt-Get Package Manager](https://youtu.be/p0k6Ok-Xuqw)
 
