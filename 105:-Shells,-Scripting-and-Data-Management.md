@@ -87,6 +87,7 @@ Terms and Utilities:
 
 [tutorialLinux: Bash Scripting 7: Functions and Course Review](https://youtu.be/9EfN5clA710)
 
+[Joe Collins: A script to refresh network connections with a command on Ubuntu](https://youtu.be/2dpUPqMMDLE)
 
 
 #  105.3 SQL data management
