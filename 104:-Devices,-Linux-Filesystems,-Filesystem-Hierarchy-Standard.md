@@ -161,6 +161,8 @@ Terms and Utilities:
 
 [IBM: Find and place system files](https://www.ibm.com/developerworks/library/l-lpic1-104-7/index.html)
 
+[UrbanPenguin: Using the type command](https://youtu.be/pchkAsKaWvs)
+
 [UrbanPenguin:  .SO Shared Object Files in Linux - library modules](https://youtu.be/CqUuNCZMGJU)
 
 tutorial Linux: Filesystem - aka the directory structure
