@@ -8,6 +8,8 @@ Many of the objectives for LPIC-1 excellently covered though as of August 2017 u
 
 Note: you will need to register an account at Red Hat to get downloads; worth doing because Red Hat is one of the leading Linux vendors.
 
+[Red Hat Linux developer resources](https://developers.redhat.com/)
+
 [Linux Commands Cheat Sheet](https://developers.redhat.com/promotions/linux-cheatsheet/?intcmp=70160000000h1jYAAQ&utm_source=intcallout&utm_campaign=linuxcontent)
 
 
