@@ -23,6 +23,8 @@ The following is a partial list of the used files, terms and utilities:
 [IOPORTS and DMA files on Linux](https://youtu.be/z750pFM-kP0)
 
 [Hardware and Drivers in Linux](https://youtu.be/YMEzt9SGqPU)
+
+[Joe Collins: Linux Tip | Troubleshooting Hardware Problems](https://youtu.be/tolwNquHk8A)
  
 # 101.2 Boot the system
 Description: Candidates should be able to guide the system through the booting process.
