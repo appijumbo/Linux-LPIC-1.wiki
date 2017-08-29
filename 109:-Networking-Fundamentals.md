@@ -28,7 +28,9 @@ Terms and Utilities:
 
 [Steven Gordon: Special IP addresses](https://youtu.be/lA0XC0NY0NI)
 
-Brian Will: An intro to IPv4, TCP, UDP, and HTTP
+----
+
+### Brian Will: An intro to IPv4, TCP, UDP, and HTTP
 
   * [Part1](https://youtu.be/DTQV7_HwF58?list=PL18AF3812A53E11C5)
 
@@ -37,6 +39,8 @@ Brian Will: An intro to IPv4, TCP, UDP, and HTTP
   * [Part3](https://youtu.be/_55PyDw0lGU?list=PL18AF3812A53E11C5)
 
   * [Part4](https://youtu.be/yz3lkSqioyU?list=PL18AF3812A53E11C5)
+
+----
 
 * ARP
 
