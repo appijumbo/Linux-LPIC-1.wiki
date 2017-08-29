@@ -28,6 +28,8 @@ The following is a partial list of the used files, terms and utilities:
 
 [IBM: Customize and use the shell environment](https://www.ibm.com/developerworks/library/l-lpic1-105-1/index.html)
 
+[UrbanPenguin: Customize and use the shell environment](https://youtu.be/ZZ_v7gVYIj0?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
+
 [UrbanPenguin: Changing Linux Shells](https://youtu.be/ZAnI2DB4D08)
 
 [UrbanPenguin:  Linux shell variables](https://youtu.be/3BZzFRPYU_I?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
