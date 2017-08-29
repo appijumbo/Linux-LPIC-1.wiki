@@ -100,7 +100,9 @@ Terms and Utilities:
     chown
     chgrp
 
-[IBM: Manage file permissions and ownership](https://www.ibm.com/developerworks/library/l-lpic1-104-5/index.html) 
+[IBM: Manage file permissions and ownership](https://www.ibm.com/developerworks/library/l-lpic1-104-5/index.html)
+
+[UrbanPenguin: File Permissions and Ownership](https://youtu.be/1QNshNdiLoA)
 
 [Joe Collins: Linux File Types and File Permissions](https://youtu.be/SdgiYoOi0CY)
 
