@@ -23,7 +23,7 @@ Other resources
 
 -----
 
-## Introducing Unix
+# Introducing Unix
 
 Ever wondered why Linux is lin *ux* ? It's because Linux is based on UNIX which was created in the late 1960's by Bell Laboratories and thanks to Linux is still the worlds most dominant operating system paradigm. 
 
