@@ -4,7 +4,7 @@
 
 [tutorialLinmux: Sysadmin Book Review: Networking For Systems Administrators](https://youtu.be/3cE5jIcYwfY)
 
--------
+
 
 #  Top 10 Linux Job Interview Questions
 
@@ -21,7 +21,7 @@ How to deal with mounts in Linux
 Man pages
 Other resources
 
------
+
 
 # Introducing Unix
 
@@ -35,7 +35,7 @@ Made in 1982 this video is a really interesting way to learn about why Unix, (an
 
 Nick Gonella introduces UNIX beginning with the history of UNIX, what distinguishes the UNIX system structure, and discussing the philosophy of UNIX.
 
------
+
 
 This may be found in other certificates, but I've found it useful so it's included ad hoc here
 
