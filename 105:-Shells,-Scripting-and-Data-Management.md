@@ -28,6 +28,8 @@ The following is a partial list of the used files, terms and utilities:
 
 [IBM: Customize and use the shell environment](https://www.ibm.com/developerworks/library/l-lpic1-105-1/index.html)
 
+[UrbanPenguin: Changing Linux Shells](https://youtu.be/ZAnI2DB4D08)
+
 [Command Line Basics 14: Setting up Bash Aliases](https://youtu.be/syk4WelddVk?list=PLVqGqrTs4ZWOhcApSWYIX_rnPMZDAClJa)
 
 [tutorialLinux: Everything You Need to Know About $PATH in Bash](https://youtu.be/rJMFxIbDe-g?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
