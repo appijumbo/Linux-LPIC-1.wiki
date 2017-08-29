@@ -159,6 +159,8 @@ Terms and Utilities:
 
 [IBM: Find and place system files](https://www.ibm.com/developerworks/library/l-lpic1-104-7/index.html)
 
+[UrbanPenguin:  .SO Shared Object Files in Linux - library modules](https://youtu.be/CqUuNCZMGJU)
+
 tutorial Linux: Filesystem - aka the directory structure
 
    * [Purpose and Absolute/Relative Pathnames](https://youtu.be/ar37viZGQwk?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
