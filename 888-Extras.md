@@ -1,3 +1,15 @@
+
+# Where to get help
+
+[tutorialLinux: Sysadmin Training: Where to find Answers to Technical Questions](https://youtu.be/kXWZz8RcW4o)
+
+[tutorialLinmux: Sysadmin Book Review: Networking For Systems Administrators](https://youtu.be/3cE5jIcYwfY)
+
+
+
+
+
+
 This may be found in other certificates, but I've found it useful so it's included ad hoc here
 
 ### tmux
@@ -9,6 +21,10 @@ This may be found in other certificates, but I've found it useful so it's includ
 [tmux - The Desktop Environment for your Terminal](https://youtu.be/5iXzqN8-34E)
 
 [tmux - Linux Terminal Multiplexing](https://youtu.be/hgOvJu_6MQY)
+
+[tutorialLinux: Basic tmux Tutorial - Windows, Panes, and Sessions over SSH](https://youtu.be/BHhA_ZKjyxo)
+
+[tutorialLinux: Basic tmux Tutorial, Part 2 -- Shared Sessions ](https://youtu.be/norO25P7xHg)
 
 
 ### Curl
