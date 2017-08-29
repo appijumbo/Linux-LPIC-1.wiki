@@ -46,6 +46,8 @@ The following is a partial list of the used files, terms and utilities:
 
 [Corey Schafer: Customising terminal with .bash_profile and .bashrc files](https://youtu.be/vDOVEDl2z84)
 
+[Corey Schafer: Adding Color and Information to Your Prompt](https://youtu.be/LXgXV7YmSiU?list=PL-osiE80TeTvGhHkpvfmKWOiIPF8UVy6c)
+
 
 #  105.2 Customize or write simple scripts
 
