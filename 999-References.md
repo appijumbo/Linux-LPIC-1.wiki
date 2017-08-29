@@ -25,3 +25,26 @@ A Linux trainer who has produced many Linux turtorials specificly aimed at certi
 
 [LPCI-1](https://www.youtube.com/playlist?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
 
+
+## Brian Will: [Codeschool](http://codeschool.org/)
+
+Produces superb quality engineering tutorials on computer science related subjects. Bill's style is direct and thorough, so don't expect frivolous conversation, just pure engineering insight.
+
+[Operating System Basics: the fundamentals of what an operating system is](https://youtu.be/9GDX-IyZ_C8?list=PLIbUZ3URbL0Gqn0q2-MYJd-3nv6zw7GCQ)
+
+[Hardware Basics : Fundamental concepts of computer hardware](https://youtu.be/9-KUm9YpPm0?list=PLAF8648427BB68706)
+
+[Unix terminals and shells: series 1 of 5](https://www.youtube.com/playlist?list=PLFAC320731F539902)
+
+[Unix system calls: 96 minutes of detailed explanation](https://www.youtube.com/playlist?list=PL993D01B05C47C28D)
+
+[Computer Literacy - the internet](https://www.youtube.com/playlist?list=PLA81AF45BBA0C1736)
+
+[Computer Literacy - hardware](https://www.youtube.com/playlist?list=PL6EA9D61CD0883ECC)
+
+[Computer Literacy - data and files](https://www.youtube.com/playlist?list=PL922CA988BD2E7C1E)
+
+
+
+
+
