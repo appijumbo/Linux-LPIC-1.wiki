@@ -74,6 +74,12 @@ Terms and Utilities:
 
 [Boots And Shutdowns  -{pre systemd}](https://linux.die.net/sag/boots-and-shutdowns.html)
 
+[initramfs -1](http://www.linuxfromscratch.org/blfs/view/svn/postlfs/initramfs.html)
+
+[initrafms -2](https://wiki.ubuntu.com/Initramfs)
+
+[initramfs -3](https://www.kernel.org/doc/Documentation/filesystems/ramfs-rootfs-initramfs.txt)
+
 # 101.3 Change runlevels / boot targets and shutdown or reboot system
 Description: Candidates should be able to manage the SysVinit runlevel or systemd boot target of the system. This objective includes changing to single user mode, shutdown or rebooting the system. Candidates should be able to alert users before switching runlevels / boot targets and properly terminate processes. This objective also includes setting the default SysVinit runlevel or systemd boot target. It also includes awareness of Upstart as an alternative to SysVinit or systemd.
 
