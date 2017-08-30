@@ -146,6 +146,8 @@ Terms and Utilities:
 
 [UrbanPenguin: Printing](https://youtu.be/6M4oGNn9cVc?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
 
+[Printers and printing](https://linux.die.net/Intro-Linux/chap_08.html)
+
 [cupsd.conf](https://linux.die.net/man/5/cupsd.conf)
 
 [lpq -1](https://www.computerhope.com/unix/ulpq.htm)
@@ -163,3 +165,8 @@ Terms and Utilities:
 [lpstat -1](https://www.computerhope.com/unix/ulpstat.htm)
 
 [lpstat -2](https://linux.die.net/man/1/lpstat-cups)
+
+----
+### Printing exercises
+
+[Configuring and testing printers](https://linux.die.net/Intro-Linux/sect_08_06.html)
