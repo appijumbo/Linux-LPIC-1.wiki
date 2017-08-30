@@ -27,6 +27,8 @@ Terms and Utilities:
 
 [Joe Collins: Beginner's Guide to the Bash Terminal,1hr 15min](https://youtu.be/oxuRxtrO2Ag)
 
+[Bash beginners guide - a comprehensive text site](https://linux.die.net/Bash-Beginners-Guide/)
+
 [Command Line Basics 12: Handy Command Line Shortcuts](https://youtu.be/529xcJxH84E?list=PLVqGqrTs4ZWOhcApSWYIX_rnPMZDAClJa)
 
 -----
@@ -476,3 +478,29 @@ Terms and Utilities:
 # 20 Linux commands every sysadmin should know
 
 [Opensource](https://opensource.com/article/17/7/20-sysadmin-commands)
+
+----
+
+# Bash Exercises
+
+[1 Bash and Bash scripts]()
+
+[]()
+
+[]()
+
+[]()
+
+[]()
+
+[]()
+
+[]()
+
+[]()
+
+[]()
+
+[]()
+
+[]()
