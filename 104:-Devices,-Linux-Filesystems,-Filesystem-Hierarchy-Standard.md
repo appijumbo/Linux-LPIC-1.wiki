@@ -171,8 +171,6 @@ Terms and Utilities:
 
 [UrbanPenguin:  .SO Shared Object Files in Linux - library modules](https://youtu.be/CqUuNCZMGJU)
 
-[About files and the file system](https://linux.die.net/Intro-Linux/chap_03.html)
-
 tutorial Linux: Filesystem - aka the directory structure
 
    * [Purpose and Absolute/Relative Pathnames](https://youtu.be/ar37viZGQwk?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
@@ -189,3 +187,11 @@ tutorial Linux: Filesystem - aka the directory structure
 ## RAID
 
 [Joe Collins: An Introduction to RAID](https://youtu.be/6uhet7sT5FQ)
+
+-----
+
+## Files and the file system
+
+[About files and the file system](https://linux.die.net/Intro-Linux/chap_03.html)
+
+[commands : Files and the file system](https://linux.die.net/Intro-Linux/sect_03_05.html)
