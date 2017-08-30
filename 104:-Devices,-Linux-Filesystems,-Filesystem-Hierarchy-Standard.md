@@ -194,6 +194,8 @@ tutorial Linux: Filesystem - aka the directory structure
 
 [Joe Collins: An Introduction to RAID](https://youtu.be/6uhet7sT5FQ)
 
+[About RAID](http://www.linuxfromscratch.org/blfs/view/svn/postlfs/raid.html)
+
 -----
 
 ## Files and the file system
