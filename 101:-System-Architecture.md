@@ -32,6 +32,8 @@ The following is a partial list of the used files, terms and utilities:
 
 [Overview of the Directory Tree /etc /dev /usr /var /proc](https://linux.die.net/sag/dir-tree-overview.html)
 
+[The /usr Versus /usr/local Debate](http://www.linuxfromscratch.org/blfs/view/svn/introduction/position.html)
+
 [modprobe](https://linux.die.net/man/8/modprobe)
 
 [modprob.d](https://linux.die.net/man/5/modprobe.d) ,--note the ' .d '
