@@ -106,3 +106,8 @@ This [Linux documentation](https://linux.die.net/) was last updated around 2008 
 ## Man Pages
 
 [Linux Man pages](https://linux.die.net/man/) available on the web
+
+
+## Linux From Scratch
+
+[Beyond Linux from scratch](http://www.linuxfromscratch.org/blfs/view/svn/index.html) is an up-to-date reference for building a your own Linux system. It follows from [Linux from scratch](http://www.linuxfromscratch.org/lfs/view/stable/), an excellent resource with detailed information.
