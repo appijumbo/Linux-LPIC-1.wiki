@@ -29,6 +29,8 @@ Terms and Utilities:
 
 [UrbanPenguin: Managing Users and Groups](https://youtu.be/BvScm5rffIc?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
 
+[Managing user accounts](https://linux.die.net/sag/managing-users.html)
+
 [tutorialLinux: Basic Linux Access Control](https://youtu.be/WhCIuGjhH-0?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
 
 [tutorialLinux: useradd, userdel, and usermod](https://youtu.be/UN1QB5BIvps)
