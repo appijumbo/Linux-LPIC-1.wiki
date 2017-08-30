@@ -66,6 +66,8 @@ Terms and Utilities:
 
 [Introduction to init:  the /etc/inittab file and runlevels](https://linux.die.net/sag/init-intro.html)
 
+[Logging In And Out](https://linux.die.net/sag/log-in-and-out.html), pre systemd
+
 [dmesg](https://linux.die.net/man/8/dmesg)
 
 [BIOS -1](https://www.computerhope.com/jargon/b/bios.htm)
