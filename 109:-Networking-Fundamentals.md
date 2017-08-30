@@ -236,3 +236,12 @@ A popular network analysis and packet capture tool
 [HakTip: Wireshark - Packet Capturing and Analysis a 30+ series](https://www.youtube.com/playlist?list=PLW5y1tjAOzI30OkWG_rhUstdJTk1FgU2W)
 
  [Wireshark 101: How to Wireshark, Haktip 115](https://youtu.be/f4zqMDzXt6k?list=PLW5y1tjAOzI30OkWG_rhUstdJTk1FgU2W)
+
+
+------
+
+# Networking circa 2006 ish
+
+[Networking](https://linux.die.net/Intro-Linux/chap_10.html) covers a wide range of topics, though its slightly dated the basic stuff is still worth knowing.
+
+[Exercises in networking](https://linux.die.net/Intro-Linux/sect_10_09.html) may be helpful
