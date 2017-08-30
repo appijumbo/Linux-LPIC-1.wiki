@@ -35,9 +35,6 @@ The following is a partial list of the used files, terms and utilities:
 [modprobe](https://linux.die.net/man/8/modprobe)
 
 [modprob.d](https://linux.die.net/man/5/modprobe.d) ,--note the ' .d '
-
------
-[Overview of a Linux System](https://linux.die.net/sag/overview.html) ,note: pre systemd
  
 # 101.2 Boot the system
 Description: Candidates should be able to guide the system through the booting process.
