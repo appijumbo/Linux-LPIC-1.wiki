@@ -483,24 +483,28 @@ Terms and Utilities:
 
 # Bash Exercises
 
-[1 Bash and Bash scripts]()
+* [Bash and Bash scripts](https://linux.die.net/Bash-Beginners-Guide/sect_01_07.html)
 
-[]()
+* [Writing and debugging scripts](https://linux.die.net/Bash-Beginners-Guide/sect_02_06.html)
 
-[]()
+* [The Bash environment](https://linux.die.net/Bash-Beginners-Guide/sect_03_08.html)
 
-[]()
+* [Regular expressions](https://linux.die.net/Bash-Beginners-Guide/sect_04_05.html)
 
-[]()
+* [The GNU sed stream editor](https://linux.die.net/Bash-Beginners-Guide/sect_05_05.html)
 
-[]()
+* [The GNU awk programming language](https://linux.die.net/Bash-Beginners-Guide/sect_06_05.html)
 
-[]()
+* [Conditional statements](https://linux.die.net/Bash-Beginners-Guide/sect_07_05.html)
 
-[]()
+* [Writing interactive scripts](https://linux.die.net/Bash-Beginners-Guide/sect_08_04.html)
 
-[]()
+* [Repetitive tasks](https://linux.die.net/Bash-Beginners-Guide/sect_09_09.html)
 
-[]()
+* [More on variables](https://linux.die.net/Bash-Beginners-Guide/sect_10_05.html)
 
-[]()
+* [Functions](https://linux.die.net/Bash-Beginners-Guide/sect_11_04.html)
+
+* [Catching signals](https://linux.die.net/Bash-Beginners-Guide/sect_12_04.html)
+
+* []()
