@@ -505,6 +505,4 @@ Terms and Utilities:
 
 * [Functions](https://linux.die.net/Bash-Beginners-Guide/sect_11_04.html)
 
-* [Catching signals](https://linux.die.net/Bash-Beginners-Guide/sect_12_04.html)
-
-* []()
+* [Catching signals](https://linux.die.net/Bash-Beginners-Guide/sect_12_04.html
