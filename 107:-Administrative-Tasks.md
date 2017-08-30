@@ -31,6 +31,8 @@ Terms and Utilities:
 
 [Managing user accounts](https://linux.die.net/sag/managing-users.html)
 
+[systemd/User](https://wiki.archlinux.org/index.php/Systemd/User)
+
 [About System Users and Groups](http://www.linuxfromscratch.org/blfs/view/svn/postlfs/users.html)
 
 [Configuring for Adding Users](http://www.linuxfromscratch.org/blfs/view/svn/postlfs/skel.html)
