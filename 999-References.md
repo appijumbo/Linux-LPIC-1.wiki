@@ -90,7 +90,7 @@ Probably every single command you'll ever use, this is an excellent wealth of in
 
 ## Linux Documentation
 
-This was last updated around 2008 ish however with some caveats (eg systemd), much of it is still relevant. 
+This [Linux documentation](https://linux.die.net/) was last updated around 2008 ish however with some caveats (eg systemd), much of it is still relevant. 
 
 [Advanced Bash-Scripting Guide - includes exercises](https://linux.die.net/Bash-Beginners-Guide/)
 
