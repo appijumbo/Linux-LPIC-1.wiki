@@ -72,7 +72,9 @@ Terms and Utilities:
 
 [Joe Collins: Mr. Desktop & Mr. Server Episode 6 | Using systemd](https://youtu.be/2jyIUwfTWq8)
 
-[Boots And Shutdowns  -{pre systemd}](https://linux.die.net/sag/boots-and-shutdowns.html)
+[Boots And Shutdowns](https://linux.die.net/sag/boots-and-shutdowns.html), pre systemd
+
+[System V is the classic boot process](http://www.linuxfromscratch.org/lfs/view/stable/chapter07/introduction.html)
 
 [initramfs -1](http://www.linuxfromscratch.org/blfs/view/svn/postlfs/initramfs.html)
 
