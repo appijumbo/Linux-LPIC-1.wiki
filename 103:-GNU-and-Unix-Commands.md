@@ -175,6 +175,8 @@ Terms and Utilities:
 
 [Backups : tar, gzip](https://linux.die.net/sag/backups-intro.html)
 
+[Fundamental Backup Techniques:  tar, gzip, bzip2, rsync](https://linux.die.net/Intro-Linux/chap_09.html)
+
 [Steven Gordon - Directory Operations: pwd, cd, ls, mkdir, rmdir, TAB autocomplete](https://youtu.be/sHGoJsAEpsM)
 
 [Unix Commands Tutorial for Beginners: System, File Systems, File Content, Handling, Archiving and File Transfer](https://youtu.be/hbzRWQjA6kI)
@@ -218,6 +220,8 @@ Terms and Utilities:
 [Command Line Basics: Copy, Move, Delete](https://youtu.be/0OJXXjD0qcg)
 
 [Command Line Basics: Using Zip and Tar](https://youtu.be/SxlHniGiu90)
+
+[Exercises in Backing up](https://linux.die.net/Intro-Linux/sect_09_06.html)
 
 # 103.4 Use streams, pipes and redirects
 
