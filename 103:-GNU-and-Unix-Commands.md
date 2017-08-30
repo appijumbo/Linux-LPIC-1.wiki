@@ -173,6 +173,8 @@ Terms and Utilities:
 
 [tutorialLinux: Basic tar Commands](https://youtu.be/tSRlNwaUgPQ?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
 
+[Backups : tar, gzip](https://linux.die.net/sag/backups-intro.html)
+
 [Steven Gordon - Directory Operations: pwd, cd, ls, mkdir, rmdir, TAB autocomplete](https://youtu.be/sHGoJsAEpsM)
 
 [Unix Commands Tutorial for Beginners: System, File Systems, File Content, Handling, Archiving and File Transfer](https://youtu.be/hbzRWQjA6kI)
