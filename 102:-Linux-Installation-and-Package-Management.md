@@ -21,6 +21,12 @@ Terms and Utilities:
 
 [Opensource: An introduction to Linux filesystems](https://opensource.com/life/16/10/introduction-linux-filesystems)
 
+[Memory Management: Swap space](https://linux.die.net/sag/memory-management.html)
+
+[All about Linux swap space](https://www.linux.com/news/all-about-linux-swap-space)
+
+[Arch Wiki: Swap space & systemd, CML tools](https://wiki.archlinux.org/index.php/Swap)
+
 [Opensource.com: Everything is a file](https://opensource.com/life/15/9/everything-is-a-file)
 
 [Joe Collins: Learning the Linux File System](https://youtu.be/HIXzJ3Rz9po?list=PLTXMX1FE5Hj4q0078_U4iP7JnEC8LPQaP)
