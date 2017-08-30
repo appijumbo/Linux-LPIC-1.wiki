@@ -64,6 +64,8 @@ Terms and Utilities:
 
 [UrbanPenguin: Booting a Linux system](https://youtu.be/KwhsBCZqKUM?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
 
+[Introduction to init:  the /etc/inittab file and runlevels]https://linux.die.net/sag/init-intro.html()
+
 [dmesg](https://linux.die.net/man/8/dmesg)
 
 [BIOS -1](https://www.computerhope.com/jargon/b/bios.htm)
