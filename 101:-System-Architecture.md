@@ -66,7 +66,9 @@ Terms and Utilities:
 
 [Introduction to init:  the /etc/inittab file and runlevels](https://linux.die.net/sag/init-intro.html)
 
-[Boot process, Init and shutdown](https://linux.die.net/Intro-Linux/sect_04_02.html)
+[Boot process: Init, shutdown and GRUB {grub legacy?}](https://linux.die.net/Intro-Linux/sect_04_02.html)
+
+[Arch Wiki: GRUB — the next generation of the GRand Unified Bootloader](https://wiki.archlinux.org/index.php/GRUB)
 
 [Logging In And Out](https://linux.die.net/sag/log-in-and-out.html), pre systemd
 
