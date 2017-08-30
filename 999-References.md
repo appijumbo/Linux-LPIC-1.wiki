@@ -87,3 +87,22 @@ Also Hak5 have an entire series on the [Secure Shell Cryptographic Network](http
 ## [Computer Hope](https://www.computerhope.com/unix.htm#commands)
 
 Probably every single command you'll ever use, this is an excellent wealth of information on [Linux Commands](https://www.computerhope.com/unix.htm#commands)
+
+## Linux Documentation
+
+This was last updated around 2008 ish however with some caveats (eg systemd), much of it is still relevant. 
+
+[Advanced Bash-Scripting Guide - includes exercises](https://linux.die.net/Bash-Beginners-Guide/)
+
+[Bash Guide for Beginners - includes exersises](https://linux.die.net/Bash-Beginners-Guide/)
+
+[HOWTO Collection](https://linux.die.net/HOWTO/HOWTO-INDEX/categories.html)
+
+[Introduction to Linux](https://linux.die.net/Intro-Linux/)
+
+[System Administrators' Guide](https://linux.die.net/sag/)
+
+
+## Man Pages
+
+[Linux Man pages](https://linux.die.net/man/) available on the web
