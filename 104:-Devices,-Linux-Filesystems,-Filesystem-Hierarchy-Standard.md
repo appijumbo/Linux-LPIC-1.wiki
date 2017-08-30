@@ -171,6 +171,8 @@ Terms and Utilities:
 
 [UrbanPenguin:  .SO Shared Object Files in Linux - library modules](https://youtu.be/CqUuNCZMGJU)
 
+[About files and the file system](https://linux.die.net/Intro-Linux/chap_03.html)
+
 tutorial Linux: Filesystem - aka the directory structure
 
    * [Purpose and Absolute/Relative Pathnames](https://youtu.be/ar37viZGQwk?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
