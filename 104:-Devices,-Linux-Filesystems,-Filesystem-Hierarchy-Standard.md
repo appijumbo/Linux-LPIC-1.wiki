@@ -29,6 +29,8 @@ Terms and Utilities:
 
 [Using Disks and Other Storage Media](https://linux.die.net/sag/disk-usage.html) ,pre systemd
 
+[About Logical Volume Management (LVM)](http://www.linuxfromscratch.org/blfs/view/svn/postlfs/aboutlvm.html)
+
 # 104.2 Maintain the integrity of filesystems
 
 Description: Candidates should be able to maintain a standard filesystem, as well as the extra data associated with a journaling filesystem.
