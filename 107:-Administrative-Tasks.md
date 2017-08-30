@@ -68,6 +68,8 @@ Terms and Utilities:
     /etc/anacrontab
 
 [IBM: Automate system administration tasks by scheduling jobs](https://www.ibm.com/developerworks/library/l-lpic1-107-2/index.html)
+
+[systemd/Timers](https://wiki.archlinux.org/index.php/Systemd/Timers)
  
 [Joe Collins:  Mr. Desktop & Mr. Server Episode 7 | Set a Scheduled systemd Job](https://youtu.be/jXDeIJTSnHo)
 
