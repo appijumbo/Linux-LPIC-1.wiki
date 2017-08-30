@@ -55,6 +55,8 @@ Terms and Utilities:
 
 [Jason Wertz:  Basics of Working With Storage Devices in Linux](https://youtu.be/TQ5m6TgzWx0)
 
+[Checking filesystem integrity with fsck](https://linux.die.net/sag/filesystems.html#FSCK) ,pre systemd
+
 # 104.3 Control mounting and unmounting of filesystems
 
 Description: Candidates should be able to configure the mounting of a filesystem.
