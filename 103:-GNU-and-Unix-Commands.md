@@ -290,6 +290,8 @@ Terms and Utilities:
 
 [System Monitoring : top, iosta, ps, vmstat, lsof](https://linux.die.net/sag/system-monitoring.html)
 
+[Managing processes: ]()
+
 [tutorialLinux: Processes Overview](https://youtu.be/ls5cGi12kGw)
 
 [tutorialLinux: Process Signals](https://youtu.be/lP7xoqkqDZQ?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
@@ -298,7 +300,7 @@ Terms and Utilities:
 
 [tutorialLinux: The /proc Filesystem](https://youtu.be/0XdjODvsRN8)
 
-[Jason Wertz: Managing Processes](https://youtu.be/uVant1LicxI?list=PLHE8wkAai4cpXWVhQw4vU0GOQ98NUzrnC)
+[Jason Wertz: Managing Processes - performance, load, resources and killing processes](https://youtu.be/uVant1LicxI?list=PLHE8wkAai4cpXWVhQw4vU0GOQ98NUzrnC)
 
 [Joe Collins: Linux Tip | How to use Htop](https://youtu.be/Qw2ZUf0hTF8?list=PLTXMX1FE5Hj5VXTRzXZlfpLSGuxgpn-OB)
 
