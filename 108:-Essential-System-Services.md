@@ -25,6 +25,10 @@ Terms and Utilities:
 
 
 [UrbanPenguin: Maintain system time](https://youtu.be/yE8swdU34IU?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
+
+[Arch Wiki: Time, setting it etc](https://wiki.archlinux.org/index.php/Time)
+
+[Arch Wiki: UTC in Ubuntu](https://wiki.archlinux.org/index.php/Time#UTC_in_Ubuntu)
  
 [date](https://linux.die.net/man/1/date)
 
