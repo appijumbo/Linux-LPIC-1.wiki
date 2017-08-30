@@ -6,6 +6,8 @@ Stuff worth reading/ watching before you start the course
 
 [AT&T Archives: The UNIX Operating System](https://youtu.be/tc4ROCJYbm0)
 
+A 30min film made in 1982 for teaching the basic concepts of UNIX, still relevant today
+
 [Introduction to UNIX](https://youtu.be/2peBJVvfv_E)
 
 ###  Kernel Basics
