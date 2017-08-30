@@ -26,7 +26,7 @@ Terms and Utilities:
 
 [UrbanPenguin: Maintain system time](https://youtu.be/yE8swdU34IU?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
  
-[date](date(1) - Linux man page)
+[date](https://linux.die.net/man/1/date)
 
 [hwclock](https://linux.die.net/man/8/hwclock)
 
