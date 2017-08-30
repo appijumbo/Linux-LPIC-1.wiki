@@ -34,7 +34,7 @@ The following is a partial list of the used files, terms and utilities:
 
 [modprobe](https://linux.die.net/man/8/modprobe)
 
-[modprob.d -{note the .d}](https://linux.die.net/man/5/modprobe.d)
+[modprob.d](https://linux.die.net/man/5/modprobe.d) ,--note the ' .d '
 
 -----
 [Overview of a Linux System  {note: pre systemd}](https://linux.die.net/sag/overview.html)
