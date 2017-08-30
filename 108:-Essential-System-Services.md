@@ -146,9 +146,17 @@ Terms and Utilities:
 
 [UrbanPenguin: Printing](https://youtu.be/6M4oGNn9cVc?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
 
+[localhost 631 CUPS Web Printing via Command Line](http://localhost:631/help/options.html)
+
 [Printers and printing](https://linux.die.net/Intro-Linux/chap_08.html)
 
 [cupsd.conf](https://linux.die.net/man/5/cupsd.conf)
+
+[Arch wiki: CUPS](https://wiki.archlinux.org/index.php/CUPS)
+
+[Arch Wiki: Installing COPS printer via command line](https://wiki.archlinux.org/index.php/CUPS#CLI_tools)
+
+[Arch Wiki: CUPS/Printer-specific problems](https://wiki.archlinux.org/index.php/CUPS/Printer-specific_problems)
 
 [lpq -1](https://www.computerhope.com/unix/ulpq.htm)
 
