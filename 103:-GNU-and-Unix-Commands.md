@@ -288,6 +288,8 @@ Terms and Utilities:
 
 [UrbanPenguin: Screen](https://youtu.be/xf0ZuobQeCc?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
 
+[Processes inside out: process types, attributes, life and death etc](https://linux.die.net/Intro-Linux/sect_04_01.html)
+
 [System Monitoring : top, iosta, ps, vmstat, lsof](https://linux.die.net/sag/system-monitoring.html)
 
 [Managing processes: ]()
