@@ -195,3 +195,12 @@ tutorial Linux: Filesystem - aka the directory structure
 [About files and the file system](https://linux.die.net/Intro-Linux/chap_03.html)
 
 [commands : Files and the file system](https://linux.die.net/Intro-Linux/sect_03_05.html)
+
+------
+
+# Exercises on files and the file system
+
+[Partitions, paths, tour the system, manipulating files and file permissions](https://linux.die.net/Intro-Linux/sect_03_06.html)
+
+
+
