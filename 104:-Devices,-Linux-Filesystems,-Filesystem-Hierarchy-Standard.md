@@ -25,6 +25,8 @@ Terms and Utilities:
 
 [Joe Collins: Working with Drives and Filesystems](https://youtu.be/JBRFEvsvQPQ?list=PLTXMX1FE5Hj4q0078_U4iP7JnEC8LPQaP)
 
+[Partitions and MBR](https://linux.die.net/sag/partitions.html) ,pre systemd
+
 [Using Disks and Other Storage Media](https://linux.die.net/sag/disk-usage.html) ,pre systemd
 
 # 104.2 Maintain the integrity of filesystems
