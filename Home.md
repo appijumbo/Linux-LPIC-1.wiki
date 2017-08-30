@@ -1,6 +1,6 @@
 Table of Contents
 
-## [Prequel information before starting the course](https://github.com/appijumbo/Linux-LPCI-1/wiki/000-Prequel-to-the-course)
+[Prequel information before starting the course](https://github.com/appijumbo/Linux-LPCI-1/wiki/000-Prequel-to-the-course)
 
 # Exam 101 objectives
 
