@@ -26,6 +26,20 @@ Terms and Utilities:
 
 [UrbanPenguin: Maintain system time](https://youtu.be/yE8swdU34IU?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
  
+[date](date(1) - Linux man page)
+
+[hwclock](https://linux.die.net/man/8/hwclock)
+
+[ntpd](https://linux.die.net/man/8/ntpd)
+
+[ntpdate](https://linux.die.net/man/8/ntpdate)
+
+[pool.ntp.org project is a big virtual cluster of timeservers](http://www.pool.ntp.org/en/)
+
+[timezone](https://linux.die.net/man/3/timezone)
+
+
+
 # 108.2 System logging
 
 Description: Candidates should be able to configure the syslog daemon. This objective also includes configuring the logging daemon to send log output to a central log server or accept log output as a central log server. Use of the systemd journal subsystem is covered. Also, awareness of rsyslog and syslog-ng as alternative logging systems is included.
@@ -105,7 +119,6 @@ Terms and Utilities:
 
 [mailq  -sendmail](https://linux.die.net/man/1/mailq.sendmail)
 
-[]()
 
 [How email works - MTA, MDA, MUA](http://ccm.net/contents/116-how-email-works-mta-mda-mua)
 
