@@ -133,8 +133,11 @@ Terms and Utilities:
 
 [GeekBlogTV: YUM Package Manager](https://youtu.be/OIQipGY6SKQ)
 
+# Installing Software RPM & Debian
 
-### Snap Packages
+[Installing new software](https://linux.die.net/Intro-Linux/sect_07_06.html)
+
+## Snap Packages
 
 [TuxDigital: Ubuntu Snappy and Snap Packages](https://youtu.be/0ApRUndiXKU?list=PLbFVcOQ-YH_I4-fDcPU4f2L0l7sHBky-8)
 
