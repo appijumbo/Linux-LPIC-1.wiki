@@ -76,6 +76,8 @@ Terms and Utilities:
 
 [System V is the classic boot process](http://www.linuxfromscratch.org/lfs/view/stable/chapter07/introduction.html)
 
+[System V Bootscript Usage and Configuration](http://www.linuxfromscratch.org/lfs/view/stable/chapter07/usage.html)
+
 [initramfs -1](http://www.linuxfromscratch.org/blfs/view/svn/postlfs/initramfs.html)
 
 [initrafms -2](https://wiki.ubuntu.com/Initramfs)
