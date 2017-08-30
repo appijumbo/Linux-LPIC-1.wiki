@@ -122,13 +122,3 @@ Terms and Utilities:
 [UrbanPenguin:  Localisation and internationalisation](https://youtu.be/2DuIF--UEF0?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
 
 [Keeping Time: ](https://linux.die.net/sag/keeping-time.html)
-
--------
-
-## Memory Management
-
-[The Linux Foundation: Introduction to Memory Management in Linux](https://youtu.be/7aONIVSXiJ8)
-
-[THe Linux Foundation: Introduction to Memory Management in Linux by Alan Ott](https://youtu.be/EWwfMM2AW9g)
-
-[Joe Collins: Linux Talk | Linux Memory Management](https://youtu.be/WeujdYCRrYM)
