@@ -52,6 +52,16 @@ Terms and Utilities:
     /var/log/journal/
 
 [UrbanPenguin: System logging](https://youtu.be/-o7MiUCDBk4?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
+
+[syslog.conf](https://linux.die.net/man/5/syslog.conf)
+
+[syslogd](https://linux.die.net/man/8/syslogd)
+
+[klogd](https://linux.die.net/man/8/klogd)
+
+[logger](https://linux.die.net/man/1/logger)
+
+[logrotate](https://linux.die.net/man/8/logrotate)
  
 # 108.3 Mail Transfer Agent (MTA) basics
 
@@ -77,6 +87,33 @@ Terms and Utilities:
 
 [UrbanPenguin: Mail transfer agents MTA basics](https://youtu.be/2lhCs50Mdic)
 
+[exim](https://linux.die.net/man/8/exim)
+
+[mail -1](https://linux.die.net/man/1/mail)
+
+[postfix](https://linux.die.net/man/1/postfix)
+
+[newalias -1](https://www.computerhope.com/unix/unewalia.htm)
+
+[newalias -2](https://linux.die.net/man/1/newaliases.postfix)
+
+[newaliases -sendmail](https://linux.die.net/man/1/newaliases.sendmail)
+
+[sendmail -1](https://www.computerhope.com/unix/usendmai.htm)
+
+[sendmail -2](https://linux.die.net/man/8/sendmail.sendmail)
+
+[mailq  -sendmail](https://linux.die.net/man/1/mailq.sendmail)
+
+[]()
+
+[How email works - MTA, MDA, MUA](http://ccm.net/contents/116-how-email-works-mta-mda-mua)
+
+[What is a mail transfer agent, a mail delivery agent, and a mail user agent?](https://www.quora.com/What-is-a-mail-transfer-agent-a-mail-delivery-agent-and-a-mail-user-agent)
+
+[6 Best Mail Transfer Agents (MTA's) for Linux](https://www.tecmint.com/best-mail-transfer-agents-mta-for-linux/)
+
+
 # 108.4 Manage printers and printing
 
 Description: Candidates should be able to manage print queues and user print jobs using CUPS and the LPD compatibility interface.
@@ -95,3 +132,21 @@ Terms and Utilities:
     lpd legacy interface (lpr, lprm, lpq)
 
 [UrbanPenguin: Printing](https://youtu.be/6M4oGNn9cVc?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
+
+[cupsd.conf](https://linux.die.net/man/5/cupsd.conf)
+
+[lpq -1](https://www.computerhope.com/unix/ulpq.htm)
+
+[lpq -2](https://linux.die.net/man/1/lpq-cups)
+
+[lpr -1](https://www.computerhope.com/unix/ulpr.htm)
+
+[lpr -2](https://linux.die.net/man/1/lpr-cups)
+
+[lprm -1](https://www.computerhope.com/unix/ulprm.htm)
+
+[lprm -2](https://linux.die.net/man/1/lprm-cups)
+
+[lpstat -1](https://www.computerhope.com/unix/ulpstat.htm)
+
+[lpstat -2](https://linux.die.net/man/1/lpstat-cups)
