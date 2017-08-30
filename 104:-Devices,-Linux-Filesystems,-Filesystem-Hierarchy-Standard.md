@@ -25,6 +25,8 @@ Terms and Utilities:
 
 [Joe Collins: Working with Drives and Filesystems](https://youtu.be/JBRFEvsvQPQ?list=PLTXMX1FE5Hj4q0078_U4iP7JnEC8LPQaP)
 
+[Using Disks and Other Storage Media](https://linux.die.net/sag/disk-usage.html) ,pre systemd
+
 # 104.2 Maintain the integrity of filesystems
 
 Description: Candidates should be able to maintain a standard filesystem, as well as the extra data associated with a journaling filesystem.
