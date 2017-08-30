@@ -9,10 +9,6 @@ Stuff worth reading/ watching before you start the course
 
 [Introduction to UNIX](https://youtu.be/2peBJVvfv_E)
 
-### Linux Overview
-
-[Overview of a Linux System](https://linux.die.net/sag/overview.html) ,note: pre systemd
-
 ###  Kernel Basics
 
 [The kernel and where its located](https://youtu.be/rTcnTOXf_jM)
