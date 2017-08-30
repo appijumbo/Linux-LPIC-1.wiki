@@ -83,6 +83,7 @@ Terms and Utilities:
 
 [Jason Wertz:  Scheduling Jobs in Linux](https://youtu.be/z3EDu_IP8v8?list=PLHE8wkAai4cpXWVhQw4vU0GOQ98NUzrnC)
 
+[systemd/Timers](https://wiki.archlinux.org/index.php/Systemd/Timers)
 
 # 107.3 Localisation and internationalisation
 
@@ -115,6 +116,8 @@ Terms and Utilities:
 [IBM: Localisation and internationalisation](https://www.ibm.com/developerworks/library/l-lpic1-107-3/index.html)
 
 [UrbanPenguin:  Localisation and internationalisation](https://youtu.be/2DuIF--UEF0?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
+
+[Keeping Time: ](https://linux.die.net/sag/keeping-time.html)
 
 -------
 
