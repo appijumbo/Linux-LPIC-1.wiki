@@ -235,6 +235,8 @@ Terms and Utilities:
 
 [IBM: Streams, pipes, and redirects](https://www.ibm.com/developerworks/library/l-lpic1-103-4/index.html)
 
+[I/O redirection : using  > >> 2>&1 | grep](https://linux.die.net/Intro-Linux/chap_05.html)
+
 [tutorialLinux: 'tee' - Watch & Log Command Output](https://youtu.be/09v8vDOpdYo?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
 
 [tutorialLinux: Shell Features - Pipes and Redirection](https://youtu.be/-Z5tCri-QlI)
@@ -249,6 +251,7 @@ Terms and Utilities:
 
 [Unix Commands Tutorial for Beginners: Pipes & Redirects, Process Commands and File Attributes](https://youtu.be/fu_f0yiljj0)
 
+[Exercises in I/O redirection and filtering](https://linux.die.net/Intro-Linux/sect_05_05.html)
  
 # 103.5 Create, monitor and kill processes
 Description: Candidates should be able to perform basic process management.
