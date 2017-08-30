@@ -101,6 +101,16 @@ Terms and Utilities:
 
 [UrbanPenguin: Mail transfer agents MTA basics](https://youtu.be/2lhCs50Mdic)
 
+[mail servers, POP3, IMAP SMTP Mail user-agents](https://linux.die.net/Intro-Linux/sect_10_04.html#sect_10_04_02)
+
+[Postfix -  fast, secure and sendmail compatible](https://wiki.archlinux.org/index.php/Postfix)
+
+[Arch Wiki: mailman 2](https://wiki.archlinux.org/index.php/Mailman]
+
+[Arch wiki: Sendmail, the classic SMTP server](https://wiki.archlinux.org/index.php/Sendmail)
+
+[Arch Wiki: Exim, an SMTP server for Linux/UNIX-like systems](https://wiki.archlinux.org/index.php/Exim)
+
 [exim](https://linux.die.net/man/8/exim)
 
 [mail -1](https://linux.die.net/man/1/mail)
