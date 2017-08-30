@@ -35,6 +35,12 @@ Terms and Utilities:
 
 [Joe Collins: Advanced Drive Partitioning Schemes for Linux](https://youtu.be/DwqP_4vlOP4)
 
+[The Linux Foundation: Introduction to Memory Management in Linux](https://youtu.be/7aONIVSXiJ8)
+
+[THe Linux Foundation: Introduction to Memory Management in Linux by Alan Ott](https://youtu.be/EWwfMM2AW9g)
+
+[Joe Collins: Linux Talk | Linux Memory Management](https://youtu.be/WeujdYCRrYM)
+
 
 # 102.2 Install a boot manager
 Description: Candidates should be able to select, install and configure a boot manager.
