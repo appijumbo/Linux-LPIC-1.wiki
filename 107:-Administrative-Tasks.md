@@ -31,6 +31,10 @@ Terms and Utilities:
 
 [Managing user accounts](https://linux.die.net/sag/managing-users.html)
 
+[About System Users and Groups](http://www.linuxfromscratch.org/blfs/view/svn/postlfs/users.html)
+
+[Configuring for Adding Users](http://www.linuxfromscratch.org/blfs/view/svn/postlfs/skel.html)
+
 [tutorialLinux: Basic Linux Access Control](https://youtu.be/WhCIuGjhH-0?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
 
 [tutorialLinux: useradd, userdel, and usermod](https://youtu.be/UN1QB5BIvps)
