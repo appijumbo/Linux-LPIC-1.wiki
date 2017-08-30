@@ -27,6 +27,17 @@ The following is a partial list of the used files, terms and utilities:
 [UrbanPenguin: Understanding Linux processes within slash proc](https://youtu.be/Njg2BBss7tQ?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
 
 [Joe Collins: Linux Tip | Troubleshooting Hardware Problems](https://youtu.be/tolwNquHk8A)
+
+[Hardware, Devices, and Tools eg mknod, lspci, lsdev, lsusb, lsraid, hdparm](https://linux.die.net/sag/device-list.html)
+
+[Overview of the Directory Tree /etc /dev /usr /var /proc](https://linux.die.net/sag/dir-tree-overview.html)
+
+[modprobe](https://linux.die.net/man/8/modprobe)
+
+[modprob.d -{note the .d}](https://linux.die.net/man/5/modprobe.d)
+
+-----
+[Overview of a Linux System  {note: pre systemd}](https://linux.die.net/sag/overview.html)
  
 # 101.2 Boot the system
 Description: Candidates should be able to guide the system through the booting process.
@@ -54,10 +65,18 @@ Terms and Utilities:
 
 [UrbanPenguin: Booting a Linux system](https://youtu.be/KwhsBCZqKUM?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
 
+[dmesg](https://linux.die.net/man/8/dmesg)
+
+[BIOS -1](https://www.computerhope.com/jargon/b/bios.htm)
+
+[BIOS -2](https://en.wikipedia.org/wiki/BIOS)
+
 [Jason Wertz: Basics of the Linux Boot Process](https://youtu.be/yeMA7AJFtb8)
 
 [Joe Collins: Mr. Desktop & Mr. Server Episode 6 | Using systemd](https://youtu.be/2jyIUwfTWq8)
- 
+
+[Boots And Shutdowns  -{pre systemd}](https://linux.die.net/sag/boots-and-shutdowns.html)
+
 # 101.3 Change runlevels / boot targets and shutdown or reboot system
 Description: Candidates should be able to manage the SysVinit runlevel or systemd boot target of the system. This objective includes changing to single user mode, shutdown or rebooting the system. Candidates should be able to alert users before switching runlevels / boot targets and properly terminate processes. This objective also includes setting the default SysVinit runlevel or systemd boot target. It also includes awareness of Upstart as an alternative to SysVinit or systemd.
 
@@ -86,3 +105,25 @@ Terms and Utilities:
 [UrbanPenguin: Changing Run Levels](https://youtu.be/qnKWA0vs27Q)
 
 [UrbanPenguin: Using the shutdown command](https://youtu.be/_ix0lLByIuk?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
+
+[shutdown](https://linux.die.net/man/8/shutdown)
+
+[Shutting Down/Rebooting the System -{pre systemd}](https://linux.die.net/Linux-CLI/shutting-down.html)
+
+[runlevel -  /etc/init.d/rc scripts](https://linux.die.net/man/7/runlevel)
+
+[/etc/inittab](https://linux.die.net/man/5/inittab)
+
+[init](https://linux.die.net/man/8/init)
+
+[telinit](https://linux.die.net/man/8/telinit)
+
+[Systemd  -Freedesktop.org](https://www.freedesktop.org/wiki/Software/systemd/)
+
+[Why systemd? : Systemd vs init comparison](http://0pointer.de/blog/projects/why.html)
+
+[Understanding and Using Systemd](https://www.linux.com/learn/understanding-and-using-systemd)
+
+[Systemd  -Arch Wiki](https://wiki.archlinux.org/index.php/systemd)
+
+[Systemd FAQ - Arch Wiki](https://wiki.archlinux.org/index.php/Systemd_FAQ)
