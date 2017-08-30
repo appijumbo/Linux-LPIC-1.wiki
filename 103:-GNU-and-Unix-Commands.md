@@ -391,6 +391,8 @@ Terms and Utilities:
 
 [UrbanPenguin: Using vi The basics](https://youtu.be/HMpB28l1sLc)
 
+[Text editors  - emacs and vi](https://linux.die.net/Intro-Linux/chap_06.html)
+
 [Command Line Basics 9: Introduction to Vi/Vim editor](https://youtu.be/dyXK3d9Nxsw)
 
 [Command Line Basics 10: Editing with Vi/Vim editor](https://youtu.be/KFxnHL5Th7c?list=PLVqGqrTs4ZWOhcApSWYIX_rnPMZDAClJa)
