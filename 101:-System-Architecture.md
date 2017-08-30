@@ -84,6 +84,10 @@ Terms and Utilities:
 
 [System V Bootscript Usage and Configuration](http://www.linuxfromscratch.org/lfs/view/stable/chapter07/usage.html)
 
+[Systemd](https://wiki.archlinux.org/index.php/Systemd)
+
+[systemd FAQ](https://wiki.archlinux.org/index.php/Systemd_FAQ)
+
 [initramfs -1](http://www.linuxfromscratch.org/blfs/view/svn/postlfs/initramfs.html)
 
 [initrafms -2](https://wiki.ubuntu.com/Initramfs)
