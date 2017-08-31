@@ -131,6 +131,8 @@ Terms and Utilities:
 
 [UrbanPenguin: Using the shutdown command](https://youtu.be/_ix0lLByIuk?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
 
+[RHEL7 Managing systemd runlevels](https://youtu.be/jbYucYX1WwM)
+
 [BeginLinuxGuru: systemd Basics - Targets vs. Runlevels](https://youtu.be/10Ijrc9k71g)
 
 [shutdown](https://linux.die.net/man/8/shutdown)
