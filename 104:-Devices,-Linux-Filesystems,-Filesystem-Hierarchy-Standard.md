@@ -158,6 +158,8 @@ Terms and Utilities:
 
 [Opensource.com :A user's guide to links in the Linux filesystem](https://opensource.com/article/17/6/linking-linux-filesystem)
 
+[BeginLinuxGuru: Hard Links and Symbolic Links](https://youtu.be/rQpT0bRpV3Y)
+
 # 104.7 Find system files and place files in the correct location
 
 Description: Candidates should be thoroughly familiar with the Filesystem Hierarchy Standard (FHS), including typical file locations and directory classifications.
