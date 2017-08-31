@@ -127,9 +127,9 @@ Terms and Utilities:
 
 [IBM: Runlevels, boot targets, shutdown, and reboot](https://www.ibm.com/developerworks/linux/library/l-lpic1-101-3/index.html)
 
-[UrbanPenguin: Changing Run Levels](https://youtu.be/qnKWA0vs27Q)
+[UrbanPenguin: Changing Run Levels](https://youtu.be/qnKWA0vs27Q?t=30s)
 
-[UrbanPenguin: Using the shutdown command](https://youtu.be/_ix0lLByIuk?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
+[UrbanPenguin: Using the shutdown command](https://youtu.be/_ix0lLByIuk?t=30s)
 
 [RHEL7 Managing systemd runlevels](https://youtu.be/jbYucYX1WwM)
 
