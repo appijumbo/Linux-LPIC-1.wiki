@@ -115,3 +115,7 @@ This [Linux documentation](https://linux.die.net/) was last updated around 2008 
 ## Arch Wiki
 
 The [Arch Wiki](https://wiki.archlinux.org/) whilst focused on the Arch Linux distribution, has some helpful articles
+
+## Linux Questions
+
+[Linux Questions](https://www.linuxquestions.org/questions/) is a traditional bulletin board style Linux site where you can ask questions, offer help and some posts for jobs too.
