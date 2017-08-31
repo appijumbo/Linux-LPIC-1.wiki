@@ -33,6 +33,10 @@ Terms and Utilities:
 
 [BeginLinuxGuru: Create Linux user accounts on Red Hat Linux distros](https://youtu.be/yFZQZDsngnI)
 
+[BeginLinuxGuru: Adding User Accounts on Non-Red Hat Systems](https://youtu.be/qyOuq_cb_7s)
+
+[BeginLinuxGuru: User Management Utilities Common to All Linux Distros](https://youtu.be/DziEV4DwD7M)
+
 [Managing user accounts](https://linux.die.net/sag/managing-users.html)
 
 [systemd/User](https://wiki.archlinux.org/index.php/Systemd/User)
