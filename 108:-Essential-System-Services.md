@@ -160,7 +160,14 @@ Terms and Utilities:
 
 [UrbanPenguin: Printing](https://youtu.be/6M4oGNn9cVc?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
 
-[localhost 631 CUPS Web Printing via Command Line](http://localhost:631/help/options.html)
+[Ubuntu documentation: CUPS - Print Server guide](https://help.ubuntu.com/lts/serverguide/cups.html)
+
+[localhost 631 CUPS Web Printing via Command Line](http://localhost:631/admin) Note: In order to perform administrative tasks via the web interface, you must either have the root account enabled on your server, or authenticate as a user in the lpadmin group. For security reasons, CUPS won't authenticate a user that doesn't have a password.
+
+To add a user to the lpadmin group, run at the terminal prompt:
+
+**sudo usermod -aG lpadmin username**
+
 
 [Add a Printer On Linux With CUPS Web Utility](https://www.linux.com/blog/add-printer-linux-cups-web-utility)
 
