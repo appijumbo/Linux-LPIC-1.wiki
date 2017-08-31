@@ -36,6 +36,21 @@ Made in 1982 this video is a really interesting way to learn about why Unix, (an
 Nick Gonella introduces UNIX beginning with the history of UNIX, what distinguishes the UNIX system structure, and discussing the philosophy of UNIX.
 
 
+# What is a Dameon?
+
+[Freedesktop: A daemon is a service process that runs in the background ](https://www.freedesktop.org/software/systemd/man/daemon.html)
+
+[Wikipedia: Daemon (computing)](https://en.wikipedia.org/wiki/Daemon_(computing))
+
+
+# What is Systemd?
+
+More found in 101.2 but Wikipedia have a good [overview of systemd](https://en.wikipedia.org/wiki/Systemd) as do [Freedesktops info on systemd](https://www.freedesktop.org/wiki/Software/systemd/)
+
+
+
+--------
+
 
 This may be found in other certificates, but I've found it useful so it's included ad hoc here
 
@@ -67,17 +82,3 @@ This may be found in other certificates, but I've found it useful so it's includ
 [WGET Tips and Tricks for Curious Minds](https://youtu.be/4SBkwNx1WkA)
 
 [Steven Gordon: wget, ssh, nc](https://youtu.be/vxFjGuBej9g)
-
-
-# What is a Dameon?
-
-[Freedesktop: A daemon is a service process that runs in the background ](https://www.freedesktop.org/software/systemd/man/daemon.html)
-
-[Wikipedia: Daemon (computing)](https://en.wikipedia.org/wiki/Daemon_(computing))
-
-
-# What is Systemd?
-
-More found in 101.2 but Wikipedia have a good [overview of systemd](https://en.wikipedia.org/wiki/Systemd) as do [Freedesktops info on systemd](https://www.freedesktop.org/wiki/Software/systemd/)
-
-
