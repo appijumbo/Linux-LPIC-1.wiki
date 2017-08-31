@@ -78,6 +78,6 @@ This may be found in other certificates, but I've found it useful so it's includ
 
 # What is Systemd?
 
-More found in 101 but wikipwedia have a good [overview of systemd](https://en.wikipedia.org/wiki/Systemd)
+More found in 101.2 but Wikipedia have a good [overview of systemd](https://en.wikipedia.org/wiki/Systemd)
 
 
