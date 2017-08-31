@@ -92,6 +92,8 @@ Terms and Utilities:
 
 [systemd FAQ](https://wiki.archlinux.org/index.php/Systemd_FAQ)
 
+[BeginLinuxGuru: why systemd, shutdown & reboot, daemon management, target vs runlevels](https://www.youtube.com/playlist?list=PL6IQ3nFZzWfpKKWfZMRxiuEBwqQBwjzS1)
+
 [initramfs -1](http://www.linuxfromscratch.org/blfs/view/svn/postlfs/initramfs.html)
 
 [initrafms -2](https://wiki.ubuntu.com/Initramfs)
