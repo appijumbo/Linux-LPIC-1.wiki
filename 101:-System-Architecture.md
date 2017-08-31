@@ -92,7 +92,7 @@ Terms and Utilities:
 
 [systemd FAQ](https://wiki.archlinux.org/index.php/Systemd_FAQ)
 
-[BeginLinuxGuru: why systemd, shutdown & reboot, daemon management, target vs runlevels](https://www.youtube.com/playlist?list=PL6IQ3nFZzWfpKKWfZMRxiuEBwqQBwjzS1)
+[BeginLinuxGuru: systemd Basics - the "systemctl poweroff" and "systemctl reboot" commands](https://www.youtube.com/watch?v=AEvyaObN2g8&list=PL6IQ3nFZzWfpKKWfZMRxiuEBwqQBwjzS1&index=3)
 
 [initramfs -1](http://www.linuxfromscratch.org/blfs/view/svn/postlfs/initramfs.html)
 
@@ -131,6 +131,8 @@ Terms and Utilities:
 
 [UrbanPenguin: Using the shutdown command](https://youtu.be/_ix0lLByIuk?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
 
+[BeginLinuxGuru: systemd Basics - Targets vs. Runlevels](https://www.youtube.com/watch?v=10Ijrc9k71g&list=PL6IQ3nFZzWfpKKWfZMRxiuEBwqQBwjzS1&index=5)
+
 [shutdown](https://linux.die.net/man/8/shutdown)
 
 [Shutting Down/Rebooting the System -{pre systemd}](https://linux.die.net/Linux-CLI/shutting-down.html)
@@ -152,3 +154,5 @@ Terms and Utilities:
 [Systemd  -Arch Wiki](https://wiki.archlinux.org/index.php/systemd)
 
 [Systemd FAQ - Arch Wiki](https://wiki.archlinux.org/index.php/Systemd_FAQ)
+
+[BeginLinuxGuru: why systemd, shutdown & reboot, daemon management, target vs runlevels](https://www.youtube.com/playlist?list=PL6IQ3nFZzWfpKKWfZMRxiuEBwqQBwjzS1)
