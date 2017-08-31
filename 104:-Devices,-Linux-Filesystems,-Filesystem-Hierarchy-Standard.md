@@ -98,6 +98,10 @@ Terms and Utilities:
 
 [IBM: Manage disk quotas](https://www.ibm.com/developerworks/library/l-lpic1-104-4/index.html) 
 
+[5 Steps to Setup User and Group Disk Quota on UNIX/Linux](http://www.thegeekstuff.com/2010/07/disk-quota/)
+
+[Digital Ocean: How To Enable User and Group Quotas](https://www.digitalocean.com/community/tutorials/how-to-enable-user-and-group-quotas)
+
 # 104.5 Manage file permissions and ownership
 
 Description: Candidates should be able to control file access through the proper use of permissions and ownerships.
