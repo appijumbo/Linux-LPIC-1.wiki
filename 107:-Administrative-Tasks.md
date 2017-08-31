@@ -29,6 +29,10 @@ Terms and Utilities:
 
 [UrbanPenguin: Managing Users and Groups](https://youtu.be/BvScm5rffIc?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
 
+[BeginLinuxGuru: Linux user account configuration files](https://youtu.be/jvS5oQ5xDKo)
+
+[BeginLinuxGuru: Create Linux user accounts on Red Hat Linux distros](https://youtu.be/yFZQZDsngnI)
+
 [Managing user accounts](https://linux.die.net/sag/managing-users.html)
 
 [systemd/User](https://wiki.archlinux.org/index.php/Systemd/User)
