@@ -162,6 +162,8 @@ Terms and Utilities:
 
 [localhost 631 CUPS Web Printing via Command Line](http://localhost:631/help/options.html)
 
+[Add a Printer On Linux With CUPS Web Utility](https://www.linux.com/blog/add-printer-linux-cups-web-utility)
+
 [Printers and printing](https://linux.die.net/Intro-Linux/chap_08.html)
 
 [cupsd.conf](https://linux.die.net/man/5/cupsd.conf)
