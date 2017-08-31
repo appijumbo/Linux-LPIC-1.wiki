@@ -62,7 +62,7 @@ Terms and Utilities:
 
 [IBM: Boot the system](https://www.ibm.com/developerworks/linux/library/l-lpic1-101-2/index.html)
 
-[UrbanPenguin: Booting a Linux system](https://youtu.be/KwhsBCZqKUM?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
+[UrbanPenguin: Booting a Linux system](https://youtu.be/KwhsBCZqKUM?t=30s)
 
 [Introduction to init:  the /etc/inittab file and runlevels](https://linux.die.net/sag/init-intro.html)
 
