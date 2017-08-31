@@ -162,7 +162,7 @@ Terms and Utilities:
 
 [Ubuntu documentation: CUPS - Print Server guide](https://help.ubuntu.com/lts/serverguide/cups.html)
 
-[localhost 631 CUPS Web Printing via Command Line](http://localhost:631/admin) Note: In order to perform administrative tasks via the web interface, you must either have the root account enabled on your server, or authenticate as a user in the lpadmin group. For security reasons, CUPS won't authenticate a user that doesn't have a password.
+[localhost 631 CUPS Web Printing via Command Line](http://localhost:631/admin) Note: Ensure your firewall isnt blocking port 631 **sudo ufw status verbose** should show 631.  In order to perform administrative tasks via the web interface, you must either have the root account enabled on your server, or authenticate as a user in the lpadmin group. For security reasons, CUPS won't authenticate a user that doesn't have a password.
 
 To add a user to the lpadmin group, run at the terminal prompt:
 
