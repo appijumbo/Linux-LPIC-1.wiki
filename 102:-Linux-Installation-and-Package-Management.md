@@ -158,4 +158,8 @@ Terms and Utilities:
 
 ------
 
+## Installing from Source
+
 [Jason Wertz: The Basics of Installing Software from Source in Linux](https://youtu.be/8PPsRowfJKA?list=PLHE8wkAai4cpXWVhQw4vU0GOQ98NUzrnC)
+
+[tutorialLinux: How to Compile Software Yourself for Ubuntu](https://youtu.be/uRQ4QBegur8)
