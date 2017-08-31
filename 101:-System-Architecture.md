@@ -18,7 +18,7 @@ The following is a partial list of the used files, terms and utilities:
 
 [IBM: Configure hardware settings](https://www.ibm.com/developerworks/library/l-lpic1-101-1/)
 
-[UrbanPenguin: Understanding /proc/interrupts](https://youtu.be/ax0O-hdjhz4)
+[UrbanPenguin: Understanding /proc/interrupts](https://youtu.be/ax0O-hdjhz4?t=30s)
 
 [UrbanPenguin: IOPORTS and DMA files on Linux](https://youtu.be/z750pFM-kP0)
 
