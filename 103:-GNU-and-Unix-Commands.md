@@ -290,7 +290,7 @@ Terms and Utilities:
 
 [Processes inside out: process types, attributes, life and death etc](https://linux.die.net/Intro-Linux/sect_04_01.html)
 
-[[BeginLinuxGuru: Systemd Basics - Automatically restart crashed services](https://youtu.be/1UGSmPHU5dU)
+[BeginLinuxGuru: Systemd Basics - Automatically restart crashed services](https://youtu.be/1UGSmPHU5dU)
 
 [System Monitoring : top, iosta, ps, vmstat, lsof](https://linux.die.net/sag/system-monitoring.html)
 
