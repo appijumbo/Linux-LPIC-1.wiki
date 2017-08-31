@@ -24,7 +24,7 @@ The following is a partial list of the used files, terms and utilities:
 
 [UrbanPenguin: Hardware and Drivers in Linux](https://youtu.be/YMEzt9SGqPU?t=30s)
 
-[UrbanPenguin: Understanding Linux processes within slash proc](https://youtu.be/Njg2BBss7tQ?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
+[UrbanPenguin: Understanding Linux processes within slash proc](https://youtu.be/Njg2BBss7tQ?t=30s)
 
 [Joe Collins: Linux Tip | Troubleshooting Hardware Problems](https://youtu.be/tolwNquHk8A)
 
