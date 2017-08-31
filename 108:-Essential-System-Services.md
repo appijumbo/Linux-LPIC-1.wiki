@@ -170,7 +170,7 @@ Terms and Utilities:
 
 [Arch wiki: CUPS](https://wiki.archlinux.org/index.php/CUPS)
 
-[Arch Wiki: Installing COPS printer via command line](https://wiki.archlinux.org/index.php/CUPS#CLI_tools)
+[Arch Wiki: Installing CUPS printer via command line](https://wiki.archlinux.org/index.php/CUPS#CLI_tools)
 
 [Arch Wiki: CUPS/Printer-specific problems](https://wiki.archlinux.org/index.php/CUPS/Printer-specific_problems)
 
