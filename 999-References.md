@@ -44,7 +44,7 @@ Kris makes excellent Linux, coding and tech related videos and has been a Linux 
 
 [Linux Shell tutorials](https://www.youtube.com/playlist?list=PLcUid3OP_4OV46dBG6R2AvV_-QyB61WRH)
 
-[The SED command - {yes an 18 part series just on the sed command!}](https://www.youtube.com/playlist?list=PLcUid3OP_4OW-rwv_mBHzx9MmE5TxvvcQ)
+[The SED command](https://www.youtube.com/playlist?list=PLcUid3OP_4OW-rwv_mBHzx9MmE5TxvvcQ) - yes an 18 part series just on the sed command!
 
 [Vim tutorial - 12 part series](https://www.youtube.com/playlist?list=PLcUid3OP_4OWLPnbE-VFZ4-l9ZifMRvVy)
 
