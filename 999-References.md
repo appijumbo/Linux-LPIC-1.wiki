@@ -38,6 +38,16 @@ A Linux trainer who has produced many Linux turtorials specificly aimed at certi
 [LPCI-1](https://www.youtube.com/playlist?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
 
 
+## Kris Occhipinti
+
+Kris makes excellent Linux, coding and tech related videos and has been a Linux user since 2005. However he is in fact a professional firefighter... very impressive.
+
+[Linux Shell tutorials](https://www.youtube.com/playlist?list=PLcUid3OP_4OV46dBG6R2AvV_-QyB61WRH)
+
+[The SED command - {yes an 18 part series just on the sed command!}](https://www.youtube.com/playlist?list=PLcUid3OP_4OW-rwv_mBHzx9MmE5TxvvcQ)
+
+[Vim tutorial - 12 part series](https://www.youtube.com/playlist?list=PLcUid3OP_4OWLPnbE-VFZ4-l9ZifMRvVy)
+
 ## Brian Will: [Codeschool](http://codeschool.org/)
 
 Produces superb quality engineering tutorials on computer science related subjects. Bill's style is direct and thorough, so don't expect frivolous conversation, just pure engineering insight.
