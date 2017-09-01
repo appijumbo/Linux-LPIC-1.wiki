@@ -46,7 +46,7 @@ Kris makes excellent Linux, coding and tech related videos and has been a Linux 
 
 [The SED command](https://www.youtube.com/playlist?list=PLcUid3OP_4OW-rwv_mBHzx9MmE5TxvvcQ) - yes an 18 part series just on the sed command!
 
-[Vim tutorial - 12 part series](https://www.youtube.com/playlist?list=PLcUid3OP_4OWLPnbE-VFZ4-l9ZifMRvVy)
+[Vim tutorial - 12 part series](https://www.youtube.com/playlist?list=PLcUid3OP_4OWLPnbE-VFZ4-l9ZifMRvVy) -its his main text editor of choice
 
 ## Brian Will: [Codeschool](http://codeschool.org/)
 
