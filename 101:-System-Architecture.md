@@ -22,7 +22,7 @@ The following is a partial list of the used files, terms and utilities:
 
 [askUbuntu: What's the “/sys” directory for?](https://askubuntu.com/questions/720471/whats-the-sys-directory-for)
 
-[Wikipedia: pseudo or synthetic file systems eg /proc /sys](Synthetic file system)
+[Wikipedia: pseudo or synthetic file systems eg /proc /sys](https://en.wikipedia.org/wiki/Synthetic_file_system)
 
 [Wikipedia: /sys or sysfs](https://en.wikipedia.org/wiki/Sysfs)
 
