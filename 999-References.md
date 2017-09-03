@@ -166,3 +166,6 @@ A text based site with comprehensive [information about Linux](http://www.linfo.
 
 [Security](http://advancedlinuxprogramming.com/alp-folder/alp-ch10-security.pdf)
 
+## Red Hat
+
+[Red Hat Enterprise Linux Systems Administrator Guide pdf](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/pdf/System_Administrators_Guide/Red_Hat_Enterprise_Linux-7-System_Administrators_Guide-en-US.pdf)
