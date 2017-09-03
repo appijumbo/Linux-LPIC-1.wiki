@@ -35,6 +35,8 @@ The following is a partial list of the used files, terms and utilities:
 [modprobe](https://linux.die.net/man/8/modprobe)
 
 [modprob.d](https://linux.die.net/man/5/modprobe.d) ,--note the ' .d '
+
+[The Linux Foundation: Find USB device details in Linux/Unix using lsusb command](https://www.linux.com/blog/find-usb-device-details-linuxunix-using-lsusb-command)
  
 # 101.2 Boot the system
 Description: Candidates should be able to guide the system through the booting process.
