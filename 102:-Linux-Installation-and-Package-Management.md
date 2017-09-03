@@ -21,6 +21,8 @@ Terms and Utilities:
 
 [Opensource: An introduction to Linux filesystems](https://opensource.com/life/16/10/introduction-linux-filesystems)
 
+[Linux Foundation: The Filesystem Hierarchy Standard](http://refspecs.linuxfoundation.org/fhs.shtml)
+
 [Memory Management: Swap space](https://linux.die.net/sag/memory-management.html)
 
 [All about Linux swap space](https://www.linux.com/news/all-about-linux-swap-space)
