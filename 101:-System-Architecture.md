@@ -28,8 +28,6 @@ The following is a partial list of the used files, terms and utilities:
 
 [Joe Collins: Linux Tip | Troubleshooting Hardware Problems](https://youtu.be/tolwNquHk8A)
 
-[Hardware, Devices, and Tools eg mknod, lspci, lsdev, lsusb, lsraid, hdparm](https://linux.die.net/sag/device-list.html)
-
 [Overview of the Directory Tree /etc /dev /usr /var /proc](https://linux.die.net/sag/dir-tree-overview.html)
 
 [The /usr Versus /usr/local Debate](http://www.linuxfromscratch.org/blfs/view/svn/introduction/position.html)
