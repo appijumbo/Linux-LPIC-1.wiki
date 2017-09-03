@@ -32,7 +32,9 @@ The following is a partial list of the used files, terms and utilities:
 
 [The /proc filesystem](http://www.tldp.org/LDP/sag/html/proc-fs.html)
 
-[ADvanced Linux Programming: The /proc system](http://advancedlinuxprogramming.com/alp-folder/alp-ch07-proc-filesystem.pdf)
+[Linux Foundation: Discover the possibilities of the /proc directory](https://www.linux.com/news/discover-possibilities-proc-directory)
+
+[Advanced Linux Programming: The /proc system](http://advancedlinuxprogramming.com/alp-folder/alp-ch07-proc-filesystem.pdf)
 
 [Linux Journal: Understanding /dev](http://www.linuxjournal.com/article/2597)
 
