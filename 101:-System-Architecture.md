@@ -18,6 +18,20 @@ The following is a partial list of the used files, terms and utilities:
 
 [IBM: Configure hardware settings](https://www.ibm.com/developerworks/library/l-lpic1-101-1/)
 
+[Access the Linux kernel using the /proc filesystem](https://www.ibm.com/developerworks/library/l-proc/l-proc-pdf.pdf)
+
+[askUbuntu: What's the “/sys” directory for?](https://askubuntu.com/questions/720471/whats-the-sys-directory-for)
+
+[Wikipedia: pseudo or synthetic file systems eg /proc /sys](Synthetic file system)
+
+[Wikipedia: /sys or sysfs](https://en.wikipedia.org/wiki/Sysfs)
+
+[Wikipedia: /dev or Device file](https://en.wikipedia.org/wiki/Device_file)
+
+[Linux Journal: Understanding /dev](http://www.linuxjournal.com/article/2597)
+
+[Unix stack exchange: What is the difference between procfs and sysfs?](https://unix.stackexchange.com/questions/4884/what-is-the-difference-between-procfs-and-sysfs)
+
 [UrbanPenguin: Understanding /proc/interrupts](https://youtu.be/ax0O-hdjhz4?t=30s)
 
 [UrbanPenguin: IOPORTS and DMA files on Linux](https://youtu.be/z750pFM-kP0?t=34s)
