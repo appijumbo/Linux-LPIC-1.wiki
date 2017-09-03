@@ -146,3 +146,23 @@ A text based site with comprehensive [information about Linux](http://www.linfo.
 
 [Tutorials Point - Mock tests, 1 to 4](https://www.tutorialspoint.com/unix/unix_mock_test.htm)
 
+## Advanced Linux Programming
+
+[Advanced Unix Programming with Linux](http://advancedlinuxprogramming.com/alp-folder/alp-ch01-advanced-unix-programming-with-linux.pdf)
+
+[Writing Good GNU/Linux Software](http://advancedlinuxprogramming.com/alp-folder/alp-ch02-writing-good-gnu-linux-software.pdf)
+
+[Processes](http://advancedlinuxprogramming.com/alp-folder/alp-ch03-processes.pdf)
+
+[Threads](http://advancedlinuxprogramming.com/alp-folder/alp-ch04-threads.pdf)
+
+[Interprocess Communication](http://advancedlinuxprogramming.com/alp-folder/alp-ch05-ipc.pdf)
+
+[Mastering Linux](http://advancedlinuxprogramming.com/alp-folder/alp-ch06-mastering-linux.pdf)
+
+[The /proc File System](http://advancedlinuxprogramming.com/alp-folder/alp-ch07-proc-filesystem.pdf)
+
+[Linux System Calls](http://advancedlinuxprogramming.com/alp-folder/alp-ch08-linux-system-calls.pdf)
+
+[Security](http://advancedlinuxprogramming.com/alp-folder/alp-ch10-security.pdf)
+
