@@ -168,4 +168,4 @@ A text based site with comprehensive [information about Linux](http://www.linfo.
 
 ## Red Hat
 
-[Red Hat Enterprise Linux Systems Administrator Guide pdf](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/pdf/System_Administrators_Guide/Red_Hat_Enterprise_Linux-7-System_Administrators_Guide-en-US.pdf)
+[Red Hat Enterprise Linux 7 System Administrator's Guide pdf](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/pdf/System_Administrators_Guide/Red_Hat_Enterprise_Linux-7-System_Administrators_Guide-en-US.pdf)
