@@ -181,6 +181,8 @@ Terms and Utilities:
 
 [Steven Gordon - Directory Operations: pwd, cd, ls, mkdir, rmdir, TAB autocomplete](https://youtu.be/sHGoJsAEpsM)
 
+[Joe Collins: The "Disk Destroyer" - How to Use the dd Command](https://www.youtube.com/watch?v=BisJBC93sjQ)
+
 [Unix Commands Tutorial for Beginners: System, File Systems, File Content, Handling, Archiving and File Transfer](https://youtu.be/hbzRWQjA6kI)
 
 [Creating and Deleting Files and Folders in Linux](https://youtu.be/91FhiTyEaCU)
