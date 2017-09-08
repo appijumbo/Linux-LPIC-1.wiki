@@ -102,6 +102,10 @@ Terms and Utilities:
 
 [IBM: Text streams and filters](https://www.ibm.com/developerworks/library/l-lpic1-103-2/)
 
+[UrbanPenguin: 'cat' command](https://youtu.be/x2e4uuDyHQg)
+
+[UrbanPenguin: 'cut' command](https://youtu.be/MbSfHX0RxXU)
+
 [UrbanPenguin: Expand and Unexpand](https://youtu.be/GeJbfP-D2BM)
 
 [UrbanPenguin: Translations with tr](https://youtu.be/RycaWjRB5gw)
