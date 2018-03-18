@@ -4,6 +4,28 @@
 
 [tutorialLinmux: Sysadmin Book Review: Networking For Systems Administrators](https://youtu.be/3cE5jIcYwfY)
 
+# LPIC-1 and LPIC-2 books
+
+![](https://media.wiley.com/product_data/coverImage300/89/11190211/1119021189.jpg)
+
+[LPIC-1 Linux Professional Institute Certification Study Guide: Exam 101-400 and Exam 102-400, 4th Ed](https://www.wiley.com/en-us/LPIC+1+Linux+Professional+Institute+Certification+Study+Guide%3A+Exam+101+400+and+Exam+102+400%2C+4th+Edition-p-9781119021193)
+
+
+> LPIC-1Study Guide is your comprehensive source for the popular Linux Professional Institute Certification Level 1 exam, fully updated to reflect the changes to the latest version of the exam. With 100% coverage of objectives for both LPI 101 and LPI 102, this book provides clear and concise information on all Linux administration topics and practical examples drawn from real-world experience. Authoritative coverage of key exam topics includes GNU and UNIX commands, devices, file systems, file system hierarchy, user interfaces, and much more, providing complete exam prep for the LPIC-1 candidate. Get access to invaluable study tools, including bonus practice exams, electronic flashcards, and a searchable PDF of key terms featured on the exam.
+
+
+![](https://media.wiley.com/product_data/coverImage300/95/11191507/1119150795.jpg)
+
+[LPIC-2: Linux Professional Institute Certification Study Guide: Exam 201 and Exam 202, 2nd Edition](https://www.wiley.com/en-us/LPIC+2%3A+Linux+Professional+Institute+Certification+Study+Guide%3A+Exam+201+and+Exam+202%2C+2nd+Edition-p-9781119150794)
+
+
+> LPIC-2 is the one-stop preparation resource for the Linux Professional Institute's Advanced Level certification exam. With 100 percent coverage of all exam objectives, this book provides clear and concise coverage of the Linux administration topics you'll need to know for exams 201 and 202. Practical examples highlight the real-world applications of important concepts, and together, the author team provides insights based on almost fifty years in the IT industry. This brand new second edition has been completely revamped to align with the latest versions of the exams, with authoritative coverage of the Linux kernel, system startup, advanced storage, network configuration, system maintenance, web services, security, troubleshooting, and more. You also get access to online learning tools including electronic flashcards, chapter tests, practice exams, and a glossary of critical terms to help you solidify your understanding of upper-level Linux administration topics.
+
+[Google books](http://bit.ly/2u2hYtQ)
+
+[LPIC-1 Amazon books: UK](https://www.amazon.co.uk/LPIC-1-Linux-Professional-Institute-Certification/dp/1119021189/ref=pd_bxgy_14_img_2?_encoding=UTF8&psc=1&refRID=CJD09ACWZBC9HSTDAAAB)
+
+[LPIC-2 Amazon books: UK](https://www.amazon.co.uk/LPIC-2-Linux-Professional-Institute-Certification/dp/1119150795)
 
 
 #  Top 10 Linux Job Interview Questions
