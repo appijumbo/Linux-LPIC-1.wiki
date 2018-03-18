@@ -6,7 +6,8 @@
 
 # LPIC-1 and LPIC-2 books
 
-![](https://media.wiley.com/product_data/coverImage300/89/11190211/1119021189.jpg)
+<a href="https://www.wiley.com/en-us/LPIC+1+Linux+Professional+Institute+Certification+Study+Guide%3A+Exam+101+400+and+Exam+102+400%2C+4th+Edition-p-9781119021193"><img src="https://media.wiley.com/product_data/coverImage300/89/11190211/1119021189.jpg" width="400" alt="Wiley LPIC-1 book"></a>
+
 
 [LPIC-1 Linux Professional Institute Certification Study Guide: Exam 101-400 and Exam 102-400, 4th Ed](https://www.wiley.com/en-us/LPIC+1+Linux+Professional+Institute+Certification+Study+Guide%3A+Exam+101+400+and+Exam+102+400%2C+4th+Edition-p-9781119021193)
 
@@ -14,7 +15,7 @@
 > LPIC-1Study Guide is your comprehensive source for the popular Linux Professional Institute Certification Level 1 exam, fully updated to reflect the changes to the latest version of the exam. With 100% coverage of objectives for both LPI 101 and LPI 102, this book provides clear and concise information on all Linux administration topics and practical examples drawn from real-world experience. Authoritative coverage of key exam topics includes GNU and UNIX commands, devices, file systems, file system hierarchy, user interfaces, and much more, providing complete exam prep for the LPIC-1 candidate. Get access to invaluable study tools, including bonus practice exams, electronic flashcards, and a searchable PDF of key terms featured on the exam.
 
 
-![](https://media.wiley.com/product_data/coverImage300/95/11191507/1119150795.jpg)
+<a href=https://www.wiley.com/en-us/LPIC+2%3A+Linux+Professional+Institute+Certification+Study+Guide%3A+Exam+201+and+Exam+202%2C+2nd+Edition-p-9781119150800"><img src="https://media.wiley.com/product_data/coverImage300/95/11191507/1119150795.jpg" width="400" alt="Wiley LPIC-2 book"></a>
 
 [LPIC-2: Linux Professional Institute Certification Study Guide: Exam 201 and Exam 202, 2nd Edition](https://www.wiley.com/en-us/LPIC+2%3A+Linux+Professional+Institute+Certification+Study+Guide%3A+Exam+201+and+Exam+202%2C+2nd+Edition-p-9781119150794)
 
