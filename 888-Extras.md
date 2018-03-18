@@ -24,6 +24,22 @@
 
 ----
 
+# Linux Quick Reference Guide
+### by Daniele Raffo
+
+<a href = "https://perso.crans.org/~raffo/docs/linux-guide.pdf">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/35/Tux.svg" width="400" alt="Linux Quick Reference Guide pdf">
+</a>
+
+> [This guide](https://perso.crans.org/~raffo/docs/linux-guide.pdf) stems from the notes I have been taking while working as a Linux sysadmin and while preparing the certification exams LPIC-1 (Linux Professional Institute Certification level 1), LPIC-2, and RHCSA (Red Hat Certified System Administrator).  This document was originally named Linux & LPIC Quick Reference Guide, then I changed its title to be more certification-agnostic. 
+> This guide contains a good amount of topics for these certification exams, with some subjects handled in more details than others, plus other information about standards and useful tools for Linux system administration.  I started writing this document in 2013 and it is my aim to update and integrate it periodically.
+
+> This is an independent publication and is not affiliated with, authorized by, sponsored by, or otherwise approved by LPI or Red Hat.  You can freely use and share this whole guide or the single pages, either in electronic or in printed form, provided that you distribute them unmodified and not-for-profit.  Please feel free to contact me if you find any error so I can correct it in future editions.
+> Happy Linux hacking,
+> Daniele Raffo
+
+
+----
 # Where to get help
 
 [tutorialLinux: Sysadmin Training: Where to find Answers to Technical Questions](https://youtu.be/kXWZz8RcW4o)
