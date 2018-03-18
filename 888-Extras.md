@@ -1,9 +1,3 @@
-# Where to get help
-
-[tutorialLinux: Sysadmin Training: Where to find Answers to Technical Questions](https://youtu.be/kXWZz8RcW4o)
-
-[tutorialLinmux: Sysadmin Book Review: Networking For Systems Administrators](https://youtu.be/3cE5jIcYwfY)
-
 # LPIC-1 and LPIC-2 books
 
 <a href="https://www.wiley.com/en-us/LPIC+1+Linux+Professional+Institute+Certification+Study+Guide%3A+Exam+101+400+and+Exam+102+400%2C+4th+Edition-p-9781119021193"><img src="https://media.wiley.com/product_data/coverImage300/89/11190211/1119021189.jpg" width="400" alt="Wiley LPIC-1 book"></a>
@@ -28,6 +22,15 @@
 
 [LPIC-2 Amazon books: UK](https://www.amazon.co.uk/LPIC-2-Linux-Professional-Institute-Certification/dp/1119150795)
 
+----
+
+# Where to get help
+
+[tutorialLinux: Sysadmin Training: Where to find Answers to Technical Questions](https://youtu.be/kXWZz8RcW4o)
+
+[tutorialLinmux: Sysadmin Book Review: Networking For Systems Administrators](https://youtu.be/3cE5jIcYwfY)
+
+----
 
 #  Top 10 Linux Job Interview Questions
 
