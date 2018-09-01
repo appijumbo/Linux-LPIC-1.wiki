@@ -169,3 +169,27 @@ A text based site with comprehensive [information about Linux](http://www.linfo.
 ## Red Hat
 
 [Red Hat Enterprise Linux 7 System Administrator's Guide pdf](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/pdf/System_Administrators_Guide/Red_Hat_Enterprise_Linux-7-System_Administrators_Guide-en-US.pdf)
+
+------
+
+## Linux Commands Cheet Sheets
+
+#### RedHat (Industry standard)
+
+    [Basic](https://developers.redhat.com/promotions/linux-cheatsheet/)
+
+    [Advanced](https://developers.redhat.com/cheat-sheets/advanced-linux-commands/)
+
+[Linux Training Academy](https://www.linuxtrainingacademy.com/linux-commands-cheat-sheet/)
+
+(LinOxide](https://linoxide.com/linux-command/linux-commands-cheat-sheet/)
+
+[More comprehensive cheat sheet](https://linoxide.com/linux-how-to/linux-commands-brief-outline-examples/)
+
+['8 Free Linux eBooks for Beginners'](https://linoxide.com/ebooks/free-linux-ebooks-beginners/)
+
+[Linux Handbook](https://linuxhandbook.com/linux-shortcuts/)
+
+[Foss wire](https://fosswire.com/post/2007/08/unixlinux-command-cheat-sheet/)
+
+If none of these are any good then there is a [list of Linux resources](https://www.whoishostingthis.com/compare/linux/primer/)
