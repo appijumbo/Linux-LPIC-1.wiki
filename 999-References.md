@@ -174,9 +174,7 @@ A text based site with comprehensive [information about Linux](http://www.linfo.
 
 ## Linux Commands Cheat Sheets
 
-RedHat (Industry standard)
-
-[Basic](https://developers.redhat.com/promotions/linux-cheatsheet/)  [Advanced](https://developers.redhat.com/cheat-sheets/advanced-linux-commands/)
+RedHat (Industry standard)  [Basic](https://developers.redhat.com/promotions/linux-cheatsheet/)  [Advanced](https://developers.redhat.com/cheat-sheets/advanced-linux-commands/)
 
 [Linux Training Academy](https://www.linuxtrainingacademy.com/linux-commands-cheat-sheet/)
 
