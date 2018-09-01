@@ -182,7 +182,7 @@ A text based site with comprehensive [information about Linux](http://www.linfo.
 
 [Linux Training Academy](https://www.linuxtrainingacademy.com/linux-commands-cheat-sheet/)
 
-(LinOxide](https://linoxide.com/linux-command/linux-commands-cheat-sheet/)
+[LinOxide](https://linoxide.com/linux-command/linux-commands-cheat-sheet/)
 
 [More comprehensive cheat sheet](https://linoxide.com/linux-how-to/linux-commands-brief-outline-examples/)
 
