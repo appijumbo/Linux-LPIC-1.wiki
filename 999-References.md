@@ -172,7 +172,7 @@ A text based site with comprehensive [information about Linux](http://www.linfo.
 
 ------
 
-## Linux Commands Cheet Sheets
+## Linux Commands Cheat Sheets
 
 RedHat (Industry standard)
 
